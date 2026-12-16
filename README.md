@@ -10,7 +10,7 @@ Okuyan: İshak Danış. `dualar/delailunnur/ses.mp3` (MP3, 32 kbps, mono, ~6 MB)
 
 ## Celcelûtiye
 
-`dualar/celcelutiye/ses.mp3` (MP3, 32 kbps, mono, ~4,6 MB) tek dosya; `kesimler.json` 123 parçanın (besmele + 122 beyit) başladığı saniyeyi tutar. Bölüm başları otomatik bulundu, kulakla kontrol edilmeli.
+Kaynak: Hayrat Vakfı. `dualar/celcelutiye/ses.mp3` (MP3, 32 kbps, mono, ~4,6 MB) tek dosya; `kesimler.json` 123 parçanın (besmele + 122 beyit) başladığı saniyeyi tutar. Bölüm başları otomatik bulundu, kulakla kontrol edilmeli.
 
 ## Evrâd-ı Kudsiyye
 
