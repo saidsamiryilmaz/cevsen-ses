@@ -1,0 +1,997 @@
+{
+"title": "Celcelûtiye",
+"approxMeal": true,
+"items": [
+{
+"a": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ",
+"t": "Bismi'llâhi'r-rahmâni'r-rahîm",
+"m": "Rahmân ve Rahîm olan Allah’ın adıyla."
+},
+{
+"a": "بَدَأْتُ بِبِسْمِ اللّٰهِ رُوح۪ى بِهِ اهْتَدَتْ\nاِلٰى كَشْفِ اَسْرَارٍ بِبَاطِنِهِ انْطَوَتْ",
+"t": "Bede'tü bibismi'llâhi rûhî bihi'htedet\nİlâ keşfi esrârin bibâtinihi'ntavet",
+"m": "Allah’ın adıyla başladım; ruhum O’nunla, Onun bâtınında gizli olan sırların keşfine yol buldu.",
+"n": 1,
+"e": true
+},
+{
+"a": "وَ صَلَّيْتُ بِالثَّان۪ى عَلٰى خَيْرِ خَلْقِه۪\nمُحَمَّدٍ مَنْ زَاحَ الضَّلَالَةَ وَالْغَلَتْ",
+"t": "Ve salleytü bi's-sânî alâ hayri halkihî\nMuhammedin men zâha'd-dalâlete ve'l-ğalet",
+"m": "İkinci olarak, sapıklığı ve karışıklığı gideren, yaratılmışların en hayırlısı Muhammed’e salât ettim.",
+"n": 2,
+"e": true
+},
+{
+"a": "اِلٰه۪ى لَقَدْ اَقْسَمْتُ بِاِسْمِكَ دَاعِيًا\nبِآجٍ وَمَا هُوجٍ جَلَتْ فَتَجَلْجَلَتْ",
+"t": "İlâhî lekad eksemtü biismike dâ'iyen\nBi'âcin vemâ hûcin celet fetecelcelet",
+"m": "İlâhî! Senin isminle yemin ederek dua ettim; Âc ve Hûc isimleriyle ki onlar parlayıp gürledi.",
+"n": 3,
+"e": true
+},
+{
+"a": "سَئَلْتُكَ بِالْاِسْمِ الْمُعَظَّمِ قَدْرُهُ\nوَ يَسِّرْ اُمُور۪ى يَا اِلٰه۪ى بِصَلْمَهَتْ",
+"t": "Se'eltüke bi'l-ismi'l-mü'azzami kadruh\nVe yessir ümûrî yâ ilâhî bisalmehet",
+"m": "Kadri yüce olan büyük isminle Senden istedim; İlâhî, “Salmehet” ismi hürmetine işlerimi kolaylaştır.",
+"n": 4,
+"e": true
+},
+{
+"a": "وَ يَا حَيُّ يَا قَيُّومُ اَدْعُوكَ رَاجِيًا\nبِآجٍ اَيُوجٍ جَلْجَلِيُّوتٍ هَلْهَلَتْ",
+"t": "Ve yâ hayyü yâ kayyûmü ed'ûke râciyen\nBi'âcin eyûcin celceliyyûtin helhelet",
+"m": "Ey Hayy, ey Kayyûm! Ümit ederek Sana dua ediyorum; Âc, Eyûc ve Celcelîyût isimleriyle ki onlar yankılandı.",
+"n": 5,
+"e": true
+},
+{
+"a": "بِصَمْصَامٍ طَمْطَامٍ وَيَا خَيْرَ بَازِخٍ\nبِمِحْرَاشٍ مِهْرَاشٍ بِهِ النَّارُ اُخْمِدَتْ",
+"t": "Bisamsâmin tamtâmin veyâ hayra bâzih\nBimihrâşin mihrâşin bihi'n-nâru ühmidet",
+"m": "Samsâm ve Tamtâm isimleriyle, ey en hayırlı Bâzih; Mihrâş ve Mihrâş isimleriyle ki onunla ateş söndürüldü.",
+"n": 6,
+"e": true
+},
+{
+"a": "بِآجٍ اَهُوجٍ يَا اِلٰه۪ى مُهَوِّجٍ\nوَ يَا جَلْجَلُوتٍ بِالْاِجَابَةِ هَلْهَلَتْ",
+"t": "Bi'âcin ehûcin yâ ilâhî mühevvic\nVe yâ celcelûtin bi'l-icâbeti helhelet",
+"m": "Âc ve Ehûc isimleriyle, ey parlatan İlâhım; ey Celcelût, (bu isimler) icabetle yankılandı.",
+"n": 7,
+"e": true
+},
+{
+"a": "لِتُحْي۪ى حَيٰوةَ الْقَلْبِ مِنْ دَنَسٍ بِه۪\nبِقَيُّومٍ قَامَ السِّرُّ ف۪يهِ وَ اَشْرَقَتْ",
+"t": "Litühyî hayâte'l-kalbi min denesin bihî\nBikayyûmin kâme's-sirru fîhi ve eşrakat",
+"m": "Kalbin hayatını kirden arındırıp diriltmen için; Kayyûm ismiyle ki sır onda kâim oldu ve parladı.",
+"n": 8,
+"e": true
+},
+{
+"a": "عَلَيَّ ضِيَاءٌ مِنْ بَوَارِقِ نُورِه۪\nفَلَاحَ عَلٰى وَجْه۪ى سَنَاءٌ وَ اَبْرَقَتْ",
+"t": "Aleyye diyâ'ün min bevâriki nûrihî\nFelâha alâ vechî senâ'ün ve ebrakat",
+"m": "Onun nurunun şimşeklerinden üzerime bir ışık (doğdu); yüzümde bir parıltı belirdi ve parladı.",
+"n": 9,
+"e": true
+},
+{
+"a": "وَ صُبَّ عَلٰى قَلْب۪ى شَآب۪يبُ رَحْمَةٍ\nبِحِكْمَةِ مَوْلٰينَا الْكَر۪يمِ فَاَنْطَقَتْ",
+"t": "Ve subbe alâ kalbî şe'âbîbü rahme\nBihikmeti mevlâna'l-kerîmi feentakat",
+"m": "Kalbime rahmet yağmurları dök; Kerîm Mevlâmızın hikmetiyle ki (dili) konuşturdu.",
+"n": 10,
+"e": true
+},
+{
+"a": "اَحَاطَتْ بِيَ الْاَنْوَارُ مِنْ كُلِّ جَانِبٍ\nوَ هَيْبَةُ مَوْلٰينَا الْعَظ۪يمِ بِنَا عَلَتْ",
+"t": "Ehâtat biye'l-envâru min külli cânib\nVe heybetü mevlâna'l-'azîmi binâ alet",
+"m": "Nurlar beni her yandan kuşattı; Azîm Mevlâmızın heybeti üzerimizde yükseldi.",
+"n": 11,
+"e": true
+},
+{
+"a": "فَسُبْحَانَكَ اللّٰهُمَّ يَا خَيْرَ خَالِقٍ\nوَ يَا خَيْرَ خَلَّاقٍ وَ اَكْرَمَ مَنْ بَغَتْ",
+"t": "Fesübhâneke'llâhümme yâ hayra hâlik\nVe yâ hayra hallâkin ve ekrame men beğat",
+"m": "Ey yaratanların en hayırlısı Allah’ım, Seni tesbih ederim; ey en hayırlı Hallâk ve dilenenlerin en cömerdi!",
+"n": 12,
+"e": true
+},
+{
+"a": "فَبَلِّغْن۪ى قَصْد۪ى وَ كُلَّ مَآرِب۪ى\nبِحَقِّ حُرُوفٍ بِالْهِجَاءِ تَجَمَّعَتْ",
+"t": "Febelliğnî kasdî ve külle me'âribî\nBihakki hurûfin bi'l-hicâ'i tecemme'at",
+"m": "Bir araya gelmiş hece harflerinin hakkı için beni maksadıma ve bütün dileklerime ulaştır.",
+"n": 13,
+"e": true
+},
+{
+"a": "بِسِرِّ حُرُوفٍ اُودِعَتْ ف۪ى عَز۪يمَت۪ى\nبِنُورِ سَنَاءِ الْاِسْمِ وَ الرُّوحِ قَدْ عَلَتْ",
+"t": "Bisirri hurûfin ûdi'at fî azîmetî\nBinûri senâ'i'l-ismi ve'r-rûhi kad alet",
+"m": "Azimetime emanet edilen harflerin sırrı için; ismin ve ruhun yükselmiş nurunun parıltısıyla.",
+"n": 14,
+"e": true
+},
+{
+"a": "اَفِضْ ل۪ى مِنَ الْاَنْوَارِ فَيْضَةَ مُشْرِقٍ\nعَلَيَّ وَ اَحْيِ مَيْتَ قَلْب۪ى بِطَيْطَغَتْ",
+"t": "Efid lî mine'l-envâri feydate müşrik\nAleyye ve ehyi meyte kalbî bitaytağat",
+"m": "Nurlardan üzerime doğan bir feyiz akıt; “Taytağat” ismiyle kalbimin ölüsünü dirilt.",
+"n": 15,
+"e": true
+},
+{
+"a": "اَلَا وَ اَلْبِسَنّ۪ى هَيْبَةً وَ جَلَالَةً\nوَ كُفَّ يَدَا الْاَعْدَاءِ عَنّ۪ى بِعَلْمَهَتْ",
+"t": "Elâ ve el-bisennî heybeten ve celâle\nVe küffe yeda'l-e'dâ'i annî bi'almehet",
+"m": "Dikkat et, bana heybet ve celâl giydir; “Almehet” ismiyle düşmanların ellerini benden çek.",
+"n": 16,
+"e": true
+},
+{
+"a": "اَلَا وَ احْجُبَنّ۪ى مِنْ عَدُوٍّ وَ حَاسِدٍ\nبِحَقِّ شَمَاخٍ اَشْمَخٍ سَلَّمَتْ سَمَتْ",
+"t": "Elâ ve'hcübennî min adüvvin ve hâsid\nBihakki şemâhin eşmehin sellemet semet",
+"m": "Dikkat et, beni düşmandan ve hasetçiden perdele; Şemâh ve Eşmeh isimlerinin hakkı için ki onlar selâmet verdi ve yükseldi.",
+"n": 17,
+"e": true
+},
+{
+"a": "بِنُورِ جَلَالٍ بَازِخٍ وَ شَرَنْطَخٍ\nبِقُدُّوسِ بَرْكُوتٍ بِهِ الظُّلْمَةُ انْجَلَتْ",
+"t": "Binûri celâlin bâzihin ve şerantah\nBikuddûsi berkûtin bihi'z-zulmetü'ncelet",
+"m": "Bâzih ve Şerantah’ın celâl nuruyla; Kuddûs ve Berkût isimleriyle ki onlarla karanlık aydınlandı.",
+"n": 18,
+"e": true
+},
+{
+"a": "اَلَا وَ اقْضِ يَا رَبَّاهُ بِالنُّورِ حَاجَت۪ى\nبِنُورِ اَشْمَخٍ جَلْيًا سَر۪يعًا قَدِ انْقَضَتْ",
+"t": "Elâ ve'kdi yâ rabbâhü bi'n-nûri hâcetî\nBinûri eşmehin celyen serî'an kadi'nkadat",
+"m": "Dikkat et, ya Rabbî, nur ile ihtiyacımı gider; Eşmeh nuruyla açıkça ve çabucak yerine geldi.",
+"n": 19,
+"e": true
+},
+{
+"a": "بِيَاهٍ وَ يَايُوهٍ نَمُوهٍ اَصَالِيًا\nوَ يَا عَالِيًا يَسِّرْ اُمُور۪ى بِصَيْصَلَتْ",
+"t": "Biyâhin ve yâyûhin nemûhin esâliyen\nVe yâ âliyen yessir ümûrî bisaysalet",
+"m": "Yâh, Yâyûh, Nemûh isimleriyle, ey ezelî; ey Âlî, “Saysalet” ismiyle işlerimi kolaylaştır.",
+"n": 20,
+"e": true
+},
+{
+"a": "وَ امْنَحْن۪ى يَا ذَا الْجَلَالِ كَرَامَةً\nبِاَسْرَارِ عِلْمٍ يَا حَل۪يمُ بِكَ انْجَلَتْ",
+"t": "Ve'mnehnî yâ za'l-celâli kerâme\nBiesrâri ilmin yâ halîmü bike'ncelet",
+"m": "Ey celâl sahibi, bana ikram bağışla; ey Halîm, Senin sayende açılan ilmin sırlarıyla.",
+"n": 21,
+"e": true
+},
+{
+"a": "وَ خَلِّصْن۪ى مِنْ كُلِّ هَوْلٍ وَ شِدَّةٍ\nبِنَصِّ حَك۪يمٍ قَاطِعِ السِّرِّ اَسْبَلَتْ",
+"t": "Ve hallisnî min külli hevlin ve şidde\nBinessi hakîmin kâti'i's-sirri esbelet",
+"m": "Beni her korkudan ve sıkıntıdan kurtar; sırrı kesin olan Hakîm’in açık sözüyle ki (rahmet) yağdı.",
+"n": 22,
+"e": true
+},
+{
+"a": "وَ احْرِسْن۪ى يَا ذَا الْجَلَالِ بِكَافِ كُنْ\nاَيَا جَابِرَ الْقَلْبِ الْكَس۪يرِ مِنَ الْخَبَتْ",
+"t": "Ve'hrisnî yâ za'l-celâli bikâfi kün\nEyâ câbira'l-kalbi'l-kesîri mine'l-habet",
+"m": "Ey celâl sahibi, beni “kün” emrinin kâfıyla koru; ey kırık kalbi kötülükten onaran!",
+"n": 23,
+"e": true
+},
+{
+"a": "وَ سَلِّمْ بِبَحْرٍ وَ اَعْطِن۪ى خَيْرَ بَرِّهَا\nفَاَنْتَ مَلَاذ۪ى وَالْكُرُوبُ بِكَ انْجَلَتْ",
+"t": "Ve sellim bibehrin ve e'tinî hayra berrihâ\nFeente melâzî ve'l-kürûbü bike'ncelet",
+"m": "Denizde bana selâmet ver, karasının hayrını bana lutfet; sığınağım Sensin, sıkıntılar Seninle dağıldı.",
+"n": 24,
+"e": true
+},
+{
+"a": "وَ صُبَّ عَلَيَّ الرِّزْقَ صَبَّةَ رَحْمَةٍ\nفَاَنْتَ رَجَاءُ الْعَالَم۪ينَ وَلَوْ طَغَتْ",
+"t": "Ve subbe aleyye'r-rizka sabbete rahme\nFeente racâ'ü'l-'âlemîne velev tağat",
+"m": "Rahmet döker gibi üzerime rızık dök; azsa da çoksa da âlemlerin ümidi Sensin.",
+"n": 25,
+"e": true
+},
+{
+"a": "وَ اَصْمِمْ وَ اَبْكِمْ ثُمَّ اَعْمِ عَدُوَّنَا\nوَ اَخْرِسْهُمْ يَا ذَا الْجَلَالِ بِجَوْسَمَتْ",
+"t": "Ve esmim ve ebkim sümme e'mi adüvvenâ\nVe ehrishüm yâ za'l-celâli bicevsemet",
+"m": "Düşmanımızı sağır, dilsiz ve kör et; ey celâl sahibi, “Cevsemet” ismiyle onları sustur.",
+"n": 26,
+"e": true
+},
+{
+"a": "وَ ف۪ى حَوْسَمٍ مَعَ دَوْسَمٍ وَ بَرَاسَمٍ\nتَحَصَّنْتُ بِالْاِسْمِ الْعَظ۪يمِ مِنَ الْغَلَتْ",
+"t": "Ve fî havsemin me'a devsemin ve berâsem\nTehassantü bi'l-ismi'l-'azîmi mine'l-ğalet",
+"m": "Havsem, Devsem ve Berâsem isimlerinde; İsm-i Âzam ile karışıklıktan korunmaya sığındım.",
+"n": 27,
+"e": true
+},
+{
+"a": "وَ اَلِّفْ قُلُوبَ الْعَالَم۪ينَ جَم۪يعَهَا\nعَلَيَّ وَ اَعْطِنِي الْقَبُولَ بِشَلْمَهَتْ",
+"t": "Ve el-lif kulûbe'l-'âlemîne cemî'ahâ\nAleyye ve e'tini'l-kabûle bişelmehet",
+"m": "Bütün âlemlerin kalplerini bana ısındır; “Şelmehet” ismiyle bana kabul ver.",
+"n": 28,
+"e": true
+},
+{
+"a": "وَ يَسِّرْ اُمُور۪ى يَا اِلٰه۪ى وَ اَعْطِن۪ى\nمِنَ الْعِزِّ وَ الْعُلْيَا بِشَمْخٍ وَ اَشْمَخَتْ",
+"t": "Ve yessir ümûrî yâ ilâhî ve e'tinî\nMine'l-'izzi ve'l-'ulyâ bişemhin ve eşmehat",
+"m": "İlâhî, işlerimi kolaylaştır ve bana “Şemh” ve “Eşmehet” ile izzet ve yücelik ver.",
+"n": 29,
+"e": true
+},
+{
+"a": "وَ اَسْبِلْ عَلَيْنَا السَّتْرَ وَاشْفِ قُلُوبَنَا\nفَاَنْتَ شِفَاءٌ لِلْقُلُوبِ مِنَ الْغَثَتْ",
+"t": "Ve esbil aleyna's-setra vâşfi kulûbenâ\nFeente şifâ'ün li'l-kulûbi mine'l-ğaset",
+"m": "Üzerimize örtünü ger, kalplerimize şifa ver; çünkü kalplerin bozukluktan şifası Sensin.",
+"n": 30,
+"e": true
+},
+{
+"a": "وَ بَارِكْ لَنَا اللّٰهُمَّ ف۪ى جَمْعِ كَسْبِنَا\nوَ حُلَّ عُقُودَ الْعُسْرِ بِيَايُوهٍ ارْتَحَتْ",
+"t": "Ve bârik lena'llâhümme fî cem'i kesbinâ\nVe hulle ukûde'l-'usri biyâyûhin irtehat",
+"m": "Allah’ım, bütün kazancımızı bereketli kıl; Yâyûh ismiyle zorluk düğümlerini çöz ki rahatlık gelsin.",
+"n": 31,
+"e": true
+},
+{
+"a": "بِيَاهٍ وَ يَا يُوهٍ وَ يَا خَيْرَ بَازِخٍ\nوَ يَا مَنْ لَنَا الْاَرْزَاقُ مِنْ جُودِه۪ نَمَتْ",
+"t": "Biyâhin ve yâ yûhin ve yâ hayra bâzih\nVe yâ men lena'l-erzâku min cûdihî nemet",
+"m": "Yâh ve Yûh isimleriyle, ey en hayırlı Bâzih; ey cömertliğiyle rızıklarımızı çoğaltan!",
+"n": 32,
+"e": true
+},
+{
+"a": "نَرُدُّ بِكَ الْاَعْدَاءَ مِنْ كُلِّ وِجْهَةٍ\nوَ بِالْاِسْمِ تَرْم۪يهِمْ مِنَ الْبُعْدِ بِالشَّتَتْ",
+"t": "Neruddü bike'l-e'dâ'e min külli viche\nVe bi'l-ismi termîhim mine'l-bü'di bi'ş-şetet",
+"m": "Düşmanları her yönden Seninle geri çeviririz; ismin ile onları uzaktan dağıtırsın.",
+"n": 33,
+"e": true
+},
+{
+"a": "وَ اَخْذِلْهُمْ يَا ذَا الْجَلَالِ بِفَضْلِ مَنْ\nاِلَيْهِ سَعَتْ ضَبُّ الْفَلَاةِ وَ قَدْ شَكَتْ",
+"t": "Ve ehzilhüm yâ za'l-celâli bifedli men\nİleyhi se'at dabbü'l-felâti ve kad şeket",
+"m": "Ey celâl sahibi, kendisine çöl kertenkelesinin koşup şikâyet ettiği (Peygamber’in) fazileti hürmetine onları rezil et.",
+"n": 34,
+"e": true
+},
+{
+"a": "فَاَنْتَ رَجَائ۪ى يَا اِلٰه۪ى وَ سَيِّد۪ى\nفَفُلَّ لَم۪يمَ الْجَيْشِ اِنْ رَامَ ب۪ى عَبَتْ",
+"t": "Feente racâ'î yâ ilâhî ve seyyidî\nFefülle lemîme'l-ceyşi in râme bî abet",
+"m": "İlâhım ve efendim, ümidim Sensin; bana kötülük düşünen ordunun topluluğunu dağıt.",
+"n": 35,
+"e": true
+},
+{
+"a": "وَ كُفَّ جَم۪يعَ الْمُضِرّ۪ينَ كَيْدَهُمْ\nوَ عَنّ۪ى بِاَقْسَامِكَ حَتْمًا وَ مَا حَوَتْ",
+"t": "Ve küffe cemî'a'l-müdirrîne keydehüm\nVe annî bieksâmike hatmen ve mâ havet",
+"m": "Zarar verenlerin hepsinin hilesini, kesin yeminlerinle ve içerdikleriyle benden uzaklaştır.",
+"n": 36,
+"e": true
+},
+{
+"a": "فَيَا خَيْرَ مَسْؤُولٍ وَ اَكْرَمَ مَنْ اَعْطٰى\nوَ يَا خَيْرَ مَأْمُولٍ اِلٰى اُمَّةٍ خَلَتْ",
+"t": "Feyâ hayra mes'ûlin ve ekrame men e'tâ\nVe yâ hayra me'mûlin ilâ ümmetin halet",
+"m": "Ey kendisinden istenenlerin en hayırlısı ve verenlerin en cömerdi; ey geçmiş ümmetlerin en hayırlı umudu!",
+"n": 37,
+"e": true
+},
+{
+"a": "اَقِدْ كَوْكَب۪ى بِالْاِسْمِ نُورًا وَ بَهْجَةً\nمَدَى الدَّهْرِ وَ الْاَيَّامِ يَا نُورُ جَلْجَلَتْ",
+"t": "Ekid kevkebî bi'l-ismi nûran ve behce\nMeda'd-dehri ve'l-eyyâmi yâ nûru celcelet",
+"m": "İsminle yıldızımı nur ve sevinçle tutuştur; zaman ve günler boyunca, ey parlayan Nur.",
+"n": 38,
+"e": true
+},
+{
+"a": "بِآجٍ اَهُوجٍ جَلْمَهُوجٍ جَلَالَةٍ\nجَل۪يلٍ جَلْجَلِيُّوتٍ جَمَاهٍ تَمَهْرَجَتْ",
+"t": "Bi'âcin ehûcin celmehûcin celâle\nCelîlin celceliyyûtin cemâhin temehracet",
+"m": "Âc, Ehûc ve Celmehûc’un celâleti ile; yüce Celcelîyût ve Cemâh ile ki onlar parladı.",
+"n": 39,
+"e": true
+},
+{
+"a": "بِتَعْدَادِ اَبْرُومٍ وَ سِمْرَازِ اَبْرَمٍ\nوَ بَهْرَتِ تِبْر۪يزٍ وَ اُمِّ تَبَرَّكَتْ",
+"t": "Bite'dâdi ebrûmin ve simrâzi ebram\nVe behrati tibrîzin ve ümmi teberraket",
+"m": "Ebrûm ve Simrâz ve Ebram’ı sayarak; Tibrîz’in parıltısı ve bereketlenen asıl hürmetine.",
+"n": 40,
+"e": true
+},
+{
+"a": "تُقَادُ سِرَاجُ النُّورِ سِرًّا بَيَانَةً\nتُقَادُ سِرَاجُ السُّرْجِ سِرًّا تَنَوَّرَتْ",
+"t": "Tükâdü sirâcü'n-nûri sirran beyâne\nTükâdü sirâcü's-sürci sirran tenevverat",
+"m": "Nurun kandili sır olarak açıklıkla tutuşturulur; kandillerin kandili sır olarak tutuşturulup aydınlandı.",
+"n": 41,
+"e": true
+},
+{
+"a": "بِنُورِ جَلَالٍ بَازِخٍ وَ شَرَنْطَخٍ\nبِقُدُّوسِ بَرْكُوتٍ بِهِ النَّارُ اُخْمِدَتْ",
+"t": "Binûri celâlin bâzihin ve şerantah\nBikuddûsi berkûtin bihi'n-nâru ühmidet",
+"m": "Bâzih ve Şerantah’ın celâl nuruyla; Kuddûs ve Berkût isimleriyle ki onlarla ateş söndürüldü.",
+"n": 42,
+"e": true
+},
+{
+"a": "بِيَاهٍ وَ يَا يُوهٍ نَمُوهٍ اَصَالِيًا\nبِطَمْطَامٍ مِهْرَاشٍ لِنَارِ الْعِدَا سَمَتْ",
+"t": "Biyâhin ve yâ yûhin nemûhin esâliyen\nBitamtâmin mihrâşin linâri'l-'idâ semet",
+"m": "Yâh, Yûh, Nemûh isimleriyle, ey ezelî; Tamtâm ve Mihrâş ile ki düşmanların ateşine karşı yükseldi.",
+"n": 43,
+"e": true
+},
+{
+"a": "بِهَالٍ اَهِيلٍ شَلْعٍ شَلْعُوبٍ شَالِعٍ\nطَهِيٍّ طَهُوبٍ طَيْطَهُوبٍ طَيَطَّهَتْ",
+"t": "Bihâlin ehîlin şel'in şel'ûbin şâli'\nTahiyyin tahûbin taytahûbin tayettahet",
+"m": "Hâl, Ehîl, Şel’, Şel’ûb, Şâli’; Tahiy, Tahûb, Taytahûb isimleriyle ki (onlar) arındı.",
+"n": 44,
+"e": true
+},
+{
+"a": "اَنُوخٍ بِيَمْلُوخٍ وَ اَبْرُوخٍ اُقْسِمَتْ\nبِتَمْل۪يخٍ اٰيَاتٍ شَمُوخٍ تَشَمَّخَتْ",
+"t": "Enûhin biyemlûhin ve ebrûhin üksimet\nBitemlîhin âyâtin şemûhin teşemmehat",
+"m": "Enûh, Yemlûh ve Ebrûh isimleriyle yemin edildi; Temlîh âyetleri ve yücelen Şemûh ile.",
+"n": 45,
+"e": true
+},
+{
+"a": "اَبَازِيخَ بَيْذُوخٍ وَ زَيْمُوخٍ بَعْدَهَا\nخَمَارُوخٍ يَشْرُوخٍ بِشَرْخٍ تَشَمَّخَتْ",
+"t": "Ebâzîha beyzûhin ve zeymûhin be'dehâ\nHamârûhin yeşrûhin bişerhin teşemmehat",
+"m": "Ebâzîh, Beyzûh ve ardından Zeymûh; Hamârûh, Yeşrûh ve Şerh isimleriyle ki onlar yükseldi.",
+"n": 46,
+"e": true
+},
+{
+"a": "بِبَلْخٍ وَ سِمْيَانٍ وَ بَازُوخٍ بَعْدَهَا\nبِذَيْمُوخٍ اَشْمُوخٍ بِهِ الْكَوْنُ عُمِّرَتْ",
+"t": "Bibelhin ve simyânin ve bâzûhin be'dehâ\nBizeymûhin eşmûhin bihi'l-kevnü ummirat",
+"m": "Belh, Simyân ve ardından Bâzûh; Zeymûh ve Eşmûh isimleriyle ki onlarla kâinat imar edildi.",
+"n": 47,
+"e": true
+},
+{
+"a": "بِشَلْمَخْتٍ اِقْبَلْ دُعَائ۪ى وَ كُنْ مَع۪ى\nوَ كُنْ ل۪ى مِنَ الْاَعْدَاءِ حَسْب۪ى فَقَدْ بَغَتْ",
+"t": "Bişelmehtin ikbel dü'â'î ve kün me'î\nVe kün lî mine'l-e'dâ'i hasbî fekad beğat",
+"m": "“Şelmeht” ismiyle duamı kabul et ve benimle ol; azan düşmanlara karşı bana yeterli ol.",
+"n": 48,
+"e": true
+},
+{
+"a": "فَيَا شَمْخَشَا يَا شَمْخَشَا اَنْتَ شَمْلَخَا\nوَ يَا عَيْطَلَا هَطْلُ الرِّيَاحِ تَخَلْخَلَتْ",
+"t": "Feyâ şemhaşâ yâ şemhaşâ ente şemlehâ\nVe yâ aytalâ hetlü'r-riyâhi tehalhalet",
+"m": "Ey Şemhaşâ, ey Şemhaşâ, Sen Şemlehâ’sın; ey Aytalâ, rüzgârların yağmuru sarsıldı.",
+"n": 49,
+"e": true
+},
+{
+"a": "بِكَ الْحَوْلُ وَ الصَّوْلُ الشَّد۪يدُ لِمَنْ اَتٰى\nلِبَابِ جَنَابِكَ وَ التَّجٰى ظُلْمَةُ انْجَلَتْ",
+"t": "Bike'l-havlü ve's-savlü'ş-şedîdü limen etâ\nLibâbi cenâbike ve't-tecâ zulmetü'ncelet",
+"m": "Kuvvet ve güçlü hamle, kapına gelen içindir Seninle; sığınana karanlık açıldı.",
+"n": 50,
+"e": true
+},
+{
+"a": "بِطٰهٰ وَ يٰسٓ وَ طٰسٓ كُنْ لَنَا\nبِطٰسٓمٓ لِلسَّعَادَةِ اَقْبَلَتْ",
+"t": "Bi-Tâhâ ve Yâsîn ve Tâsîn kün lenâ\nBi-Tâsînmîm li's-se'âdeti ekbelet",
+"m": "Tâhâ, Yâsîn ve Tâsîn hürmetine bizim için ol; Tâsîn Mîm hürmetine saadet yöneldi.",
+"n": 51,
+"e": true
+},
+{
+"a": "وَ كَافٍ وَ هَايَاءٍ وَ عَيْنٍ وَ صَادِهَا\nكِفَايَتُنَا مِنْ كُلِّ عَيْنٍ بِنَا حَوَتْ",
+"t": "Ve kâfin ve hâyâ'in ve aynin ve sâdihâ\nKifâyetünâ min külli aynin binâ havet",
+"m": "Kâf, Hâ, Yâ, Ayn ve Sâd hürmetine; her gözden (nazardan) korunmamıza yeterli olsun.",
+"n": 52,
+"e": true
+},
+{
+"a": "بِحَام۪يمَ عَيْنٍ ثُمَّ س۪ينٍ وَ قَافِهَا\nحِمَايَتُنَا مِنْ كُلِّ سُوءٍ بِشَلْمَهَتْ",
+"t": "Bihâmîme aynin sümme sînin ve kâfihâ\nHimâyetünâ min külli sû'in bişelmehet",
+"m": "Hâ Mîm, Ayn, Sîn ve Kâf hürmetine; “Şelmehet” ile her kötülükten korunmamız olsun.",
+"n": 53,
+"e": true
+},
+{
+"a": "بِقَافٍ وَ نُونٍ ثُمَّ حَام۪يمٍ بَعْدَهَا\nوَ ف۪ى سُورَةِ الدُّخَانِ سِرًّا قَدْ اُحْكِمَتْ",
+"t": "Bikâfin ve nûnin sümme hâmîmin be'dehâ\nVe fî sûrati'd-dühâni sirran kad ühkimet",
+"m": "Kâf, Nûn ve ardından Hâ Mîm hürmetine; Duhân sûresinde sır olarak sağlamlaştırıldı.",
+"n": 54,
+"e": true
+},
+{
+"a": "بِاَلِفٍ وَ لَامٍ وَ النِّسَاءِ وَ عُقُودِهَا\nوَ ف۪ى سُورَةِ الْاَنْعَامِ وَ النُّورِ نُوِّرَتْ",
+"t": "Bielifin ve lâmin ve'n-nisâ'i ve ukûdihâ\nVe fî sûrati'l-en'âmi ve'n-nûri nüvvirat",
+"m": "Elif Lâm, Nisâ ve Mâide (Ukûd) hürmetine; En’âm ve Nûr sûrelerinde nurlandırıldı.",
+"n": 55,
+"e": true
+},
+{
+"a": "وَ اَلِفٍ وَ لَامٍ ثُمَّ رَاءٍ بِسِرِّهَا\nعَلَوْتُ بِنُورِ الْاِسْمِ مِنْ كُلِّ مَا جَنَتْ",
+"t": "Ve elifin ve lâmin sümme râ'in bisirrihâ\nAlevtü binûri'l-ismi min külli mâ cenet",
+"m": "Elif, Lâm ve Râ’nın sırrıyla; işlenen her (kötülük)ten ismin nuruyla yükseldim.",
+"n": 56,
+"e": true
+},
+{
+"a": "وَ اَلِفٍ وَ لَامٍ ثُمَّ م۪يمٍ وَ رَائِهَا\nاِلٰى مَجْمَعِ الْاَرْوَاحِ وَ الرُّوحِ قَدْ عَلَتْ",
+"t": "Ve elifin ve lâmin sümme mîmin ve râ'ihâ\nİlâ mecme'i'l-ervâhi ve'r-rûhi kad alet",
+"m": "Elif, Lâm, Mîm ve Râ hürmetine; ruhların toplandığı yere, ruh yükseldi.",
+"n": 57,
+"e": true
+},
+{
+"a": "بِسِرِّ حَوَام۪يمِ الْكِتَابِ جَم۪يعِهَا\nعَلَيْكَ بِفَضْلِ النُّورِ يَا نُورُ اُقْسِمَتْ",
+"t": "Bisirri havâmîmi'l-kitâbi cemî'ihâ\nAleyke bifedli'n-nûri yâ nûru üksimet",
+"m": "Kitabın bütün Hâ Mîm’lerinin sırrı hürmetine; ey Nur, nurun fazlıyla Sana yemin edildi.",
+"n": 58,
+"e": true
+},
+{
+"a": "بِعَمَّ عَبَسَ وَ النَّازِعَاتِ وَ طَارِقٍ\nوَ ف۪ى وَالسَّمَاءِ ذَاتِ الْبُرُوجِ وَ زُلْزِلَتْ",
+"t": "Bi'amme abese ve'n-nâzi'âti ve târik\nVe fî ve's-semâ'i zâti'l-bürûci ve zülzilet",
+"m": "Amme, Abese, Nâziât ve Târık hürmetine; Bürûc ve Zilzâl sûreleri hürmetine.",
+"n": 59,
+"e": true
+},
+{
+"a": "بِحَقِّ تَبَارَكَ ثُمَّ نُونٍ وَ سَائِلٍ\nوَ ف۪ى سُورَةِ التَّهْم۪يزِ وَ الشَّمْسِ كُوِّرَتْ",
+"t": "Bihakki tebârake sümme nûnin ve sâ'il\nVe fî sûrati't-tehmîzi ve'ş-şemsi küvvirat",
+"m": "Tebâreke, sonra Nûn ve Seâle sâil hürmetine; Hümeze ve Tekvîr sûreleri hürmetine.",
+"n": 60,
+"e": true
+},
+{
+"a": "وَ بِالذَّارِيَاتِ الذَّرِّ وَ النَّجْمِ اِذَا هَوٰى\nوَ بِاقْتَرَبَتْ لِيَ الْاُمُورُ تَقَرَّبَتْ",
+"t": "Ve bi'z-zâriyâti'z-zerri ve'n-necmi izâ hevâ\nVe bikterabet liye'l-ümûru tekarrabet",
+"m": "Zâriyât ve Necm (izâ hevâ) hürmetine; İkterebe (Kamer) ile işlerim bana yaklaştı.",
+"n": 61,
+"e": true
+},
+{
+"a": "وَ ف۪ى سُوَرِ الْقُرْاٰنِ حِزْبًا وَ اٰيَةً\nعَدَدَ مَا قَرَأَ الْقَارِى وَ مَا قَدْ تَنَزَّلَتْ",
+"t": "Ve fî süveri'l-Kur'âni hizben ve âye\nAdede mâ kara'e'l-kârî ve mâ kad tenezzelet",
+"m": "Kur’an sûrelerindeki her hizb ve âyet sayısınca; okuyucunun okuduğu ve inen her şey sayısınca.",
+"n": 62,
+"e": true
+},
+{
+"a": "فَاَسْئَلُكَ يَا مَوْلَاىَ بِفَضْلِكَ الَّذ۪ى\nعَلٰى كُلِّ مَا اَنْزَلْتَ كُتُبًا تَفَضَّلَتْ",
+"t": "Fees'elüke yâ mevlâye bifedlike'llezî\nAlâ külli mâ enzelte kütüben tefeddalet",
+"m": "Ey Mevlâm, indirdiğin kitaplar üzerine lütfettiğin faziletin hürmetine Senden istiyorum.",
+"n": 63,
+"e": true
+},
+{
+"a": "بِاَهِيًّا شَرَاهِيًّا اَذُونَاىِ صَبْوَةٍ\nاَصْبَاوُتٍ اٰلِ شَدَّاىَ اَقْسَمْتُ بِطَيْطَغَتْ",
+"t": "Biehiyyen şerâhiyyen ezûnâyi sabve\nEsbâvütin âli şeddâye eksemtü bitaytağat",
+"m": "Ehiyyen, Şerâhiyyen, Ezûnây, Sabveh; Esbâvüt, Âl Şeddây isimleriyle “Taytağat” ile yemin ettim.",
+"n": 64,
+"e": true
+},
+{
+"a": "بِسِرِّ بُدُوحٍ اَجْهَزَطٍ بَطَدٍ زَهَجٍ\nبِوَاحٍ الْوَحَا بِالْفَتْحِ وَ النَّصْرِ اَسْرَعَتْ",
+"t": "Bisirri büdûhin echezetin betadin zehec\nBivâhin el-vehâ bi'l-fethi ve'n-nesri esra'at",
+"m": "Bedûh, Echezet, Betad, Zehec sırrı hürmetine; Vâh ile, çabucak, fetih ve zafer hızla geldi.",
+"n": 65,
+"e": true
+},
+{
+"a": "بِنُورِ فَجَشٍ مَعَ ثَطْخَزٍ يَا سَيِّد۪ى\nوَ بِالْاٰيَةِ الْكُبْرٰى اَمِنّ۪ى مِنَ الْفَجَتْ",
+"t": "Binûri feceşin me'a sethazin yâ seyyidî\nVe bi'l-âyeti'l-kübrâ eminnî mine'l-fecet",
+"m": "Efendim, Feceş ve Sethaz nuruyla; büyük âyet hürmetine beni sıkıntıdan emin kıl.",
+"n": 66,
+"e": true
+},
+{
+"a": "بِحَقِّ فَقَجٍ مَعَ مَخْمَةٍ يَا اِلٰهَنَا\nبِاَسْمَائِكَ الْحُسْنٰى اَجِرْن۪ى مِنَ الشَّتَتْ",
+"t": "Bihakki fekacin me'a mehmetin yâ ilâhenâ\nBiesmâ'ike'l-husnâ ecirnî mine'ş-şetet",
+"m": "İlâhımız, Fekac ve Mahme hakkı için; güzel isimlerin hürmetine beni dağınıklıktan koru.",
+"n": 67,
+"e": true
+},
+{
+"a": "حُرُوفٌ لِبَهْرَامٍ عَلَتْ وَ تَشَامَخَتْ\nوَاسْمُ عَصَا مُوسٰى بِهِ الظُّلْمَةُ انْجَلَتْ",
+"t": "Hurûfün libehrâmin alet ve teşâmehat\nVâsmü asâ mûsâ bihi'z-zulmetü'ncelet",
+"m": "Behrâm’ın harfleri yüceldi ve yükseldi; Mûsâ’nın asâsının ismiyle karanlık açıldı.",
+"n": 68,
+"e": true
+},
+{
+"a": "تَوَسَّلْتُ يَا رَبِّ اِلَيْكَ بِسِرِّهَا\nتَوَسُّلَ ذ۪ى ذُلٍّ بِهِ النَّاسُ اهْتَدَتْ",
+"t": "Tevesseltü yâ rabbi ileyke bisirrihâ\nTevessüle zî züllin bihi'n-nâsü'htedet",
+"m": "Ya Rabbî, bu harflerin sırrıyla Sana yalvardım; insanların onunla hidayet bulduğu, zelil bir kulun yalvarışı gibi.",
+"n": 69,
+"e": true
+},
+{
+"a": "حُرُوفٌ بِمَعْنَاهَا لَهَا الْفَضْلُ شُرِّفَتْ\nمَدَى الدَّهْرِ وَ الْاَيَّامِ يَا رَبِّ انْحَنَتْ",
+"t": "Hurûfün bime'nâhâ leha'l-fedlü şürrifet\nMeda'd-dehri ve'l-eyyâmi yâ rabbi'nhanet",
+"m": "Mânâlarıyla şereflenen, faziletli harfler; zaman ve günler boyunca, ya Rabbî, (onlara) eğildi.",
+"n": 70,
+"e": true
+},
+{
+"a": "دَعَوْتُكَ يَا اَللّٰهُ حَقًّا وَ اِنَّن۪ى\nتَوَسَّلْتُ بِالْاٰيَاتِ جَمْعًا بِمَا حَوَتْ",
+"t": "De'avtüke yâ Allâhü hakkan ve innenî\nTevesseltü bi'l-âyâti cem'an bimâ havet",
+"m": "Allah’ım, Sana hakkıyla dua ettim; içerdikleriyle bütün âyetleri vesile ederek yalvardım.",
+"n": 71,
+"e": true
+},
+{
+"a": "فَتِلْكَ حُرُوفُ النُّورِ فَاجْمَعْ خَوَاصَّهَا\nوَ حَقِّقْ مَعَان۪يهَا بِهَا الْخَيْرُ تُمِّمَتْ",
+"t": "Fetilke hurûfü'n-nûri fâcme' havâssahâ\nVe hakkik me'ânîhâ biha'l-hayru tümmimet",
+"m": "İşte bunlar nur harfleridir; onların hassalarını topla, mânâlarını gerçekleştir; hayır onlarla tamamlandı.",
+"n": 72,
+"e": true
+},
+{
+"a": "وَ اَحْضِرْن۪ى عَوْنًا خَد۪يمًا مُسَخَّرًا\nطُهَيْمَفَيَائ۪يلُ بِهِ الْكُرْبَةُ انْجَلَتْ",
+"t": "Ve ehdirnî avnen hadîmen müsehharan\nTuheymefeyâ'îlü bihi'l-kürbetü'ncelet",
+"m": "Bana emre amade bir yardımcı hizmetçi gönder; Tuheymefeyâîl ki onunla sıkıntı açıldı.",
+"n": 73,
+"e": true
+},
+{
+"a": "فَسَخِّرْ ل۪ى ف۪يهَا خَد۪يمًا يُط۪يعُن۪ى\nبِفَضْلِ حُرُوفِ اُمِّ الْكِتَابِ وَ مَا تَلَتْ",
+"t": "Fesehhir lî fîhâ hadîmen yütî'unî\nBifedli hurûfi ümmi'l-kitâbi ve mâ telet",
+"m": "Ümmü’l-Kitâb’ın (Fâtiha’nın) harflerinin ve okunanların fazileti hürmetine bana itaat eden bir hizmetçi musahhar kıl.",
+"n": 74,
+"e": true
+},
+{
+"a": "وَ اَسْئَلُكَ يَا مَوْلَاىَ ف۪ى اِسْمِكَ الَّذ۪ى\nبِه۪ اِذَا دُعِيَ جَمْعُ الْاُمُورِ تَيَسَّرَتْ",
+"t": "Ve es'elüke yâ mevlâye fî ismike'llezî\nBihî izâ dü'iye cem'u'l-ümûri teyesserat",
+"m": "Ey Mevlâm, öyle bir isminle Senden istiyorum ki onunla dua edilince bütün işler kolaylaşır.",
+"n": 75,
+"e": true
+},
+{
+"a": "اِلٰه۪ى فَارْحَمْ ضَعْف۪ى وَ اغْفِرْ ل۪ى زَلَّت۪ى\nبِمَا قَدْ دَعَتْكَ الْاَنْبِيَاءُ وَ تَوَسَّلَتْ",
+"t": "İlâhî fârham da'fî ve'ğfir lî zelletî\nBimâ kad de'atke'l-enbiyâ'ü ve tevesselet",
+"m": "İlâhî, zayıflığıma merhamet et, sürçmemi bağışla; peygamberlerin Sana dua edip yalvardıkları şeyler hürmetine.",
+"n": 76,
+"e": true
+},
+{
+"a": "اَيَا خَالِق۪ى يَا سَيِّد۪ى اِقْضِ حَاجَت۪ى\nاِلَيْكَ اُمُور۪ى يَا اِلٰه۪ى تَسَلَّمَتْ",
+"t": "Eyâ hâlikî yâ seyyidî ikdi hâcetî\nİleyke ümûrî yâ ilâhî tesellemet",
+"m": "Ey Yaratanım, ey Efendim, ihtiyacımı gider; İlâhî, işlerim Sana teslim edildi.",
+"n": 77,
+"e": true
+},
+{
+"a": "تَوَسَّلْتُ يَا رَبِّ اِلَيْكَ بِاَحْمَدَا ﷺ\nوَ اَسْمَائِكَ الْحُسْنٰى الَّت۪ى هِيَ جُمِّعَتْ",
+"t": "Tevesseltü yâ rabbi ileyke biehmedâ (s.a.v.)\nVe esmâ'ike'l-husna'lletî hiye cümmi'at",
+"m": "Ya Rabbî, Ahmed (s.a.v.) ile ve toplanmış güzel isimlerinle Sana yalvardım.",
+"n": 78,
+"e": true
+},
+{
+"a": "فَجُدْ وَ اعْفُ وَ اَصْفَحْ يَا اِلٰه۪ى بِتَوْبَةٍ\nعَلٰى عَبْدِكَ الْمِسْك۪ينِ مِنْ نَظْرَةٍ عَبَتْ",
+"t": "Fecüd ve'fü ve esfeh yâ ilâhî bitevbe\nAlâ abdike'l-miskîni min nezratin abet",
+"m": "İlâhî, cömertlik et, affet, tövbe ile yüz çevirme; boş bir bakıştan (gelen hatadan) bu miskin kuluna.",
+"n": 79,
+"e": true
+},
+{
+"a": "وَ وَفِّقْن۪ى لِلْخَيْرِ وَ الصِّدْقِ وَ التُّقٰى\nوَ اَسْكِنَّن۪ى الْفِرْدَوْسَ مَعَ فِرْقَةٍ عَلَتْ",
+"t": "Ve veffiknî li'l-hayri ve's-sidki ve't-tükâ\nVe eskinneni'l-firdevse me'a firkatin alet",
+"m": "Beni hayra, doğruluğa ve takvaya muvaffak kıl; yüce bir topluluk ile beni Firdevs’e yerleştir.",
+"n": 80,
+"e": true
+},
+{
+"a": "وَ كُنْ ب۪ى رَؤُوفًا ف۪ى حَيَات۪ى وَ بَعْدَمَا\nاَمُوتُ وَ اَلْقٰى ظُلْمَةَ الْقَبْرِ انْجَلَتْ",
+"t": "Ve kün bî ra'ûfen fî hayâtî ve be'demâ\nEmûtü ve el-kâ zulmete'l-kabri'ncelet",
+"m": "Hayatımda ve öldükten sonra bana şefkatli ol; kabrin karanlığıyla karşılaştığımda o karanlık açılsın.",
+"n": 81,
+"e": true
+},
+{
+"a": "وَ ف۪ى الْحَشْرِ بَيِّضْ يَا اِلٰه۪ى صَح۪يفَت۪ى\nوَ ثَقِّلْ مَوَاز۪ين۪ى بِلُطْفِكَ اِنْ خَفَّتْ",
+"t": "Ve fi'l-haşri beyyid yâ ilâhî sahîfetî\nVe sekkil mevâzînî bilütfike in haffet",
+"m": "İlâhî, mahşerde sayfamı ağart; hafif gelirse lütfunla terazimi ağırlaştır.",
+"n": 82,
+"e": true
+},
+{
+"a": "وَ جَوِّزْن۪ى حَدَّ الصِّرَاطِ مُهَرْوِلًا\nوَ احْمِن۪ى مِنْ حَرِّ نَارٍ وَ مَا حَوَتْ",
+"t": "Ve cevviznî hadde's-sirâti mühervilen\nVe'hminî min harri nârin ve mâ havet",
+"m": "Sıratın keskin yerinden beni koşarak geçir; ateşin sıcağından ve içindekilerden beni koru.",
+"n": 83,
+"e": true
+},
+{
+"a": "وَ سَامِحْن۪ى مِنْ كُلِّ ذَنْبٍ جَنَيْتُهُ\nوَ اغْفِرْ خَط۪يئَات۪ى الْعِظَامَ وَ اِنْ عَلَتْ",
+"t": "Ve sâmihnî min külli zenbin ceneytüh\nVe'ğfir hatî'âti'l-'izâme ve in alet",
+"m": "İşlediğim her günahtan beni bağışla; büyük de olsa ağır hatalarımı affet.",
+"n": 84,
+"e": true
+},
+{
+"a": "فَهٰذَا خَوَاتِمُهُنَّ مَنْ قَدْ خَصَّصْتُهَا\nبِسِرٍّ مِنَ الْاَسْرَارِ ف۪ى اللَّوْحِ اُنْزِلَتْ",
+"t": "Fehâzâ havâtimühünne men kad hassastühâ\nBisirrin mine'l-esrâri fi'l-levhi ünzilet",
+"m": "İşte bunlar mühürlerdir ki onları, Levh’e indirilmiş sırlardan bir sırla tahsis ettim.",
+"n": 85,
+"e": true
+},
+{
+"a": "ثَلَاثُ عِصِيٍّ بَعْدَ خَاتَمٍ صُفِّقَتْ\nعَلٰى رَأْسِهَا مِثْلُ السِّهَامِ تَقَوَّمَتْ",
+"t": "Selâsü isiyyin be'de hâtemin suffikat\nAlâ ra'sihâ mislü's-sihâmi tekavvemet",
+"m": "Bir mühürden sonra sıralanmış üç asâ; başlarında oklar gibi dikilmiş (işaretler).",
+"n": 86,
+"e": true
+},
+{
+"a": "وَ م۪يمٌ طَام۪يمٌ س۪ينٌ اَبْتَرُ ثُمَّ سُلَّمٌ\nوَ ف۪ى وَسَطِهَا بِالْجَرَّتَيْنِ تَشَرْبَكَتْ",
+"t": "Ve mîmün tâmîmün sînün ebteru sümme süllem\nVe fî vesetihâ bi'l-cerrateyni teşerbeket",
+"m": "Mîm, kör (kuyruksuz) Mîm, sonra kesik Sîn ve merdiven; ortalarında iki testi şeklinde birleşti.",
+"n": 87,
+"e": true
+},
+{
+"a": "وَ اَرْبَعَةٌ تَحْكِى الْاَنَامِلَ بَعْدَهَا\nتُش۪يرُ اِلَى الْخَيْرَاتِ وَ الرِّزْقِ جُمِّعَتْ",
+"t": "Ve erbe'atün tehki'l-enâmile be'dehâ\nTüşîru ila'l-hayrâti ve'r-rizki cümmi'at",
+"m": "Ardından parmaklara benzeyen dört (işaret); hayırlara ve toplanmış rızka işaret eder.",
+"n": 88,
+"e": true
+},
+{
+"a": "وَ هَاءٌ شَق۪يقٌ ثُمَّ وَاوٌ مُقَوَّسٌ\nكَاَنْبُوبِ حَجَّامٍ مِنَ السِّرِّ قَدْ حَوَتْ",
+"t": "Ve hâ'ün şekîkun sümme vâvün mükavves\nKeenbûbi haccâmin mine's-sirri kad havet",
+"m": "Yarık bir Hâ, sonra kambur bir Vâv; hacamatçının borusu gibi, sırrı içine aldı.",
+"n": 89,
+"e": true
+},
+{
+"a": "وَ اٰخِرُهَا مِثْلُ الْاَوَائِلِ خَاتَمٌ\nخُمَاسِيُّ اَرْكَانٍ بِهِ السِّرُّ قَدْ حَوَتْ",
+"t": "Ve âhiruhâ mislü'l-evâ'ili hâtem\nHumâsiyyü erkânin bihi's-sirru kad havet",
+"m": "Sonuncusu da ilkleri gibi bir mühür; beş köşeli, sır onda toplandı.",
+"n": 90,
+"e": true
+},
+{
+"a": "فَعَدِّلْهُ مِنْ بَعْدِ عَشْرٍ ثَلَاثَةً\nوَ لَا تَكُ ف۪ى اِحْصَائِهَا مُتَوَهِّمَتْ",
+"t": "Fe'addilhü min be'di aşrin selâse\nVe lâ tekü fî ihsâ'ihâ mütevehhimet",
+"m": "Onu ondan sonra üç olarak düzgünce say; sayısında şüpheye düşme.",
+"n": 91,
+"e": true
+},
+{
+"a": "ثَلَاثٌ مِنَ التَّوْرٰيةِ لَا شَكَّ اَرْبَعٌ\nوَ اَرْبَعٌ مِنْ اِنْج۪يلِ ع۪يسَى بْنِ مَرْيَمَتْ",
+"t": "Selâsün mine't-tevrâti lâ şekke erbe'\nVe erbe'un min incîli îsâ bni meryemet",
+"m": "Tevrat’tan üç ve şüphesiz dört; Meryem oğlu Îsâ’nın İncil’inden dört.",
+"n": 92,
+"e": true
+},
+{
+"a": "وَ خَمْسٌ مِنَ الْقُرْاٰنِ هُنَّ تَمَامُهَا\nاِلٰى كُلِّ مَخْلُوقٍ فَص۪يحٍ وَ اَبْكَمَتْ",
+"t": "Ve hamsün mine'l-Kur'âni hünne temâmühâ\nİlâ külli mehlûkin fesîhin ve ebkemet",
+"m": "Kur’an’dan beş ki tamamı onlardır; konuşan ve dilsiz bütün yaratılmışlara.",
+"n": 93,
+"e": true
+},
+{
+"a": "فَهٰذَا اِسْمُ اللّٰهِ جَلَّ جَلَالُهُ\nوَ اَسْمَائُهُ عِنْدَ الْبَرِيَّةِ قَدْ سَمَتْ",
+"t": "Fehâzâ ismü'llâhi celle celâlüh\nVe esmâ'ühü inde'l-beriyyeti kad semet",
+"m": "İşte bu, celâli yüce Allah’ın ismidir; isimleri yaratılmışlar katında yücelmiştir.",
+"n": 94,
+"e": true
+},
+{
+"a": "فَهٰذَا اِسْمُ اللّٰهِ يَا قَارِئُ انْتَبِهْ\nوَ لَا تَرْتَدِدْ تَبْل۪ى لِرُوحِكَ بِالْخَبَتْ",
+"t": "Fehâzâ ismü'llâhi yâ kâri'ü'ntebih\nVe lâ tertedid teblî lirûhike bi'l-habet",
+"m": "İşte bu, Allah’ın ismidir; ey okuyucu dikkat et; dönme, yoksa ruhunu kötülükle imtihana sokarsın.",
+"n": 95,
+"e": true
+},
+{
+"a": "فَهٰذَا اِسْمُ اللّٰهِ يَا جَاهِلُ اعْتَقِدْ\nوَ اِيَّاكَ تَشْكُكْ تَتْلُفُ الرُّوحَ وَ الْجَنَتْ",
+"t": "Fehâzâ ismü'llâhi yâ câhilü'tekid\nVe iyyâke teşkük tetlüfü'r-rûha ve'l-cenet",
+"m": "İşte bu, Allah’ın ismidir; ey bilmeyen, inan; şüpheye düşmekten sakın, ruhu ve cenneti kaybedersin.",
+"n": 96,
+"e": true
+},
+{
+"a": "فَخُذْ هٰذِهِ الْاَسْمَاءَ حَقًّا وَ اَخْفِهَا\nفَف۪يهَا مِنَ الْاَسْرَارِ مَا لَا بِهِ لَوَتْ",
+"t": "Fehuz hâzihi'l-esmâ'e hakkan ve ehfihâ\nFefîhâ mine'l-esrâri mâ lâ bihi levet",
+"m": "Bu isimleri hakkıyla al ve gizle; onlarda öyle sırlar var ki (kimse) onlara eğilemez.",
+"n": 97,
+"e": true
+},
+{
+"a": "بِهَا الْعَهْدُ وَ الْم۪يثَاقُ وَ الْوَعْدُ وَ الْقِيَا\nوَ بِالْمِسْكِ وَ الْكَافُورِ حَقًّا قَدْ اُخْدِمَتْ",
+"t": "Biha'l-'ahdü ve'l-mîsâku ve'l-ve'dü ve'l-kiyâ\nVe bi'l-miski ve'l-kâfûri hakkan kad ühdimet",
+"m": "Ahid, misak, vaad ve vefa bunlarladır; misk ve kâfur ile hakkıyla hizmet edildi.",
+"n": 98,
+"e": true
+},
+{
+"a": "وَ لَا تُعْطِ ذَا الْاَسْمَاءِ يَوْمًا لِجَاهِلٍ\nوَ لَوْ كَانَ مَعْ اُنْثٰى لَكَانَتْ بِه۪ سَمَتْ",
+"t": "Ve lâ tü'ti za'l-esmâ'i yevmen licâhil\nVe lev kâne me' ünsâ lekânet bihî semet",
+"m": "Bu isimleri bir gün bile cahile verme; bir kadınla olsa bile onunla yücelirdi.",
+"n": 99,
+"e": true
+},
+{
+"a": "فَاِنْ كَانَ حَامِلُهَا مِنَ الْخَوْفِ هَارِبًا\nفَاَقْبِلْ وَ لَا تَخْشَ الْمُلُوكَ بِمَا حَوَتْ",
+"t": "Fein kâne hâmilühâ mine'l-havfi hâriben\nFeekbil ve lâ tehşe'l-mülûke bimâ havet",
+"m": "Taşıyıcısı korkudan kaçan biri ise; yönel, sahip oldukları ile padişahlardan korkma.",
+"n": 100,
+"e": true
+},
+{
+"a": "فَاِنْ كَانَ مَصْرُوعًا مِنَ الْجِنِّ وَاقِعًا\nفَحَام۪يمَ حَرْفُ الْعَيْنِ يَا صَاحُ قُطِّعَتْ",
+"t": "Fein kâne mesrû'an mine'l-cinni vâki'an\nFehâmîme harfü'l-'ayni yâ sâhu kutti'at",
+"m": "Eğer cinden çarpılmış biri ise; ey dost, Hâ Mîm ile Ayn harfi ayrı ayrı (yazılır).",
+"n": 101,
+"e": true
+},
+{
+"a": "فَتَرْسِمُ مِنْ فَوْقِ الْجَب۪ينِ حُرُوفَهَا\nفَهَاهِيَ اِسْمُ اللّٰهِ جَم۪يعًا تَفَضَّلَتْ",
+"t": "Fetersimü min fevki'l-cebîni hurûfehâ\nFehâhiye ismü'llâhi cemî'an tefeddalet",
+"m": "Harflerini alnın üstüne çizersin; işte Allah’ın ismi tamamen lütfetti.",
+"n": 102,
+"e": true
+},
+{
+"a": "وَ اِنْ كَانَ اِنْسَانًا يَخَافُ عَدُوَّهُ\nوَ لَا تَخْشَ مِنْ بَاْسِ الْمُلُوكِ وَ لَوْ طَغَتْ",
+"t": "Ve in kâne insânen yehâfü adüvveh\nVe lâ tehşe min bâsi'l-mülûki ve lev tağat",
+"m": "Eğer düşmanından korkan bir insan ise; azsalar da padişahların gücünden korkmasın.",
+"n": 103,
+"e": true
+},
+{
+"a": "فَاِنْ كَانَ هٰذَا الْاِسْمَ ف۪ى مَالِ تَاجِرٍ\nفَاَمْوَالُهُ بِالْخَيْرِ وَ الْجُودِ قَدْ نَمَتْ",
+"t": "Fein kâne hâza'l-isme fî mâli tâcir\nFeemvâlühü bi'l-hayri ve'l-cûdi kad nemet",
+"m": "Eğer bu isim bir tüccarın malında olursa; malları hayır ve cömertlikle çoğalır.",
+"n": 104,
+"e": true
+},
+{
+"a": "وَ اِنْ كُنْتَ حَامِلَهَا مِنَ الْخَوْفِ هَارِبًا\nفَاَقْبِلْ وَ لَا تَخْشَ فَتَاْمَنْ مِنَ الْخَبَتْ",
+"t": "Ve in künte hâmilehâ mine'l-havfi hâriben\nFeekbil ve lâ tehşe fetâmen mine'l-habet",
+"m": "Eğer korkudan kaçan biri olarak onu taşıyorsan; yönel, korkma; kötülükten emin olursun.",
+"n": 105,
+"e": true
+},
+{
+"a": "فَيَا حَامِلَ الْاِسْمِ الَّذ۪ى جَلَّ قَدْرُهُ\nتَوَقَّ بِه۪ كُلَّ الْاُمُورِ تَسَلَّمَتْ",
+"t": "Feyâ hâmile'l-ismi'llezî celle kadruh\nTevekka bihî külle'l-ümûri tesellemet",
+"m": "Ey kadri yüce ismi taşıyan! Onunla her işten korun; (işler) teslim olur.",
+"n": 106,
+"e": true
+},
+{
+"a": "فَقَاتِلْ وَ لَا تَخْشَ وَ حَارِبْ وَ لَا تَخَفْ\nوَ دُسْ كُلَّ اَرْضٍ بِالْوُحُوشِ تَعَمَّرَتْ",
+"t": "Fekâtil ve lâ tehşe ve hârib ve lâ tehaf\nVe düs külle erdin bi'l-vühûşi te'ammerat",
+"m": "Savaş, korkma; mücadele et, endişe etme; vahşi hayvanlarla dolu her yere bas.",
+"n": 107,
+"e": true
+},
+{
+"a": "وَ اَقْبِلْ وَ لَا تَهْرَبْ وَ خَاصِمْ مَنْ تَشَاءُ\nوَ لَا تَخْشَ بَاْسًا لِلْمُلُوكِ وَ لَوْ حَوَتْ",
+"t": "Ve ekbil ve lâ tehrab ve hâsim men teşâ'\nVe lâ tehşe bâsen li'l-mülûki ve lev havet",
+"m": "Yönel, kaçma; dilediğinle mücadele et; padişahların gücünden korkma, ne kadar toplasalar da.",
+"n": 108,
+"e": true
+},
+{
+"a": "فَلَا حَيَّةٌ تَخْشٰى وَ لَا عَقْرَبٌ تَرٰى\nوَ لَا اَسَدٌ يَاْت۪ى اِلَيْكَ بِهَمْهَمَتْ",
+"t": "Felâ hayyetün tehşâ ve lâ akrabün terâ\nVe lâ esedün yâtî ileyke bihemhemet",
+"m": "Ne yılandan kork ne akrep gör; ne de kükreyerek sana gelen aslandan.",
+"n": 109,
+"e": true
+},
+{
+"a": "وَ لَا تَخْشَ مِنْ سَيْفٍ وَ لَا طَعْنِ خَنْجَرٍ\nوَ لَا تَخْشَ مِنْ رُمْحٍ وَ لَا شَرِّ اَسْهُمَتْ",
+"t": "Ve lâ tehşe min seyfin ve lâ ta'ni hancer\nVe lâ tehşe min rumhin ve lâ şerri eshümet",
+"m": "Kılıçtan da hançer darbesinden de korkma; mızraktan da okların kötülüğünden de korkma.",
+"n": 110,
+"e": true
+},
+{
+"a": "جَزَا مَنْ قَرَاَ هٰذَا شَفَاعَةُ اَحْمَدٍ ﷺ\nوَ يُحْشَرُ ف۪ى الْجَنَّاتِ مَعَ حُورٍ صُفِّفَتْ",
+"t": "Cezâ men karae hâzâ şefâ'atü ehmedin (s.a.v.)\nVe yühşeru fi'l-cennâti me'a hûrin suffifet",
+"m": "Bunu okuyanın mükâfatı Ahmed’in (s.a.v.) şefaatidir; sıra sıra hurilerle cennetlere haşrolunur.",
+"n": 111,
+"e": true
+},
+{
+"a": "وَ اعْلَمْ بِاَنَّ الْمُصْطَفٰى ﷺ خَيْرُ مُرْسَلٍ\nوَ اَفْضَلُ خَلْقِ اللّٰهِ مَنْ قَدْ تَفَرَّقَتْ",
+"t": "Ve'lem bienne'l-müstafâ (s.a.v.) hayru mürsel\nVe efdalü halki'llâhi men kad teferrakat",
+"m": "Bil ki Mustafa (s.a.v.) peygamberlerin en hayırlısıdır; Allah’ın dağıttığı yaratılmışların en faziletlisidir.",
+"n": 112,
+"e": true
+},
+{
+"a": "وَ صَدِّرْ بِه۪ مِنْ جَاهِه۪ كُلَّ حَاجَةٍ\nوَ سَلْهُ لِكَىْ تَنْجُو مِنَ الْجَوْرِ وَ الطَّغَتْ",
+"t": "Ve saddir bihî min câhihî külle hâce\nVe selhü likâ tencû mine'l-cevri ve't-tağat",
+"m": "Onun yüce makamıyla her ihtiyacını öne koy; zulümden ve azgınlıktan kurtulmak için Ondan iste.",
+"n": 113,
+"e": true
+},
+{
+"a": "وَ صَلِّ اِلٰه۪ى كُلَّ يَوْمٍ وَ سَاعَةٍ\nعَلَى الْمُصْطَفَى الْمُخْتَارِ مَا نَسْمَةٌ سَمَتْ",
+"t": "Ve salli ilâhî külle yevmin ve sâ'a\nAla'l-müstafa'l-mühtâri mâ nesmetün semet",
+"m": "İlâhî, her gün ve her saat, bir nefes yükseldikçe seçilmiş Mustafa’ya salât et.",
+"n": 114,
+"e": true
+},
+{
+"a": "وَ صَلِّ عَلَى الْمُخْتَارِ وَ الْاٰلِ كُلِّهِمْ\nكَعَدِّ نَبَاتِ الْاَرْضِ وَ الرّ۪يحِ مَا سَرَتْ",
+"t": "Ve salli ala'l-mühtâri ve'l-âli küllihim\nKe'addi nebâti'l-erdi ve'r-rîhi mâ serat",
+"m": "Yeryüzünün bitkileri ve esen rüzgârlar sayısınca Muhtâr’a ve bütün âline salât et.",
+"n": 115,
+"e": true
+},
+{
+"a": "وَ صَلِّ صَلَاةً تَمْلَاُ الْاَرْضَ وَ السَّمَاءَ\nكَوَبْلِ غَمَامٍ مَعَ رُعُودٍ تَجَلْجَلَتْ",
+"t": "Ve salli salâten temleü'l-erda ve's-semâ'\nKevebli ğamâmin me'a ru'ûdin tecelcelet",
+"m": "Yeri ve göğü dolduran bir salâtla salât et; gürleyen gök gürültüleriyle yağan bulutun sağanağı gibi.",
+"n": 116,
+"e": true
+},
+{
+"a": "فَيَكْف۪يكَ اَنَّ اللّٰهَ صَلّٰى بِنَفْسِه۪\nوَ اَمْلَاكُهُ صَلَّتْ عَلَيْهِ وَ سَلَّمَتْ",
+"t": "Feyekfîke enne'llâhe sallâ binefsihî\nVe emlâkühü sallet aleyhi ve sellemet",
+"m": "Allah’ın bizzat Ona salât etmesi ve meleklerinin Ona salât ve selâm getirmesi sana yeter.",
+"n": 117,
+"e": true
+},
+{
+"a": "وَ سَلِّمْ عَلَيْهِ دَائِمًا مُتَوَسِّلًا\nمَدَى الدَّهْرِ وَ الْاَيَّامِ مَا شَمْسٌ اَشْرَقَتْ",
+"t": "Ve sellim aleyhi dâ'imen mütevessilen\nMeda'd-dehri ve'l-eyyâmi mâ şemsün eşrakat",
+"m": "Güneş doğdukça, zaman ve günler boyunca Onu vesile ederek daima Ona selâm et.",
+"n": 118,
+"e": true
+},
+{
+"a": "وَ سَلِّمْ عَلَى الْاَطْهَارِ مِنْ اٰلِ هَاشِمٍ\nعَدَدَ مَا حَجَّ الْحَج۪يجُ وَ سَلَّمَتْ",
+"t": "Ve sellim ala'l-ethâri min âli hâşim\nAdede mâ hacce'l-hacîcü ve sellemet",
+"m": "Hacılar haccettikçe ve selâm verdikçe, Hâşim âilesinden olan temizlere selâm et.",
+"n": 119,
+"e": true
+},
+{
+"a": "وَ ارْضَ يَا اِلٰه۪ى عَنْ اَب۪ى بَكْرٍ مَعَ عُمَرَ\nوَ ارْضَ عَلٰى عُثْمَانَ مَعَ حَيْدَرِ الثَّبَتْ",
+"t": "Ve'rda yâ ilâhî an ebî bekrin me'a umer\nVe'rda alâ usmâne me'a hayderi's-sebet",
+"m": "İlâhî, Ebû Bekir ve Ömer’den razı ol; Osman’dan ve sebatlı Haydar’dan (Ali’den) razı ol.",
+"n": 120,
+"e": true
+},
+{
+"a": "كَذَا الْاٰلُ وَ الْاَصْحَابُ جَمْعًا جَم۪يعُهُمْ\nمَعَ الْاَوْلِيَاءِ وَ الصَّالِح۪ينَ وَ مَا حَوَتْ",
+"t": "Keza'l-âlü ve'l-eshâbü cem'an cemî'uhüm\nMe'a'l-evliyâ'i ve's-sâlihîne ve mâ havet",
+"m": "Bütün âl ve ashabdan, velîlerden, sâlihlerden ve onların içine aldıklarından da.",
+"n": 121,
+"e": true
+},
+{
+"a": "مَقَالُ عَلِيٍّ وَ ابْنِ عَمِّ مُحَمَّدٍ ﷺ\nوَ سِرُّ عُلُومٍ لِلْخَلَائِقِ جُمِّعَتْ",
+"t": "Mekâlü aliyyin ve'bni ammi Muhammedin (s.a.v.)\nVe sirru ulûmin li'l-halâ'iki cümmi'at",
+"m": "(Bu kaside) Muhammed’in (s.a.v.) amcasının oğlu Ali’nin sözüdür; yaratılmışlar için toplanmış ilimlerin sırrıdır.",
+"n": 122,
+"e": true
+}
+],
+"audio": {
+"reader": "Hayrat Vakfı",
+"label": "Ses kaydı",
+"path": "dualar/celcelutiye",
+"starts": [
+0.0,
+3.9,
+14.6,
+25.9,
+34.5,
+41.3,
+48.1,
+57.2,
+63.1,
+69.6,
+75.7,
+84.4,
+95.8,
+102.0,
+108.6,
+119.3,
+129.5,
+140.5,
+149.6,
+158.2,
+169.0,
+180.4,
+190.2,
+198.4,
+210.7,
+221.0,
+230.8,
+241.2,
+252.8,
+263.6,
+274.6,
+285.3,
+296.9,
+307.3,
+317.7,
+329.7,
+339.4,
+345.6,
+356.5,
+367.3,
+377.9,
+387.9,
+398.5,
+408.4,
+419.2,
+429.6,
+435.7,
+442.0,
+453.0,
+463.6,
+476.1,
+487.2,
+494.0,
+501.3,
+507.5,
+514.2,
+524.6,
+531.0,
+540.6,
+547.5,
+559.8,
+569.7,
+578.9,
+587.9,
+594.9,
+604.4,
+611.0,
+617.6,
+626.9,
+637.5,
+644.5,
+653.9,
+662.8,
+672.7,
+684.2,
+691.1,
+702.9,
+712.9,
+723.9,
+730.8,
+742.6,
+754.2,
+765.4,
+776.9,
+787.2,
+797.4,
+806.6,
+815.2,
+826.7,
+834.2,
+840.4,
+851.9,
+857.3,
+867.4,
+873.4,
+879.6,
+890.7,
+901.9,
+911.9,
+921.7,
+932.8,
+944.6,
+955.0,
+966.5,
+975.5,
+986.9,
+997.9,
+1003.9,
+1014.8,
+1025.6,
+1031.7,
+1042.2,
+1052.9,
+1062.7,
+1072.7,
+1078.3,
+1089.0,
+1097.1,
+1105.5,
+1114.5,
+1125.0,
+1136.0,
+1148.7
+],
+"duration": 1157.8,
+"sizeMb": 5
+}
+}
