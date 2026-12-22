@@ -1,0 +1,804 @@
+{
+"title": "Evrâd-ı Kudsiyye",
+"approxMeal": true,
+"items": [
+{
+"a": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ",
+"t": "Bismi'llâhi'r-rahmâni'r-rahîm",
+"m": "Rahmân ve Rahîm olan Allah’ın adıyla."
+},
+{
+"a": "اَللّٰهُمَّ اَنْتَ الْمَلِكُ الْحَيُّ الْقَيُّومُ الْحَقُّ الْمُب۪ينُ",
+"t": "Allâhümme ente'l-melikü'l-hayyü'l-kayyûmü'l-hakku'l-mübîn",
+"m": "Allah’ım! Sen hükümranlığı gerçek, diri, her şeyi ayakta tutan, apaçık hak olan Melik’sin.",
+"n": 1,
+"e": true
+},
+{
+"a": "اَلَّذ۪ى لَٓا اِلٰهَ اِلَّٓا اَنْتَ اَنْتَ رَبّ۪ى خَلَقْتَن۪ى وَ اَنَا عَبْدُكَ وَ اَنَا عَلٰى عَهْدِكَ وَ وَعْدِكَ مَا اسْتَطَعْتُ اَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ اَبُٓوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ وَ اَبُٓوءُ بِذَنْب۪ى فَاغْفِرْ ل۪ى ذُنُوب۪ى فَاِنَّهُ لَا يَغْفِرُ الذُّنُوبَ اِلَّٓا اَنْتَ يَا غَفَّارُ يَا غَفُورُ",
+"t": "Ellezî lâ ilâhe illâ ente ente rabbî halektenî ve enâ abdüke ve enâ alâ ahdike ve ve'dike ma'steta'tü e'ûzü bike min şerri mâ sane'tü ebû'ü leke bini'metike aleyye ve ebû'ü bizenbî fâğfir lî zünûbî feinnehü lâ yeğfiru'z-zünûbe illâ ente yâ ğaffâru yâ ğafûr",
+"m": "Senden başka ilâh yoktur. Sen benim Rabbimsin; beni Sen yarattın, ben Senin kulunum. Gücüm yettiğince Sana verdiğim ahde ve vaade bağlıyım. Yaptıklarımın kötülüğünden Sana sığınırım. Bana verdiğin nimetleri itiraf ediyor, günahımı da itiraf ediyorum. Günahlarımı bağışla; çünkü günahları Senden başka bağışlayan yoktur. Ey Gaffâr, ey Gafûr!",
+"n": 2,
+"e": true
+},
+{
+"a": "سُبْحَانَ اللّٰهِ وَ الْحَمْدُ لِلّٰهِ وَ لَٓا اِلٰهَ اِلَّا اللّٰهُ وَ اللّٰهُ اَكْبَرُ وَ لَا حَوْلَ وَ لَا قُوَّةَ اِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظ۪يمِ",
+"t": "Sübhâne'llâhi ve'l-hamdü lillâhi ve lâ ilâhe illa'llâhü ve'llâhü ekberu ve lâ havle ve lâ kuvvete illâ billâhi'l-'aliyyi'l-'azîm",
+"m": "Allah’ı tesbih ederim, hamd Allah’adır, Allah’tan başka ilâh yoktur, Allah en büyüktür. Güç ve kuvvet ancak yüce ve büyük olan Allah iledir.",
+"n": 3,
+"e": true
+},
+{
+"a": "هُوَ الْاَوَّلُ وَ الْاٰخِرُ وَ الظَّاهِرُ وَ الْبَاطِنُ وَ هُوَ بِكُلِّ شَيْءٍ عَل۪يمٌ",
+"t": "Hüve'l-evvelü ve'l-âhiru ve'z-zâhiru ve'l-bâtinü ve hüve bikülli şey'in alîm",
+"m": "O; Evvel’dir, Âhir’dir, Zâhir’dir, Bâtın’dır ve O her şeyi bilendir.",
+"n": 4,
+"e": true
+},
+{
+"a": "لَٓا اِلٰهَ اِلَّا اللّٰهُ وَحْدَهُ لَا شَر۪يكَ لَهُ لَهُ الْمُلْكُ وَ لَهُ الْحَمْدُ يُحْي۪ى وَ يُم۪يتُ وَ هُوَ الْحَيُّ الَّذ۪ى لَا يَمُوتُ بِيَدِهِ الْخَيْرُ وَ هُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ",
+"t": "Lâ ilâhe illa'llâhü vehdehü lâ şerîke lehü lehü'l-mülkü ve lehü'l-hamdü yühyî ve yümîtü ve hüve'l-hayyü'llezî lâ yemûtü biyedihi'l-hayru ve hüve alâ külli şey'in kadîr",
+"m": "Allah’tan başka ilâh yoktur; O tektir, ortağı yoktur. Mülk Onundur, hamd Onadır. O diriltir ve öldürür; O hiç ölmeyen Hayy’dır. Hayır Onun elindedir ve O her şeye kâdirdir.",
+"n": 5,
+"e": true
+},
+{
+"a": "سُبْحَانَكَ يَا عَظ۪يمُ الْمُعَظَّمُ ۞ سُبْحَانَكَ يَا قَيُّومُ الْمُكَرَّمُ ۞ سُبْحَانَكَ يَا بَاعِثُ ۞ سُبْحَانَكَ يَا وَارِثُ ۞ سُبْحَانَكَ يَا قَادِرُ ۞ سُبْحَانَكَ يَا مُقْتَدِرُ",
+"t": "Sübhâneke yâ azîmü'l-mü'azzam · sübhâneke yâ kayyûmü'l-mükerram · sübhâneke yâ bâ'is · sübhâneke yâ vâris · sübhâneke yâ kâdir · sübhâneke yâ müktedir",
+"m": "Seni tesbih ederim ey yüceltilmiş Azîm; ey ikram edilen Kayyûm; ey Bâis (diriltici); ey Vâris; ey Kâdir; ey Muktedir!",
+"n": 6,
+"e": true
+},
+{
+"a": "سُبْحَانَكَ يَا عَالِمَ السِّرِّ وَ الْخَفِيَّاتِ ۞ سُبْحَانَكَ يَا بَاعِثَ مَنْ فِي الْجَدَالَةِ وَ الْمُسْمَكَاتِ ۞ سُبْحَانَكَ يَا مَعْبُودَ جَم۪يعِ الْخَلَٓائِقِ ۞ سُبْحَانَكَ يَا مُقَدِّرَ الْوَجْدِ وَ الصَّوَافِقِ",
+"t": "Sübhâneke yâ âlime's-sirri ve'l-hafiyyât · sübhâneke yâ bâ'ise men fi'l-cedâleti ve'l-müsmekât · sübhâneke yâ me'bûde cemî'i'l-halâ'ik · sübhâneke yâ mükaddira'l-vecdi ve's-savâfik",
+"m": "Seni tesbih ederim ey sırrı ve gizlilikleri bilen; ey yeryüzünde ve göklerde olanları dirilten; ey bütün yaratılmışların mâbudu; ey vecdi ve başa gelenleri takdir eden!",
+"n": 7,
+"e": true
+},
+{
+"a": "سُبْحَانَكَ يَا مَنْ لَا تَطْرَاُ عَلَيْهِ الْاٰفَاتُ ۞ سُبْحَانَكَ يَا مُكَوِّنَ الْاَزْمِنَةِ وَ الْاَوْقَاتِ عَلَا قَدْرُكَ وَ تَعَالَيْتَ عَمَّا يَقُولُ الظَّالِمُونَ عُلُوًّا كَب۪يرًا",
+"t": "Sübhâneke yâ men lâ tetraü aleyhi'l-âfât · sübhâneke yâ mükevvine'l-ezmineti ve'l-evkâti alâ kadruke ve te'âleyte ammâ yekûlü'z-zâlimûne ulüvven kebîran",
+"m": "Seni tesbih ederim ey kendisine hiçbir âfet ilişmeyen; ey zamanları ve vakitleri var eden! Kadrin yücedir; zalimlerin söylediklerinden çok çok yücesin.",
+"n": 8,
+"e": true
+},
+{
+"a": "سُبْحَانَكَ يَا مُعْتِقَ الرِّقَابِ ۞ سُبْحَانَكَ يَا مُسَبِّبَ الْاَسْبَابِ ۞ سُبْحَانَكَ يَا حَيُّ يَا قَيُّومُ الَّذ۪ى لَا يَمُوتُ ۞ سُبْحَانَكَ يَٓا اِلٰه۪ى وَ اِلٰهَ النَّاسُوتِ",
+"t": "Sübhâneke yâ mü'tika'r-rikâb · sübhâneke yâ müsebbibe'l-esbâb · sübhâneke yâ hayyü yâ kayyûmü'llezî lâ yemût · sübhâneke yâ ilâhî ve ilâhe'n-nâsût",
+"m": "Seni tesbih ederim ey boyunları (kulları) azat eden; ey sebepleri yaratan; ey hiç ölmeyen Hayy ve Kayyûm; ey İlâhım ve insan âleminin İlâhı!",
+"n": 9,
+"e": true
+},
+{
+"a": "خَلَقْتَنَا رَبَّنَا بِيَدِكَ وَ فَضَّلْتَنَا عَلٰى كَث۪يرٍ مِنْ خَلْقِكَ فَلَكَ الْحَمْدُ وَ النَّعْمَٓاءُ ۞ وَ لَكَ الطَّوْلُ وَ الْاٰلَٓاءُ ۞ تَبَارَكْتَ رَبَّنَا وَ تَعَالَيْتَ نَسْتَغْفِرُكَ وَ نَتُوبُ اِلَيْكَ",
+"t": "Halektenâ rabbenâ biyedike ve feddaltenâ alâ kesîrin min halkike feleke'l-hamdü ve'n-ne'mâ' · ve leke't-tavlü ve'l-âlâ' · tebârakte rabbenâ ve te'âleyte nesteğfiruke ve netûbü ileyk",
+"m": "Rabbimiz, bizi kudretinle yarattın ve yarattıklarının çoğundan üstün kıldın. Hamd ve nimet Sana mahsustur; lütuf ve ihsanlar da Sanadır. Rabbimiz, Sen ne yücesin, ne mübareksin! Senden bağışlanma diler, Sana tövbe ederiz.",
+"n": 10,
+"e": true
+},
+{
+"a": "اَللّٰهُمَّ اَنْتَ الْاَوَّلُ فَلَا شَيْءَ قَبْلَكَ ۞ وَ اَنْتَ الْاٰخِرُ فَلَا شَيْءَ بَعْدَكَ ۞ وَ اَنْتَ الظَّاهِرُ فَلَا شَيْءَ يُشْبِهُكَ ۞ وَ اَنْتَ الْبَاطِنُ فَلَا شَيْءَ يَرَاكَ ۞ وَ اَنْتَ الْوَاحِدُ بِلَا كَث۪يرٍ ۞ وَ اَنْتَ الْقَادِرُ بِلَا وَز۪يرٍ ۞ وَ اَنْتَ الْمُدَبِّرُ بِلَا مُش۪يرٍ",
+"t": "Allâhümme ente'l-evvelü felâ şey'e kablek · ve ente'l-âhiru felâ şey'e be'dek · ve ente'z-zâhiru felâ şey'e yüşbihük · ve ente'l-bâtinü felâ şey'e yerâk · ve ente'l-vâhidü bilâ kesîr · ve ente'l-kâdiru bilâ vezîr · ve ente'l-müdebbiru bilâ müşîr",
+"m": "Allah’ım! Sen Evvel’sin, Senden önce hiçbir şey yoktur; Sen Âhir’sin, Senden sonra hiçbir şey yoktur; Sen Zâhir’sin, Sana benzeyen hiçbir şey yoktur; Sen Bâtın’sın, hiçbir şey Seni göremez; Sen çokluktan münezzeh tek Vâhid’sin; yardımcıya muhtaç olmayan Kâdir’sin; danışmana ihtiyacı olmayan Müdebbir’sin.",
+"n": 11,
+"e": true
+},
+{
+"a": "قُلِ اللّٰهُمَّ مَالِكَ الْمُلْكِ تُؤْتِى الْمُلْكَ مَنْ تَشَٓاءُ وَ تَنْزِعُ الْمُلْكَ مِمَّنْ تَشَٓاءُ وَ تُعِزُّ مَنْ تَشَٓاءُ وَ تُذِلُّ مَنْ تَشَٓاءُ بِيَدِكَ الْخَيْرُ اِنَّكَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ ۞ تُولِجُ الَّيْلَ فِي النَّهَارِ وَ تُولِجُ النَّهَارَ فِي الَّيْلِ وَ تُخْرِجُ الْحَيَّ مِنَ الْمَيِّتِ وَ تُخْرِجُ الْمَيِّتَ مِنَ الْحَيِّ وَ تَرْزُقُ مَنْ تَشَٓاءُ بِغَيْرِ حِسَابٍ",
+"t": "Kuli'llâhümme mâlike'l-mülki tü'ti'l-mülke men teşâ'ü ve tenzi'u'l-mülke mimmen teşâ'ü ve tü'izzü men teşâ'ü ve tüzillü men teşâ'ü biyedike'l-hayru inneke alâ külli şey'in kadîr · tûlicü'l-leyle fi'n-nehâri ve tûlicü'n-nehâra fi'l-leyli ve tühricü'l-hayye mine'l-meyyiti ve tühricü'l-meyyite mine'l-hayyi ve terzüku men teşâ'ü biğayri hisâb",
+"m": "De ki: Ey mülkün sahibi Allah’ım! Mülkü dilediğine verirsin, dilediğinden alırsın; dilediğini aziz, dilediğini zelil edersin. Hayır Senin elindedir; şüphesiz Sen her şeye kâdirsin. Geceyi gündüze, gündüzü geceye katarsın; ölüden diriyi, diriden ölüyü çıkarırsın; dilediğini hesapsız rızıklandırırsın.",
+"n": 12,
+"e": true
+},
+{
+"a": "سُبْحَانَكَ يَا مَنِ احْتَجَبَ فِي الْاُولٰى عَنْ جَم۪يعِ الْوَرٰى ۞ سُبْحَانَكَ يَا مَنْ تَرَدّٰى بِالْوَقَارِ وَ الْكِبْرِيَٓاءِ ۞ سُبْحَانَكَ يَا مَالِكَ جَم۪يعِ الْاَشْيَٓاءِ",
+"t": "Sübhâneke yâ meni'htecebe fi'l-ûlâ an cemî'i'l-verâ · sübhâneke yâ men teraddâ bi'l-vekâri ve'l-kibriyâ' · sübhâneke yâ mâlike cemî'i'l-eşyâ'",
+"m": "Seni tesbih ederim ey bütün yaratılmışlardan dünyada gizlenen; ey vakar ve kibriyâ ile bürünen; ey bütün eşyanın sahibi!",
+"n": 13,
+"e": true
+},
+{
+"a": "سُبْحَانَكَ يَا مَنْ تَعَزَّزَ بِالْقُدْرَةِ وَ الْعُلٰى ۞ وَ يَا مَنْ يَعْلَمُ مَا فِي الضَّوَاخِى السَّبْعِ وَ الْحُسْنٰى ۞ وَ يَا مَنْ يَعْلَمُ مَا يَتَلَجْلَجُ فِي الصُّدُورِ وَ الْاَحْشَٓاءِ ۞ وَ يَا مَنْ شَرَّفَ الْعُرُوضَ عَلَى الْمُدُنِ وَ الْقُرٰى",
+"t": "Sübhâneke yâ men te'azzeze bi'l-kudrati ve'l-'ulâ · ve yâ men ye'lemü mâ fi'd-davâhi's-seb'i ve'l-husnâ · ve yâ men ye'lemü mâ yeteleclecü fi's-sudûri ve'l-ehşâ' · ve yâ men şerrafe'l-'urûda ala'l-müdüni ve'l-kurâ",
+"m": "Seni tesbih ederim ey kudret ve yücelikle izzet bulan; ey yedi kat yerin derinliklerinde olanı ve güzellikleri bilen; ey göğüslerde ve içlerde dolaşanı bilen; ey ülkelerin genişliklerini şehirlere ve köylere şerefli kılan!",
+"n": 14,
+"e": true
+},
+{
+"a": "سُبْحَانَكَ يَا مَنْ يَعْلَمُ مَا تَحْتَ الْجُبُوبِ وَ الثَّرٰى ۞ سُبْحَانَكَ يَا مَنْ تَعَالٰى وَ لَطُفَ عَنْ اَنْ يُرٰى ۞ تَبَارَكْتَ رَبَّنَا وَ تَعَالَيْتَ لَا رَبَّ غَيْرُكَ وَ لَا قَاهِرَ سِوَاكَ",
+"t": "Sübhâneke yâ men ye'lemü mâ tehte'l-cübûbi ve's-serâ · sübhâneke yâ men te'âlâ ve letufe an en yürâ · tebârakte rabbenâ ve te'âleyte lâ rabbe ğayruke ve lâ kâhira sivâk",
+"m": "Seni tesbih ederim ey kuyuların ve toprağın altında olanı bilen; ey görülmekten yüce ve latîf olan! Rabbimiz, Sen ne mübarek ve yücesin; Senden başka Rab, Senden başka galip yoktur.",
+"n": 15,
+"e": true
+},
+{
+"a": "اَللّٰهُمَّ اَنْتَ الْمُنْعِمُ الْمُفْضِلُ الْمُق۪يلُ الشَّكُورُ ۞ وَ اَشْهَدُ اَنَّكَ اَنْتَ اللّٰهُ الَّذ۪ى لَٓا اِلٰهَ اِلَّٓا اَنْتَ ۞ اَنْتَ رَبّ۪ى وَ رَبُّ كُلِّ شَيْءٍ فَاطِرُ السَّمٰوَاتِ وَ الْاَرْضِ عَالِمُ الْغَيْبِ وَ الشَّهَادَةِ الْعَلِيُّ الْكَب۪يرُ الْمُتَعَالِ",
+"t": "Allâhümme ente'l-mün'imü'l-müfdilü'l-mükîlü'ş-şekûr · ve eşhedü enneke ente'llâhü'llezî lâ ilâhe illâ ent · ente rabbî ve rabbü külli şey'in fâtiru's-semâvâti ve'l-erdi âlimü'l-ğaybi ve'ş-şehâdeti'l-'aliyyü'l-kebîru'l-müte'âl",
+"m": "Allah’ım! Sen nimet veren, lütfeden, (tövbeleri) kabul eden ve şükrün karşılığını verensin. Şahitlik ederim ki Sen, kendisinden başka ilâh olmayan Allah’sın. Sen benim ve her şeyin Rabbisin; gökleri ve yeri yaratan, gizliyi ve açığı bilen, pek yüce, pek büyük ve her şeyden yücesin.",
+"n": 16,
+"e": true
+},
+{
+"a": "طٰهٰ طٰسٓمٓ طٰسٓ يٰسٓ حٰمٓ عٓسٓقٓ ۞ مَرَجَ الْبَحْرَيْنِ يَلْتَقِيَانِ بَيْنَهُمَا بَرْزَخٌ لَا يَبْغِيَانِ",
+"t": "Tâhâ, Tâsînmîm, Tâsîn, Yâsîn, Hâmîm, Aynsînkâf · merace'l-bahrayni yeltekıyân beynehümâ berzahun lâ yebğıyân",
+"m": "Tâhâ, Tâ Sîn Mîm, Tâ Sîn, Yâ Sîn, Hâ Mîm, Ayn Sîn Kâf. İki denizi birbirine kavuşmak üzere salıverdi; aralarında bir engel vardır, birbirine taşmazlar.",
+"n": 17,
+"e": true
+},
+{
+"a": "اَللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ الْحَيُّ الْقَيُّومُ لَا تَاْخُذُهُ سِنَةٌ وَ لَا نَوْمٌ لَهُ مَا فِي السَّمٰوَاتِ وَ مَا فِي الْاَرْضِ مَنْ ذَا الَّذ۪ى يَشْفَعُ عِنْدَهُٓ اِلَّا بِاِذْنِه۪ يَعْلَمُ مَا بَيْنَ اَيْد۪يهِمْ وَ مَا خَلْفَهُمْ وَ لَا يُح۪يطُونَ بِشَيْءٍ مِنْ عِلْمِه۪ٓ اِلَّا بِمَا شَٓاءَ وَس۪عَ كُرْسِيُّهُ السَّمٰوَاتِ وَ الْاَرْضَ وَ لَا يَؤُ۫دُهُ حِفْظُهُمَا وَ هُوَ الْعَلِيُّ الْعَظ۪يمُ",
+"t": "Allâhü lâ ilâhe illâ hüve'l-hayyü'l-kayyûmü lâ tâhuzühü sinetün ve lâ nevmün lehü mâ fi's-semâvâti ve mâ fi'l-erdi men za'llezî yeşfe'u indehü illâ biiznihî ye'lemü mâ beyne eydîhim ve mâ halfehüm ve lâ yühîtûne bişey'in min ilmihî illâ bimâ şâ'e vesî'a kürsiyyühü's-semâvâti ve'l-erda ve lâ ye'üdühü hifzuhümâ ve hüve'l-'aliyyü'l-'azîm",
+"m": "Allah, kendisinden başka ilâh olmayan, Hayy ve Kayyûm’dur. Onu ne uyuklama ne uyku tutar. Göklerdeki ve yerdeki her şey Onundur. İzni olmadan Onun katında kim şefaat edebilir? Onların önlerindekini ve arkalarındakini bilir; Onun dilediği kadarı dışında, ilminden hiçbir şeyi kavrayamazlar. Kürsüsü gökleri ve yeri kaplar; onları koruyup gözetmek Ona ağır gelmez. O yücedir, büyüktür.",
+"n": 18,
+"e": true
+},
+{
+"a": "حٰمٓ حٰمٓ حٰمٓ حٰمٓ حٰمٓ حٰمٓ حٰمٓ حُمَّ الْاَمْرُ وَ جَٓاءَ النَّصْرُ فَعَلَيْنَا لَا يُنْصَرُونَ ۞ حٰمٓ ۞ تَنْز۪يلُ الْكِتَابِ مِنَ اللّٰهِ الْعَز۪يزِ الْعَل۪يمِ ۞ غَافِرِ الذَّنْبِ وَ قَابِلِ التَّوْبِ شَد۪يدِ الْعِقَابِ ذِى الطَّوْلِ لَٓا اِلٰهَ اِلَّا هُوَ اِلَيْهِ الْمَص۪يرُ",
+"t": "Hâmîm hâmîm hâmîm hâmîm hâmîm hâmîm hâmîm humme'l-emru ve câ'e'n-nesru fe'aleynâ lâ yünsarûn · hâmîm · tenzîlü'l-kitâbi mine'llâhi'l-'azîzi'l-'alîm · ğâfiri'z-zenbi ve kâbili't-tevbi şedîdi'l-'ikâbi zi't-tavli lâ ilâhe illâ hüve ileyhi'l-mesîr",
+"m": "Hâ Mîm (yedi kez); iş bitti ve yardım geldi; bize karşı yardım görmezler. Hâ Mîm. Bu Kitabın indirilişi, Azîz ve Alîm olan Allah tarafındandır; günahı bağışlayan, tövbeyi kabul eden, cezası çetin, lütfu bol olan Odur. Ondan başka ilâh yoktur; dönüş Onadır.",
+"n": 19,
+"e": true
+},
+{
+"a": "يَفْعَلُ اللّٰهُ مَا يَشَٓاءُ بِقُدْرَتِه۪ وَ يَحْكُمُ مَا يُر۪يدُ بِعِزَّتِه۪ ۞ وَ لَا مُنَازِعَ لَهُ ف۪ى جَبَرُوتِه۪ وَ لَا شَر۪يكَ لَهُ ف۪ى مُلْكِه۪ ۞ سُبْحَانَ اللّٰهِ وَ بِحَمْدِه۪ لَا قُوَّةَ اِلَّا بِاللّٰهِ",
+"t": "Yef'alü'llâhü mâ yeşâ'ü bikudratihî ve yehkümü mâ yürîdü bi'izzetihî · ve lâ münâzi'a lehü fî ceberûtihî ve lâ şerîke lehü fî mülkihî · sübhâne'llâhi ve bihamdihî lâ kuvvete illâ billâh",
+"m": "Allah kudretiyle dilediğini yapar, izzetiyle dilediği hükmü verir. Ceberutunda Ona karşı koyan, mülkünde ortağı yoktur. Allah’ı hamd ile tesbih ederim; kuvvet ancak Allah iledir.",
+"n": 20,
+"e": true
+},
+{
+"a": "مَا شَٓاءَ اللّٰهُ كَانَ وَ مَا لَمْ يَشَاْ لَمْ يَكُنْ ۞ اَعْلَمُ اَنَّ اللّٰهَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ ۞ وَ اَنَّ اللّٰهَ قَدْ اَحَاطَ بِكُلِّ شَيْءٍ عِلْمًا ۞ وَ اَحْصٰى كُلَّ شَيْءٍ عَدَدًا",
+"t": "Mâ şâ'e'llâhü kâne ve mâ lem yeşâ lem yekün · e'lemü enne'llâhe alâ külli şey'in kadîr · ve enne'llâhe kad ehâta bikülli şey'in ilmen · ve ehsâ külle şey'in adeden",
+"m": "Allah’ın dilediği olur, dilemediği olmaz. Bilirim ki Allah her şeye kâdirdir; Allah ilmiyle her şeyi kuşatmıştır ve her şeyi tek tek saymıştır.",
+"n": 21,
+"e": true
+},
+{
+"a": "اَللّٰهُمَّ لَا تَقْتُلْنَا بِغَضَبِكَ وَ لَا تُهْلِكْنَا بِمَثُلَاتِكَ وَ عَافِنَا قَبْلَ ذٰلِكَ ۞ يَٓا اَرْحَمَ الرَّاحِم۪ينَ",
+"t": "Allâhümme lâ tektülnâ biğadabike ve lâ tühliknâ bimesülâtike ve âfinâ kable zâlik · yâ erhame'r-râhimîn",
+"m": "Allah’ım! Bizi gazabınla öldürme, cezalarınla helâk etme; bundan önce bize âfiyet ver. Ey merhametlilerin en merhametlisi!",
+"n": 22,
+"e": true
+},
+{
+"a": "سُبْحَانَ اللّٰهِ الْمَلِكِ الْقُدُّوسِ ۞ سُبْحَانَ ذِى الْمُلْكِ وَ الْمَلَكُوتِ ۞ سُبْحَانَ ذِى الْعِزَّةِ وَ الْعَظَمَةِ وَ الْهَيْبَةِ وَ الْقُدْرَةِ وَ الْكِبْرِيَٓاءِ وَ الْجَلَالِ وَ الْجَمَالِ وَ الْكَمَالِ وَ الْبَقَٓاءِ وَ السُّلْطَانِ وَ الْجَبَرُوتِ",
+"t": "Sübhâne'llâhi'l-meliki'l-kuddûs · sübhâne zi'l-mülki ve'l-melekût · sübhâne zi'l-'izzeti ve'l-'azameti ve'l-heybeti ve'l-kudrati ve'l-kibriyâ'i ve'l-celâli ve'l-cemâli ve'l-kemâli ve'l-bekâ'i ve's-sültâni ve'l-ceberût",
+"m": "Melik ve Kuddûs olan Allah’ı tesbih ederim. Mülk ve melekût sahibini tesbih ederim. İzzet, azamet, heybet, kudret, kibriyâ, celâl, cemâl, kemâl, bekâ, saltanat ve ceberut sahibini tesbih ederim.",
+"n": 23,
+"e": true
+},
+{
+"a": "سُبْحَانَ الْمَلِكِ الْحَيِّ الَّذ۪ى لَا يَنَامُ وَ لَا يَمُوتُ اَبَدًا بَاقِيًا دَٓائِمًا سُبُّوحٌ قُدُّوسٌ رَبُّنَا وَ رَبُّ الْمَلٰٓئِكَةِ وَ الرُّوحِ",
+"t": "Sübhâne'l-meliki'l-hayyi'llezî lâ yenâmü ve lâ yemûtü ebeden bâkiyen dâ'imen sübbûhun kuddûsün rabbünâ ve rabbü'l-melâ'iketi ve'r-rûh",
+"m": "Hiç uyumayan, hiç ölmeyen, ebedî, bâkî ve dâim olan diri Melik’i tesbih ederim. Rabbimiz, meleklerin ve Ruh’un Rabbi Sübbûh’tur, Kuddûs’tür.",
+"n": 24,
+"e": true
+},
+{
+"a": "اَللّٰهُمَّ عَلِّمْنَا مِنْ عِلْمِكَ وَ فَهِّمْنَا عَنْكَ وَ قَلِّدْنَا بِصَمْصَامِ نَصْرِكَ",
+"t": "Allâhümme allimnâ min ilmike ve fehhimnâ anke ve kallidnâ bisamsâmi nesrik",
+"m": "Allah’ım! İlminden bize öğret, katından anlayış ver ve yardımının keskin kılıcını bize kuşandır.",
+"n": 25,
+"e": true
+},
+{
+"a": "اَللّٰهُمَّ اجْعَلْنَا لَكَ شَاكِرًا وَ لَكَ ذَاكِرًا وَ لَكَ رَاهِبًا وَ لَكَ مِطْوَاعًا وَ لَكَ مُخْبِتًا وَ اِلَيْكَ اَوَّاهًا مُن۪يبًا",
+"t": "Allâhümme'c'alnâ leke şâkiran ve leke zâkiran ve leke râhiben ve leke mitvâ'an ve leke mühbiten ve ileyke evvâhen münîben",
+"m": "Allah’ım! Bizi Sana şükreden, Seni zikreden, Senden korkan, Sana itaat eden, Sana boyun eğen, Sana yönelip yalvaran kullar eyle.",
+"n": 26,
+"e": true
+},
+{
+"a": "اَللّٰهُمَّ تَقَبَّلْ تَوْبَتَنَا وَ اغْسِلْ حَوْبَتَنَا وَ سَدِّدْ مَقَاوِلَنَا وَ اسْلُلْ سَخ۪يمَةَ صُدُورِنَا وَ اَذْهِبِ الذَّحْلَ وَ الرَّانَ وَ الْاِحْنَةَ مِنْ قُلُوبِنَا",
+"t": "Allâhümme tekabbel tevbetenâ ve'ğsil havbetenâ ve seddid mekâvilenâ ve'slül sehîmete sudûrinâ ve ezhibi'z-zehle ve'r-râne ve'l-ihnete min kulûbinâ",
+"m": "Allah’ım! Tövbemizi kabul et, günahımızı yıka, sözlerimizi doğru kıl, göğüslerimizdeki kini çıkar; kalplerimizden öfkeyi, paslanmayı ve düşmanlığı gider.",
+"n": 27,
+"e": true
+},
+{
+"a": "اَللّٰهُمَّ اِنَّا نَعُوذُ بِكَ مِنْ جُدَاعِ الْفُجَاَةِ وَ مِنْ حَرْقِ الْمَاْنُوسَةِ ۞ وَ مِنَ الْاِلْحَادِ وَ الْغِرَّةِ وَ مِنَ الْجَمِّ وَ الْعَنَتِ وَ مِنَ الْاُمُورِ الْمُطَمِّرَاتِ",
+"t": "Allâhümme innâ ne'ûzü bike min cüdâ'i'l-füceeti ve min harki'l-mânûse · ve mine'l-ilhâdi ve'l-ğirrati ve mine'l-cemmi ve'l-'aneti ve mine'l-ümûri'l-mütammirât",
+"m": "Allah’ım! Ansızın gelen belanın yıkımından, alışılmış şeyin yakıp bitirmesinden, dinden sapmaktan, gaflet ve aldanmaktan, kederden ve sıkıntıdan ve helâke sürükleyen işlerden Sana sığınırız.",
+"n": 28,
+"e": true
+},
+{
+"a": "اَللّٰهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِه۪ بَيْنَنَا وَ بَيْنَ مَعَاص۪يكَ وَ مِنْ طَاعَتِكَ مَا تُدْخِلُنَا وَ تُبَلِّغُنَا بِه۪ٓ اِلٰى حَظ۪يرَةِ الْقُدْسِ وَ مِنَ الْيَق۪ينِ مَا تُهَوِّنُ بِه۪ عَلَيْنَا مُص۪يبَاتِ الدُّنْيَا وَ الْاٰخِرَةِ",
+"t": "Allâhümme'ksim lenâ min haşyetike mâ tehûlü bihî beynenâ ve beyne me'âsîke ve min tâ'atike mâ tüdhilünâ ve tübelliğunâ bihî ilâ hazîrati'l-kudsi ve mine'l-yekîni mâ tühevvinü bihî aleynâ müsîbâti'd-dünyâ ve'l-âhira",
+"m": "Allah’ım! Bize, bizimle Sana isyan arasına perde olacak kadar haşyet; bizi kudsî huzuruna ulaştıracak kadar taat; dünya ve âhiret musibetlerini bize kolaylaştıracak kadar yakîn nasip et.",
+"n": 29,
+"e": true
+},
+{
+"a": "وَ احْشُرْنَا مَعَ خَيْرِ الْاَشَاوِذِ وَ مَتِّعْنَا بِاَسْمَاعِنَا وَ اَبْصَارِنَا وَ قُوَّتِنَا مَٓا اَحْيَيْتَنَا وَ اجْعَلْهُ الْوَارِثَ مِنَّا وَ اجْعَلْ ثَارَنَا عَلٰى مَنْ ظَلَمَنَا وَ انْصُرْنَا عَلٰى مَنْ عَادَانَا",
+"t": "Ve'hşürnâ me'a hayri'l-eşâvizi ve metti'nâ biesmâ'inâ ve ebsârinâ ve kuvvetinâ mâ ehyeytenâ ve'c'alhü'l-vârise minnâ ve'c'al sâranâ alâ men zalemenâ ve'nsurnâ alâ men âdânâ",
+"m": "Bizi en hayırlı topluluklarla haşret. Yaşattığın müddetçe kulaklarımızdan, gözlerimizden ve kuvvetimizden bizi faydalandır ve bunları bizden sonraya kalan mirasçı kıl. Bize zulmedenden hakkımızı al, bize düşmanlık edene karşı bize yardım et.",
+"n": 30,
+"e": true
+},
+{
+"a": "وَ اغْفِرْ خَطَايَانَا وَ اكْشِفْ رَزَايَانَا وَ اشْفِ مَرْضٰينَا وَ نَوِّرْ جُؤْشُوشَنَا وَ اقْضِ اَوْطَارَنَا وَ ارْحَمْ نَاجِلَيْنَا وَ لَا تَجْعَلِ الْعَاجِلَةَ اَكْبَرَ هَمِّنَا وَ لَا مَبْلَغَ عِلْمِنَا وَ لَا تَجْعَلْ مُص۪يبَتَنَا ف۪ى د۪ينِنَا وَ دُنْيَانَا وَ لَا تُسَلِّطْ عَلَيْنَا بِذُنُوبِنَا مَنْ لَا يَرْحَمُنَا وَ ارْزُقْنَا وَ اَنْتَ اَرْحَمُ الرَّاحِم۪ينَ",
+"t": "Ve'ğfir hatâyânâ ve'kşif razâyânâ ve'şfi merdânâ ve nevvir cü'şûşenâ ve'kdi evtâranâ ve'rham nâcileynâ ve lâ tec'ali'l-'âcilete ekbera hemminâ ve lâ mebleğa ilminâ ve lâ tec'al müsîbetenâ fî dîninâ ve dünyânâ ve lâ tüsellit aleynâ bizünûbinâ men lâ yerhamünâ ve'rzüknâ ve ente erhamü'r-râhimîn",
+"m": "Hatalarımızı bağışla, musibetlerimizi gider, hastalarımıza şifa ver, gönüllerimizi nurlandır, ihtiyaçlarımızı gider, anne babamıza merhamet et. Dünyayı en büyük derdimiz ve ilmimizin son sınırı kılma. Musibetimizi dinimizde ve dünyamızda kılma; günahlarımız yüzünden bize merhamet etmeyenleri üzerimize musallat etme. Bizi rızıklandır; Sen merhametlilerin en merhametlisisin.",
+"n": 31,
+"e": true
+},
+{
+"a": "اَللّٰهُمَّ اِنَّا نَسْئَلُكَ رَحْمَةً مِنْ عِنْدِكَ تَهْد۪ى بِهَا رَوْعَنَا وَ تَلُمُّ بِهَا شَعْثَنَا وَ تَجْمَعُ بِهَا شَمْلَنَا وَ تَشْف۪ى بِهَا مَر۪يضَنَا وَ تُزَكّ۪ى بِهَٓا اَعْمَالَنَا وَ اَوْقَاتَنَا وَ تُلْهِمُنَا بِهَا رُشْدَنَا",
+"t": "Allâhümme innâ nes'elüke rahmeten min indike tehdî bihâ rav'anâ ve telümmü bihâ şe'senâ ve tecme'u bihâ şemlenâ ve teşfî bihâ merîdanâ ve tüzekkî bihâ e'mâlenâ ve evkâtenâ ve tülhimünâ bihâ ruşdenâ",
+"m": "Allah’ım! Senden katından öyle bir rahmet isteriz ki onunla korkumuzu yatıştırasın, dağınıklığımızı derleyesin, birliğimizi toplayasın, hastamıza şifa veresin, amellerimizi ve vakitlerimizi temizleyesin, doğru yolumuzu bize ilham edesin.",
+"n": 32,
+"e": true
+},
+{
+"a": "اَللّٰهُمَّ اِنَّا نَسْئَلُكَ بِصَمَدَانِيَّتِكَ وَ بِوَحْدَانِيَّتِكَ وَ بِفَرْدَانِيَّتِكَ وَ بِعِزَّتِكَ الْبَاهِرَةِ وَ بِرَحْمَتِكَ الْوَاسِعَةِ اَنْ تَجْعَلَ لَنَا نُورًا ف۪ى مَسَامِعِنَا وَ نُورًا ف۪ىٓ اَعْيُنِنَا وَ نُورًا ف۪ىٓ اَجْدَاثِنَا وَ نُورًا ف۪ى قُلُوبِنَا وَ نُورًا ف۪ى حَوَاسِّنَا وَ نُورًا ف۪ى نَسَمِنَا وَ نُورًا مِنْ بَيْنِ اَيْد۪ينَا",
+"t": "Allâhümme innâ nes'elüke bisamedâniyyetike ve bivehdâniyyetike ve biferdâniyyetike ve bi'izzetike'l-bâhirati ve birahmetike'l-vâsi'ati en tec'ale lenâ nûran fî mesâmi'inâ ve nûran fî e'yüninâ ve nûran fî ecdâsinâ ve nûran fî kulûbinâ ve nûran fî havâssinâ ve nûran fî neseminâ ve nûran min beyni eydînâ",
+"m": "Allah’ım! Samedâniyetin, vahdâniyetin, ferdâniyetin, parlak izzetin ve geniş rahmetin hürmetine Senden isteriz ki kulaklarımıza, gözlerimize, kabirlerimize, kalplerimize, duyularımıza, nefeslerimize nur ve önümüze nur veresin.",
+"n": 33,
+"e": true
+},
+{
+"a": "اَللّٰهُمَّ زِدْنَا عِلْمًا وَ نُورًا وَ حِلْمًا وَ اٰتِنَا نِعْمَةً ظَاهِرَةً وَ نِعْمَةً بَاطِنَةً",
+"t": "Allâhümme zidnâ ilmen ve nûran ve hilmen ve âtinâ ni'meten zâhiraten ve ni'meten bâtine",
+"m": "Allah’ım! İlmimizi, nurumuzu ve hilmimizi artır; bize açık ve gizli nimetler ver.",
+"n": 34,
+"e": true
+},
+{
+"a": "حَسْبُنَا اللّٰهُ لِد۪ينِنَا ۞ حَسْبُنَا اللّٰهُ لِدُنْيَانَا ۞ حَسْبُنَا اللّٰهُ الْكَر۪يمُ لِمَٓا اَهَمَّنَا ۞ حَسْبُنَا اللّٰهُ الْحَل۪يمُ الْقَوِيُّ لِمَنْ بَغٰى عَلَيْنَا ۞ حَسْبُنَا اللّٰهُ الشَّد۪يدُ لِمَنْ كَادَنَا بِسُٓوءٍ",
+"t": "Hasbüna'llâhü lidîninâ · hasbüna'llâhü lidünyânâ · hasbüna'llâhü'l-kerîmü limâ ehemmenâ · hasbüna'llâhü'l-halîmü'l-kaviyyü limen beğâ aleynâ · hasbüna'llâhü'ş-şedîdü limen kâdenâ bisû'",
+"m": "Dinimiz için Allah bize yeter; dünyamız için Allah bize yeter; bizi kaygılandıran şey için Kerîm olan Allah bize yeter; bize zulmedene karşı Halîm ve Kavî olan Allah bize yeter; bize kötülük düşünene karşı Şedîd olan Allah bize yeter.",
+"n": 35,
+"e": true
+},
+{
+"a": "حَسْبُنَا اللّٰهُ الرَّح۪يمُ عِنْدَ السَّامِ ۞ حَسْبُنَا اللّٰهُ الرَّؤُفُ عِنْدَ الْمَسْئَلَةِ فِي الْجَدَثِ ۞ حَسْبُنَا اللّٰهُ الْكَر۪يمُ عِنْدَ الْحِسَابِ ۞ حَسْبُنَا اللّٰهُ اللَّط۪يفُ عِنْدَ الْم۪يزَانِ ۞ حَسْبُنَا اللّٰهُ الْحَك۪يمُ عِنْدَ الْجَنَّةِ وَ النَّارِ ۞ حَسْبُنَا اللّٰهُ الْقَد۪يرُ عِنْدَ الصِّرَاطِ",
+"t": "Hasbüna'llâhü'r-rahîmü inde's-sâm · hasbüna'llâhü'r-ra'üfü inde'l-mes'eleti fi'l-cedes · hasbüna'llâhü'l-kerîmü inde'l-hisâb · hasbüna'llâhü'lletîfü inde'l-mîzân · hasbüna'llâhü'l-hakîmü inde'l-cenneti ve'n-nâr · hasbüna'llâhü'l-kadîru inde's-sirât",
+"m": "Ölüm anında Rahîm olan Allah bize yeter; kabirde sorgu anında Raûf olan Allah bize yeter; hesapta Kerîm olan Allah bize yeter; mizanda Latîf olan Allah bize yeter; cennet ve cehennem karşısında Hakîm olan Allah bize yeter; sırat başında Kadîr olan Allah bize yeter.",
+"n": 36,
+"e": true
+},
+{
+"a": "حَسْبِيَ اللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَ هُوَ رَبُّ الْعَرْشِ الْعَظ۪يمِ",
+"t": "Hasbiye'llâhü lâ ilâhe illâ hüve aleyhi tevekkeltü ve hüve rabbü'l-'arşi'l-'azîm",
+"m": "Allah bana yeter; Ondan başka ilâh yoktur. Ona tevekkül ettim; O büyük Arşın Rabbidir.",
+"n": 37,
+"e": true
+},
+{
+"a": "مَرْحَبًا مَرْحَبًا بِالصَّبَاحِ وَ بِالْيَوْمِ الْجَد۪يدِ ۞ وَ بِالْاِبَّانِ وَ بِالْفَيْنَةِ السَّع۪يدِ ۞ وَ بِالسَّافِرِ وَ الشَّه۪يدِ اُكْتُبْ لَنَا مَا نَقُولُ",
+"t": "Merhaben merhaben bi's-sabâhi ve bi'l-yevmi'l-cedîd · ve bi'l-ibbâni ve bi'l-feyneti's-se'îd · ve bi's-sâfiri ve'ş-şehîdi üktüb lenâ mâ nekûl",
+"m": "Hoş geldin, hoş geldin ey sabah ve yeni gün! Hoş geldin ey vakit ve mutlu an! Hoş geldiniz ey (yazan) melek ve şahit; söylediklerimizi bizim lehimize yazın.",
+"n": 38,
+"e": true
+},
+{
+"a": "بِسْمِ اللّٰهِ الْحَم۪يدِ الْمَج۪يدِ الرَّف۪يعِ الْوَدُودِ الْمُح۪يطِ الْفَعَّالِ ف۪ى خَلْقِه۪ لِمَا يُر۪يدُ ۞ وَ هُوَ اَقْرَبُ اِلَيْهِ مِنْ حَبْلِ الْوَر۪يدِ",
+"t": "Bismi'llâhi'l-hamîdi'l-mecîdi'r-rafî'i'l-vedûdi'l-mühîti'l-fe'âli fî halkihî limâ yürîd · ve hüve ekrabü ileyhi min habli'l-verîd",
+"m": "Hamîd, Mecîd, Refî’, Vedûd, Muhît ve yarattıklarında dilediğini yapan Allah’ın adıyla; O, kula şah damarından daha yakındır.",
+"n": 39,
+"e": true
+},
+{
+"a": "اَصْبَحْنَا بِاللّٰهِ مُؤْمِنًا وَ بِلِقَٓائِه۪ مُصَدِّقًا وَ بِحُجَّتِه۪ مُعْتَرِفًا وَ لِسِوَى اللّٰهِ فِي الْاُلُوهِيَّةِ جَاحِدًا ۞ وَ عَلَى اللّٰهِ مُتَوَكِّلًا",
+"t": "Esbehnâ billâhi mü'minen ve bilikâ'ihî müsaddikan ve bihuccetihî mü'terifen ve lisiva'llâhi fi'l-ülûhiyyeti câhiden · ve ala'llâhi mütevekkilen",
+"m": "Allah’a iman ederek, Ona kavuşmayı tasdik ederek, delilini kabul ederek, ulûhiyette Allah’tan başkasını inkâr ederek ve Allah’a tevekkül ederek sabaha çıktık.",
+"n": 40,
+"e": true
+},
+{
+"a": "نُشْهِدُ اللّٰهَ وَ نُشْهِدُ مَلٰٓئِكَتَهُ وَ كُتُبَهُ وَ اَنْبِيَٓائَهُ وَ حَمَلَةَ عَرْشِه۪ بِاَنَّهُ هُوَ اللّٰهُ الَّذ۪ى لَٓا اِلٰهَ اِلَّا هُوَ وَحْدَهُ لَا شَر۪يكَ لَهُ",
+"t": "Nüşhidü'llâhe ve nüşhidü melâ'iketehü ve kütübehü ve enbiyâ'ehü ve hamelete arşihî biennehü hüve'llâhü'llezî lâ ilâhe illâ hüve vehdehü lâ şerîke leh",
+"m": "Allah’ı, meleklerini, kitaplarını, peygamberlerini ve Arşını taşıyanları şahit tutarız ki, O kendisinden başka ilâh olmayan Allah’tır; tektir, ortağı yoktur.",
+"n": 41,
+"e": true
+},
+{
+"a": "وَ نَشْهَدُ اَنَّ مُحَمَّدًا عَبْدُهُ وَ رَسُولُهُ وَ اَنَّ الْجَنَّةَ حَقٌّ وَ النَّارَ حَقٌّ وَ اَنَّ الْحَوْضَ حَقٌّ وَ اَنَّ الشَّفَاعَةَ حَقٌّ وَ اَنَّ مُنْكَرًا وَ نَك۪يرًا حَقٌّ وَ وَعْدَكَ حَقٌّ وَ اَنَّ السَّاعَةَ اٰتِيَةٌ لَا رَيْبَ ف۪يهَا وَ اَنَّ اللّٰهَ يَبْعَثُ مَنْ فِي الْقُبُورِ عَلٰى ذٰلِكَ نَحْيٰى وَ عَلَيْهِ نَمُوتُ وَ عَلَيْهِ نُبْعَثُ غَدًا وَ لَا نَرٰى عَذَابًا اِنْ شَٓاءَ اللّٰهُ تَعَالٰى",
+"t": "Ve neşhedü enne Muhammeden abdühü ve rasûlühü ve enne'l-cennete hakkun ve'n-nâra hakkun ve enne'l-havda hakkun ve enne'ş-şefâ'ate hakkun ve enne münkeran ve nekîran hakkun ve ve'deke hakkun ve enne's-sâ'ate âtiyetün lâ raybe fîhâ ve enne'llâhe yeb'asü men fi'l-kubûri alâ zâlike nehyâ ve aleyhi nemûtü ve aleyhi nüb'asü ğaden ve lâ nerâ azâben in şâ'e'llâhü te'âlâ",
+"m": "Ve şahitlik ederiz ki Muhammed Onun kulu ve elçisidir. Cennet haktır, cehennem haktır, Havz haktır, şefaat haktır, Münker ve Nekir haktır, Senin vaadin haktır. Kıyamet gelecektir, onda şüphe yoktur; Allah kabirdekileri diriltecektir. Bunun üzerine yaşar, bunun üzerine ölür, yarın bunun üzerine diriliriz; inşallah azap görmeyiz.",
+"n": 42,
+"e": true
+},
+{
+"a": "اَللّٰهُمَّ اِنَّنَا ظَلَمْنَٓا اَنْفُسَنَا فَاغْفِرْ لَنَٓا اَوْزَارَنَا الْكَبَٓائِرَ وَ اللَّمَمَ فَاِنَّهُ لَا يَغْفِرُ هُمَٓا اِلَّٓا اَنْتَ ۞ وَ اهْدِنَا لِاَحْسَنِ الْاَخْلَاقِ فَاِنَّهُ لَا يَهْد۪ى لِاَحْسَنِهَٓا اِلَّٓا اَنْتَ",
+"t": "Allâhümme innenâ zalemnâ enfüsenâ fâğfir lenâ evzârana'l-kebâ'ira ve'l-lememe feinnehü lâ yeğfiru hümâ illâ ent · ve'hdinâ liehseni'l-ehlâki feinnehü lâ yehdî liehsenihâ illâ ent",
+"m": "Allah’ım! Biz kendimize zulmettik; büyük günahlarımızı ve küçük kusurlarımızı bağışla, çünkü onları Senden başka bağışlayan yoktur. Bizi en güzel ahlâka ilet, çünkü en güzeline Senden başka ileten yoktur.",
+"n": 43,
+"e": true
+},
+{
+"a": "لَبَّيْكَ وَ سَعْدَيْكَ وَ الْخَيْرُ كُلُّهُ بِيَدَيْكَ نَسْتَغْفِرُكَ وَ نَتُوبُ اِلَيْكَ",
+"t": "Lebbeyke ve se'deyke ve'l-hayru küllühü biyedeyke nesteğfiruke ve netûbü ileyk",
+"m": "Emrine amadeyiz, her türlü saadet Sendendir; hayrın tamamı Senin elindedir. Senden bağışlanma diler, Sana tövbe ederiz.",
+"n": 44,
+"e": true
+},
+{
+"a": "اٰمَنَّا اَللّٰهُمَّ بِمَٓا اَرْسَلْتَ مِنْ رَسُولٍ ۞ وَ اٰمَنَّا اَللّٰهُمَّ بِمَٓا اَنْزَلْتَ مِنْ كِتَابٍ فَصَدَّقْنَا",
+"t": "Âmennâ Allâhümme bimâ erselte min rasûl · ve âmennâ Allâhümme bimâ enzelte min kitâbin fesaddeknâ",
+"m": "Allah’ım! Gönderdiğin bütün peygamberlere iman ettik; Allah’ım! İndirdiğin bütün kitaplara iman ettik ve tasdik ettik.",
+"n": 45,
+"e": true
+},
+{
+"a": "اَللّٰهُمَّ امْلَاْ اَوْجُهَنَا مِنْكَ حَيَٓاءً وَ قُلُوبَنَا مِنْكَ حُبُورًا ۞ اَللّٰهُمَّ اجْعَلْنَا لُهُومًا وَ ظَلِفًا وَ لَا تَجْعَلْنَا ضَن۪ينًا وَ عَم۪ينًا وَ نَم۪يمًا وَ نَفَّاجًا وَ دَاحِسًا",
+"t": "Allâhümme'mlâ evcühenâ minke hayâ'en ve kulûbenâ minke hubûran · Allâhümme'c'alnâ lühûmen ve zalifen ve lâ tec'alnâ danînen ve amînen ve nemîmen ve neffâcen ve dâhisen",
+"m": "Allah’ım! Yüzlerimizi Senden hayâ ile, kalplerimizi Senin sevinçle doldur. Allah’ım! Bizi (iyilikte) cömert ve sebatlı eyle; bizi cimri, kör kalpli, söz taşıyan, böbürlenen ve fesatçı eyleme.",
+"n": 46,
+"e": true
+},
+{
+"a": "اَللّٰهُمَّ اِنَّا نَعُوذُ بِكَ مِنَ الْهَبْرَمَةِ وَ الْجَاوَةِ وَ مِنَ الْعُتُوِّ وَ الْخَطْرَبَةِ وَ الْخَيْلُولَةِ وَ الْفَيْهَجِ وَ الرَّتْعِ وَ الْعَتْلِ وَ الرَّمَٓاءِ وَ الْفِتْنَةِ الدَّهْمَٓاءِ وَ الْمَع۪يشَةِ الضَّنْكَٓاءِ",
+"t": "Allâhümme innâ ne'ûzü bike mine'l-hebrameti ve'l-câveti ve mine'l-'utüvvi ve'l-hatrabeti ve'l-haylûleti ve'l-feyheci ve'r-rat'i ve'l-'atli ve'r-ramâ'i ve'l-fitneti'd-dehmâ'i ve'l-me'îşeti'd-dankâ'",
+"m": "Allah’ım! Boş söz ve saçmalıktan, kabalıktan, azgınlıktan, kibirden, böbürlenmekten, şımarıklıktan, yayılıp gafletle yaşamaktan, sert davranmaktan, yalan iftiradan, karanlık fitneden ve sıkıntılı geçimden Sana sığınırız.",
+"n": 47,
+"e": true
+},
+{
+"a": "اَللّٰهُمَّ اجْعَلْ اَوَّلَ يَوْمِنَا هٰذَا صَلَاحًا وَ اَوْسَطَهُ فَلَاحًا وَ اٰخِرَهُ نَجَاحًا وَ اخْتِمْ لَنَا بِالسَّعَادَةِ وَ الشَّهَادَةِ وَ التَّوْبَةِ وَ الْمَغْفِرَةِ وَ الْا۪يمَانِ",
+"t": "Allâhümme'c'al evvele yevminâ hâzâ salâhan ve evsetahü felâhan ve âhirahü necâhan ve'htim lenâ bi's-se'âdeti ve'ş-şehâdeti ve't-tevbeti ve'l-meğfirati ve'l-îmân",
+"m": "Allah’ım! Bu günümüzün başını iyilik, ortasını kurtuluş, sonunu başarı kıl; bize saadet, şehadet, tövbe, mağfiret ve imanla son ver.",
+"n": 48,
+"e": true
+},
+{
+"a": "اَللّٰهُمَّ اجْعَلْ اَوَّلَهُ رَحْمَةً وَ اَوْسَطَهُ زَهَادَةً وَ اٰخِرَهُ تَكْرِمَةً ۞ اَللّٰهُمَّ ارْزُقْنَا مِنَ الْعَيْشِ اَرْغَدَهُ وَ مِنَ الْعُمْرِ اَسْعَدَهُ وَ مِنَ الرِّزْقِ اَوْسَعَهُ ۞ اَللّٰهُمَّ اعْفُ عَنَّا بِعَفْوِكَ وَ احْلُمْ عَلَيْنَا بِفَضْلِكَ",
+"t": "Allâhümme'c'al evvelehü rahmeten ve evsetahü zehâdeten ve âhirahü tekrime · Allâhümme'rzüknâ mine'l-'ayşi erğadehü ve mine'l-'umri es'adehü ve mine'r-rizki evse'ah · Allâhümme'fü annâ bi'afvike ve'hlüm aleynâ bifedlik",
+"m": "Allah’ım! Başını rahmet, ortasını zühd, sonunu ikram kıl. Allah’ım! Bize hayatın en bolunu, ömrün en mutlusunu, rızkın en genişini ver. Allah’ım! Affınla bizi affet, fazlınla bize hilmle muamele et.",
+"n": 49,
+"e": true
+},
+{
+"a": "سُبْحَانَكَ اللّٰهُمَّ وَ بِحَمْدِكَ لَٓا اُحْص۪ى ثَنَٓاءً عَلَيْكَ اَنْتَ كَمَٓا اَثْنَيْتَ عَلٰى نَفْسِكَ عَزَّ جَارُكَ وَ جَلَّ ثَنَٓاؤُكَ وَ لَا يُهْزَمُ جُنْدُكَ وَ لَا يُخْلَفُ وَعْدُكَ وَ لَٓا اِلٰهَ غَيْرُكَ",
+"t": "Sübhâneke'llâhümme ve bihamdike lâ ühsî senâ'en aleyke ente kemâ esneyte alâ nefsike azze câruke ve celle senâ'üke ve lâ yühzemü cündüke ve lâ yühlefü ve'düke ve lâ ilâhe ğayruk",
+"m": "Allah’ım! Seni hamdinle tesbih ederim. Seni övmekle bitiremem; Sen kendini övdüğün gibisin. Sana sığınan aziz olur, övgün yücedir; ordun yenilmez, vaadinden dönülmez; Senden başka ilâh yoktur.",
+"n": 50,
+"e": true
+},
+{
+"a": "سُبْحَانَكَ مَا عَبَدْنَاكَ حَقَّ عِبَادَتِكَ يَا مَعْبُودُ ۞ سُبْحَانَكَ مَا عَرَفْنَاكَ حَقَّ مَعْرِفَتِكَ يَا مَعْرُوفُ ۞ سُبْحَانَكَ مَا ذَكَرْنَاكَ حَقَّ ذِكْرِكَ يَا مَذْكُورُ ۞ سُبْحَانَكَ مَا شَكَرْنَاكَ حَقَّ شُكْرِكَ يَا مَشْكُورُ",
+"t": "Sübhâneke mâ abednâke hakka ibâdetike yâ me'bûd · sübhâneke mâ arafnâke hakka me'rifetike yâ me'rûf · sübhâneke mâ zekernâke hakka zikrike yâ mezkûr · sübhâneke mâ şekernâke hakka şükrike yâ meşkûr",
+"m": "Seni tesbih ederiz; ey Mâbud, Sana hakkıyla ibadet edemedik! Ey Ma’rûf, Seni hakkıyla tanıyamadık! Ey Mezkûr, Seni hakkıyla zikredemedik! Ey Meşkûr, Sana hakkıyla şükredemedik!",
+"n": 51,
+"e": true
+},
+{
+"a": "اَللّٰهُمَّ اَوْزِعْنَا شُكْرَ مَٓا اَنْعَمْتَ بِه۪ عَلَيْنَا فَاِنَّكَ اَنْتَ اللّٰهُ الَّذِي ارْتَفَعَتْ عَنْ صِفَةِ الْجِبِلِّ صِفَاتُ قُدْرَتِكَ وَ لَا ضِدَّ شَهِدَكَ ح۪ينَ فَطَرْتَ الْمَارُوشَ وَ لَا نِدَّ حَجَزَكَ ح۪ينَ بَرَاْتَ الْحَوَابَاتِ",
+"t": "Allâhümme evzi'nâ şükra mâ en'amte bihî aleynâ feinneke ente'llâhü'llezi'rtefe'at an sifeti'l-cibilli sifâtü kudratike ve lâ didde şehideke hîne fetarte'l-mârûşe ve lâ nidde hacezeke hîne berâte'l-havâbât",
+"m": "Allah’ım! Bize verdiğin nimetlere şükretmeyi ilham et. Çünkü Sen öyle Allah’sın ki kudretinin sıfatları yaratılmışların sıfatlarından yücedir; arşı yarattığında hiçbir zıt Sana şahit olmadı, varlıkları var ettiğinde hiçbir denk Sana engel olmadı.",
+"n": 52,
+"e": true
+},
+{
+"a": "اَللّٰهُمَّ اِنَّا نَعُوذُ بِكَ مِنْ جَحْمَةٍ لَا تَدْمَعُ ۞ وَ مِنْ جَنَانٍ لَا يَفْزَعُ ۞ وَ مِنْ قَلْبٍ لَا يَخْشَعُ ۞ وَ مِنْ دُعَٓاءٍ لَا يُقْبَلُ ۞ وَ مِنْ عِلْمٍ لَا يَنْفَعُ ۞ وَ مِنْ قَوْلٍ لَا يُسْمَعُ ۞ وَ مِنْ نَفْسٍ لَا تَشْبَعُ ۞ وَ مِنْ عَوَاذِ الْمَاعُونِ",
+"t": "Allâhümme innâ ne'ûzü bike min cehmetin lâ tedme' · ve min cenânin lâ yefze' · ve min kalbin lâ yehşe' · ve min dü'â'in lâ yükbel · ve min ilmin lâ yenfe' · ve min kavlin lâ yüsme' · ve min nefsin lâ teşbe' · ve min avâzi'l-mâ'ûn",
+"m": "Allah’ım! Ağlamayan gözden, ürpermeyen gönülden, huşû duymayan kalpten, kabul olmayan duadan, fayda vermeyen ilimden, işitilmeyen sözden, doymayan nefisten ve yardımı esirgeyenlerin kötülüğünden Sana sığınırız.",
+"n": 53,
+"e": true
+},
+{
+"a": "اَللّٰهُمَّ فَهِّمْنَٓا اَسْرَارَ قُرْاٰنِكَ وَ اَلْبِسْنَا مَلَابِسَ اَنْوَارِكَ وَ اَغْمِسْنَا ف۪ى رَامُوزِ اللَّطَٓائِفِ وَ اَفِضْ عَلَيْنَا مِنْ عَوَارِفِ الْمَعَارِفِ",
+"t": "Allâhümme fehhimnâ esrâra Kur'ânike ve el-bisnâ melâbise envârike ve eğmisnâ fî râmûzi'lletâ'ifi ve efid aleynâ min avârifi'l-me'ârif",
+"m": "Allah’ım! Bize Kur’an’ının sırlarını anlat, nurlarının elbiselerini giydir, bizi latîfelerin derinliklerine daldır ve marifetlerin ikramlarını üzerimize akıt.",
+"n": 54,
+"e": true
+},
+{
+"a": "يَا نُورَ الْاَنْوَارِ يَا لَط۪يفُ يَا سَتَّارُ نَسْئَلُكَ اَنْ تُصَلِّيَ عَلٰى سَيِّدِنَا مُحَمَّدٍ نِبْرَاسِ الْاَنْبِيَٓاءِ وَ نَيِّرِ الْاَوْلِيَٓاءِ وَ زِبْرِقَانِ الْاَصْفِيَٓاءِ وَ يُوحِ الثَّقَلَيْنِ وَ ضِيَٓاءِ الْخَافِقَيْنِ وَ اَنْ تَرْفَعَ وُجُودَنَٓا اِلٰى فَلَكِ الْعِرْفَانِ وَ اَنْ تُثَبِّتَ شُهُودَنَا ف۪ى مَقَامِ الْاِحْسَانِ",
+"t": "Yâ nûra'l-envâri yâ letîfü yâ settâru nes'elüke en tüsalliye alâ seyyidinâ Muhammedin nibrâsi'l-enbiyâ'i ve neyyiri'l-evliyâ'i ve zibrikâni'l-esfiyâ'i ve yûhi's-sekaleyni ve diyâ'i'l-hâfikayni ve en terfe'a vücûdenâ ilâ feleki'l-'irfâni ve en tüsebbite şühûdenâ fî mekâmi'l-ihsân",
+"m": "Ey nurların nuru, ey Latîf, ey Settâr! Peygamberlerin kandili, velîlerin parlak ışığı, seçkinlerin dolunayı, insanların ve cinlerin güneşi, doğu ile batının aydınlığı olan efendimiz Muhammed’e salât etmeni; varlığımızı irfan feleğine yükseltmeni ve şuhûdumuzu ihsan makamında sabit kılmanı Senden isteriz.",
+"n": 55,
+"e": true
+},
+{
+"a": "يَا اَللّٰهُ يَا نُورُ يَا وَاسِعُ يَا غَفُورُ ۞ يَا مَنِ السَّمَٓاءُ بِاَمْرِه۪ مَبْنِيَّةٌ ۞ وَ الْغَبْرَٓاءُ بِقُدْرَتِه۪ مَدْحِيَّةٌ ۞ وَ الشَّوَاهِقُ بِحِكْمَتِه۪ مَرْسِيَّةٌ ۞ وَ الْقَمَرَانِ بِفَضْلِه۪ مُض۪يئَةٌ",
+"t": "Yâ Allâhü yâ nûru yâ vâsi'u yâ ğafûr · yâ meni's-semâ'ü biemrihî mebniyye · ve'l-ğabrâ'ü bikudratihî medhiyye · ve'ş-şevâhiku bihikmetihî mersiyye · ve'l-kamerâni bifedlihî müdî'e",
+"m": "Ey Allah, ey Nûr, ey Vâsi’, ey Gafûr! Ey emriyle göğün bina edildiği, kudretiyle yerin döşendiği, hikmetiyle yüce dağların yerine oturtulduğu ve fazlıyla güneş ile ayın aydınlattığı (Rabbimiz)!",
+"n": 56,
+"e": true
+},
+{
+"a": "نَسْئَلُكَ بِاسْمِكَ الَّذ۪ى تَرَقْرَقَتْ مِنْهُ الْخُنَّسُ وَ الْاَزْهَرَانِ ۞ وَ تَجَلْجَلَتْ مِنْهُ الْعَنَانُ حِرْزًا مَانِعًا وَ نُورًا سَاطِعًا يَكَادُ سَنَا بَرْقِه۪ يَذْهَبُ بِالْاَبْصَارِ ۞ يُقَلِّبُ اللّٰهُ الَّيْلَ وَ النَّهَارَ اِنَّ ف۪ى ذٰلِكَ لَعِبْرَةً لِاُولِى الْاَبْصَارِ",
+"t": "Nes'elüke bismike'llezî terakrakat minhü'l-hunnesü ve'l-ezherân · ve tecelcelet minhü'l-'anânü hirzen mâni'an ve nûran sâti'an yekâdü senâ berkihî yezhebü bi'l-ebsâr · yükallibü'llâhü'l-leyle ve'n-nehâra inne fî zâlike le'ibraten liûli'l-ebsâr",
+"m": "Öyle bir isminle Senden isteriz ki ondan yıldızlar ve güneş ile ay parıldadı; ondan bulutlar gürledi; (bize) engelleyici bir koruma ve parlayan bir nur (olsun) ki şimşeğinin parıltısı neredeyse gözleri alır. Allah geceyi ve gündüzü birbirine çevirir; şüphesiz bunda basiret sahipleri için bir ibret vardır.",
+"n": 57,
+"e": true
+},
+{
+"a": "طٰسٓمٓ وَ نَعُوذُ بِاللّٰهِ الْعَلِيِّ الْعَظ۪يمِ مِنَ الْمَعَازِفِ وَ الْعِضَةِ وَ الْمَحْظُورِ ۞ وَ الْمُمَاحَلَةِ وَ الْغِمَارِ وَ مِنْ كَيْدِ الْفُجَّارِ وَ مِنْ حَوَادِثِ الْعَصْرَانِ وَ مِنْ شَرِّ الْاَجَرَّانِ",
+"t": "Tâsînmîm ve ne'ûzü billâhi'l-'aliyyi'l-'azîmi mine'l-me'âzifi ve'l-'idati ve'l-mehzûr · ve'l-mümâhaleti ve'l-ğimâri ve min keydi'l-füccâri ve min havâdisi'l-'asrâni ve min şerri'l-ecerrân",
+"m": "Tâ Sîn Mîm. Çalgı ve eğlenceden, iftiradan ve yasaklardan, hile ile kandırmadan ve kinden, günahkârların tuzağından, gece ve gündüzün hâdiselerinden ve büyük felaketlerin şerrinden yüce ve büyük Allah’a sığınırız.",
+"n": 58,
+"e": true
+},
+{
+"a": "يَا حَف۪يظُ احْفَظْنَا يَا وَلِيُّ يَا وَال۪ى يَا عَلِيُّ يَا عَال۪ى يَا مَنْ لَٓا اِلٰهَ اِلَّا هُوَ لَا يَعْلَمُ اَحَدٌ كَيْفَ هُوَ اِلَّا هُوَ يَا اَللّٰهُ يَا حَيُّ يَا قَيُّومُ يَا حَقُّ يَا وَاحِدُ يَٓا اَحَدُ يَا صَمَدُ يَا وَهَّابُ يَا فَتَّاحُ يَا مُحْي۪ى يَا مُم۪يتُ يَا قَهَّارُ يَا سَلَامُ",
+"t": "Yâ hafîzu'hfeznâ yâ veliyyü yâ vâlî yâ aliyyü yâ âlî yâ men lâ ilâhe illâ hüve lâ ye'lemü ehadün keyfe hüve illâ hüve yâ Allâhü yâ hayyü yâ kayyûmü yâ hakku yâ vâhidü yâ ehadü yâ samedü yâ vehhâbü yâ fettâhu yâ mühyî yâ mümîtü yâ kahhâru yâ selâm",
+"m": "Ey Hafîz, bizi koru! Ey Velî, ey Vâlî, ey Alî, ey Âlî; ey kendisinden başka ilâh olmayan, Onun nasıl olduğunu kendisinden başka kimsenin bilmediği! Ey Allah, ey Hayy, ey Kayyûm, ey Hak, ey Vâhid, ey Ehad, ey Samed, ey Vehhâb, ey Fettâh, ey Muhyî, ey Mümît, ey Kahhâr, ey Selâm!",
+"n": 59,
+"e": true
+},
+{
+"a": "سَلَامٌ قَوْلًا مِنْ رَبٍّ رَح۪يمٍ ۞ فَسَيَكْف۪يكَهُمُ اللّٰهُ وَ هُوَ السَّم۪يعُ الْعَل۪يمُ",
+"t": "Selâmün kavlen min rabbin rahîm · feseyekfîkehümü'llâhü ve hüve's-semî'u'l-'alîm",
+"m": "Rahîm Rabden bir söz olarak (onlara) selâm vardır. Allah onlara karşı sana yeter; O, işitendir, bilendir.",
+"n": 60,
+"e": true
+},
+{
+"a": "هُوَ اللّٰهُ الَّذ۪ى لَٓا اِلٰهَ اِلَّا هُوَ عَالِمُ الْغَيْبِ وَ الشَّهَادَةِ هُوَ الرَّحْمٰنُ الرَّح۪يمُ ۞ هُوَ اللّٰهُ الَّذ۪ى لَٓا اِلٰهَ اِلَّا هُوَ الْمَلِكُ الْقُدُّوسُ السَّلَامُ الْمُؤْمِنُ الْمُهَيْمِنُ الْعَز۪يزُ الْجَبَّارُ الْمُتَكَبِّرُ الْخَالِقُ الْبَارِئُ الْمُصَوِّرُ الْغَفَّارُ",
+"t": "Hüve'llâhü'llezî lâ ilâhe illâ hüve âlimü'l-ğaybi ve'ş-şehâdeti hüve'r-rahmânü'r-rahîm · hüve'llâhü'llezî lâ ilâhe illâ hüve'l-melikü'l-kuddûsü's-selâmü'l-mü'minü'l-müheyminü'l-'azîzü'l-cebbâru'l-mütekebbiru'l-hâliku'l-bâri'ü'l-müsavviru'l-ğaffâr",
+"m": "O, kendisinden başka ilâh olmayan, gizliyi ve açığı bilen Allah’tır; O Rahmân’dır, Rahîm’dir. O, kendisinden başka ilâh olmayan Allah’tır: Melik, Kuddûs, Selâm, Mü’min, Müheymin, Azîz, Cebbâr, Mütekebbir, Hâlik, Bâri’, Musavvir, Gaffâr’dır.",
+"n": 61,
+"e": true
+},
+{
+"a": "اَلْمُبْدِئُ الْمُع۪يدُ الْبَرُّ الْمُحْص۪ى الرَّزَّاقُ الْقَابِضُ الْبَاسِطُ الْخَافِضُ الرَّافِعُ الْمُعِزُّ الْمُذِلُّ الْمُق۪يتُ الصَّادِقُ الْبَاق۪ى الرَّؤُفُ النَّافِعُ الضَّٓارُّ الْمُهْلِكُ الْمُقَدِّمُ الْمُؤَخِّرُ الْعَفُوُّ الْغَنِيُّ الْمُغْن۪ى الْمُنْتَقِمُ التَّوَّابُ السَّم۪يعُ الْعَل۪يمُ الْبَص۪يرُ",
+"t": "El-mübdi'ü'l-mü'îdü'l-berru'l-mühsi'r-razzâku'l-kâbidu'l-bâsitu'l-hâfidu'r-râfi'u'l-mü'izzü'l-müzillü'l-mükîtü's-sâdiku'l-bâki'r-ra'üfü'n-nâfi'u'd-dârru'l-mühlikü'l-mükaddimü'l-mü'ehhiru'l-'afüvvü'l-ğaniyyü'l-müğni'l-müntekimü't-tevvâbü's-semî'u'l-'alîmü'l-besîr",
+"m": "Mübdi’, Muîd, Berr, Muhsî, Rezzâk, Kâbıd, Bâsıt, Hâfıd, Râfi’, Muizz, Müzill, Mukît, Sâdık, Bâkî, Raûf, Nâfi’, Dârr, Mühlik, Mukaddim, Muahhir, Afüv, Ganî, Muğnî, Müntakim, Tevvâb, Semî’, Alîm ve Basîr’dir.",
+"n": 62,
+"e": true
+},
+{
+"a": "حَسْبُنَا اللّٰهُ وَ نِعْمَ الْوَك۪يلُ ۞ نِعْمَ الْمَوْلٰى وَ نِعْمَ النَّص۪يرُ غُفْرَانَكَ رَبَّنَا وَ اِلَيْكَ الْمَص۪يرُ",
+"t": "Hasbüna'llâhü ve ni'me'l-vekîl · ni'me'l-mevlâ ve ni'me'n-nesîru ğufrâneke rabbenâ ve ileyke'l-mesîr",
+"m": "Allah bize yeter, O ne güzel vekildir; ne güzel Mevlâ ve ne güzel yardımcıdır. Rabbimiz, Senden bağışlanma dileriz; dönüş Sanadır.",
+"n": 63,
+"e": true
+},
+{
+"a": "يَا دَٓائِمًا بِلَا فَنَٓاءٍ وَ يَا قَٓائِمًا بِلَا زَوَالٍ وَ يَا مُدَبِّرًا بِلَا وَز۪يرٍ سَهِّلْ عَلَيْنَا وَ عَلٰٓى اَبَوَيْنَا وَ عَلٰى جَم۪يعِ طَلَبَةِ النُّورِ الْمُؤْمِن۪ينَ وَ الْمُؤْمِنَاتِ كَٓافَّةً كُلَّ عَس۪يرٍ",
+"t": "Yâ dâ'imen bilâ fenâ'in ve yâ kâ'imen bilâ zevâlin ve yâ müdebbiran bilâ vezîrin sehhil aleynâ ve alâ ebeveynâ ve alâ cemî'i talebeti'n-nûri'l-mü'minîne ve'l-mü'minâti kâffeten külle asîr",
+"m": "Ey yok olmadan dâim olan, ey zeval bulmadan kâim olan, ey yardımcıya muhtaç olmadan idare eden! Bize, anne babamıza ve bütün Nur talebelerine, mümin erkek ve kadınların hepsine her zorluğu kolaylaştır.",
+"n": 64,
+"e": true
+},
+{
+"a": "اَللّٰهُمَّ لَا مَانِعَ لِمَٓا اَعْطَيْتَ وَ لَا مُعْطِيَ لِمَا مَنَعْتَ وَ لَا رَٓادَّ لِمَا قَضَيْتَ وَ لَا مُبَدِّلَ لِمَا حَكَمْتَ وَ لَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ ۞ سُبْحَانَ رَبِّيَ الْعَلِيِّ الْعَظ۪يمِ",
+"t": "Allâhümme lâ mâni'a limâ e'tayte ve lâ mü'tiye limâ mene'te ve lâ râdde limâ kadayte ve lâ mübeddile limâ hakemte ve lâ yenfe'u za'l-ceddi minke'l-cedd · sübhâne rabbiye'l-'aliyyi'l-'azîm",
+"m": "Allah’ım! Verdiğine engel olacak, engellediğini verecek, hükmettiğini geri çevirecek, verdiğin hükmü değiştirecek kimse yoktur. Servet sahibine serveti Sana karşı fayda vermez. Yüce ve büyük Rabbimi tesbih ederim.",
+"n": 65,
+"e": true
+},
+{
+"a": "اَلْحَس۪يبِ الْحَكَمِ الْعَدْلِ الرَّق۪يبِ الْبَازِخِ الشَّامِخِ الْمُج۪يبِ الْغَنِيِّ الرَّش۪يدِ الصَّبُورِ الْجَل۪يلِ الْبَد۪يعِ النُّورِ الْمُقْسِطِ الْجَامِعِ الْمُعْط۪ى الْمَانِعِ",
+"t": "El-hasîbi'l-hakemi'l-'adli'r-rakîbi'l-bâzihi'ş-şâmihi'l-mücîbi'l-ğaniyyi'r-raşîdi's-sabûri'l-celîli'l-bedî'i'n-nûri'l-müksiti'l-câmi'i'l-mü'ti'l-mâni'",
+"m": "(O) Hasîb, Hakem, Adl, Rakîb, Bâzih, Şâmih, Mucîb, Ganî, Reşîd, Sabûr, Celîl, Bedî’, Nûr, Muksit, Câmi’, Mu’tî ve Mâni’dir.",
+"n": 66,
+"e": true
+},
+{
+"a": "لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَك۪يلُ الشَّه۪يدُ ۞ لَٓا اِلٰهَ اِلَّا اللّٰهُ الْمَت۪ينُ الْمَج۪يدُ ۞ لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاحِدُ الْوَال۪ى ۞ لَٓا اِلٰهَ اِلَّا اللّٰهُ الْمَاجِدُ الْمُتَعَال۪ى",
+"t": "Lâ ilâhe illa'llâhü'l-vekîlü'ş-şehîd · lâ ilâhe illa'llâhü'l-metînü'l-mecîd · lâ ilâhe illa'llâhü'l-vâhidü'l-vâlî · lâ ilâhe illa'llâhü'l-mâcidü'l-müte'âlî",
+"m": "Vekîl ve Şehîd olan Allah’tan başka ilâh yoktur; Metîn ve Mecîd olan Allah’tan başka ilâh yoktur; Vâhid ve Vâlî olan Allah’tan başka ilâh yoktur; Mâcid ve Müteâlî olan Allah’tan başka ilâh yoktur.",
+"n": 67,
+"e": true
+},
+{
+"a": "اَعْدَدْنَا لِكُلِّ هَوْلٍ لَٓا اِلٰهَ اِلَّا اللّٰهُ ۞ وَ لِكُلِّ رَغْسٍ اَلْحَمْدُ لِلّٰهِ ۞ وَ لِكُلِّ رَخَٓاءٍ اَلشُّكْرُ لِلّٰهِ ۞ وَ لِكُلِّ اُعْجُوبَةٍ سُبْحَانَ اللّٰهِ ۞ وَ لِكُلِّ لَزَنٍ حَسْبِيَ اللّٰهُ",
+"t": "E'dednâ likülli hevlin lâ ilâhe illa'llâh · ve likülli rağsin el-hamdü lillâh · ve likülli rahâ'in eş-şükru lillâh · ve likülli ü'cûbetin sübhâne'llâh · ve likülli lezenin hasbiye'llâh",
+"m": "Her korku için “Lâ ilâhe illallah”ı, her bolluk için “Elhamdülillah”ı, her genişlik için “Eşşükrü lillah”ı, her şaşılacak şey için “Sübhânallah”ı, her darlık için “Hasbiyallah”ı hazırladık.",
+"n": 68,
+"e": true
+},
+{
+"a": "وَ لِكُلِّ اِثْمٍ اَسْتَغْفِرُ اللّٰهَ ۞ وَ لِكُلِّ شَجْوٍ مَا شَٓاءَ اللّٰهُ ۞ وَ لِكُلِّ قَضَٓاءٍ وَ قَدَرٍ تَوَكَّلْتُ عَلَى اللّٰهِ ۞ وَ لِكُلِّ مُص۪يبَةٍ اِنَّا لِلّٰهِ ۞ وَ لِكُلِّ طَاعَةٍ وَ مَعْصِيَةٍ لَا حَوْلَ وَ لَا قُوَّةَ اِلَّا بِاللّٰهِ ۞ وَ لِكُلِّ شَجَبٍ اِسْتَعَنْتُ بِاللّٰهِ",
+"t": "Ve likülli ismin esteğfiru'llâh · ve likülli şecvin mâ şâ'e'llâh · ve likülli kadâ'in ve kaderin tevekkeltü ala'llâh · ve likülli müsîbetin innâ lillâh · ve likülli tâ'atin ve me'siyetin lâ havle ve lâ kuvvete illâ billâh · ve likülli şecebin iste'antü billâh",
+"m": "Her günah için “Estağfirullah”, her keder için “Mâşâallah”, her kaza ve kader için “Tevekkeltü alallah”, her musibet için “İnnâ lillah”, her taat ve isyan için “Lâ havle ve lâ kuvvete illâ billah”, her hüzün için “İsteantü billah” (dedik).",
+"n": 69,
+"e": true
+},
+{
+"a": "اَللّٰهُمَّ اِنَّٓا اَصْبَحْنَا نُشْهِدُكَ وَ نُشْهِدُ مَلٰٓئِكَتَكَ وَ حَمَلَةَ عَرْشِكَ وَ اَنْبِيَٓائَكَ وَ جَم۪يعَ خَلْقِكَ بِاَنَّكَ اَنْتَ اللّٰهُ الَّذ۪ى لَٓا اِلٰهَ اِلَّٓا اَنْتَ وَحْدَكَ لَا شَر۪يكَ لَكَ وَ اَنَّ مُحَمَّدًا عَبْدُكَ وَ رَسُولُكَ وَ لَا حَوْلَ وَ لَا قُوَّةَ اِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظ۪يمِ",
+"t": "Allâhümme innâ esbehnâ nüşhidüke ve nüşhidü melâ'iketeke ve hamelete arşike ve enbiyâ'eke ve cemî'a halkike bienneke ente'llâhü'llezî lâ ilâhe illâ ente vehdeke lâ şerîke leke ve enne Muhammeden abdüke ve rasûlüke ve lâ havle ve lâ kuvvete illâ billâhi'l-'aliyyi'l-'azîm",
+"m": "Allah’ım! Sabaha çıktık; Seni, meleklerini, Arşını taşıyanları, peygamberlerini ve bütün yaratılmışlarını şahit tutarız ki Sen, Senden başka ilâh olmayan Allah’sın; teksin, ortağın yoktur. Muhammed Senin kulun ve elçindir. Güç ve kuvvet ancak yüce ve büyük olan Allah iledir.",
+"n": 70,
+"e": true
+},
+{
+"a": "يَا رَحْمٰنَ الدُّنْيَا وَ يَا رَح۪يمَ الْاٰخِرَةِ فَاعْفُ عَنَّا وَ اغْفِرْ لَنَا وَ ارْحَمْنَٓا اَنْتَ مَوْلٰينَا وَ اَنْتَ خَيْرُ الرَّاحِم۪ينَ",
+"t": "Yâ rahmâne'd-dünyâ ve yâ rahîme'l-âhirati fâ'fü annâ ve'ğfir lenâ ve'rhamnâ ente mevlânâ ve ente hayru'r-râhimîn",
+"m": "Ey dünyanın Rahmân’ı, ey âhiretin Rahîm’i! Bizi affet, bağışla, bize merhamet et; Mevlâmız Sensin ve Sen merhamet edenlerin en hayırlısısın.",
+"n": 71,
+"e": true
+},
+{
+"a": "بِسْمِ اللّٰهِ الشَّاف۪ى هُوَ اللّٰهُ ۞ بِسْمِ اللّٰهِ الْكَاف۪ى هُوَ اللّٰهُ ۞ بِسْمِ اللّٰهِ الْمُعَاف۪ى هُوَ اللّٰهُ ۞ بِسْمِ اللّٰهِ الَّذ۪ى لَا يَضُرُّ مَعَ اسْمِه۪ شَيْءٌ فِي الْاَرْضِ وَ لَا فِي السَّمَٓاءِ وَ هُوَ السَّم۪يعُ الْعَل۪يمُ",
+"t": "Bismi'llâhi'ş-şâfî hüve'llâh · bismi'llâhi'l-kâfî hüve'llâh · bismi'llâhi'l-mü'âfî hüve'llâh · bismi'llâhi'llezî lâ yedurru me'a'smihî şey'ün fi'l-erdi ve lâ fi's-semâ'i ve hüve's-semî'u'l-'alîm",
+"m": "Şâfî olan Allah’ın adıyla, O Allah’tır; Kâfî olan Allah’ın adıyla, O Allah’tır; Muâfî olan Allah’ın adıyla, O Allah’tır. İsmiyle beraber yerde ve gökte hiçbir şeyin zarar veremediği Allah’ın adıyla; O işitendir, bilendir.",
+"n": 72,
+"e": true
+},
+{
+"a": "اَللّٰهُمَّ يَا مُحْيِيَ اَحْيِنَا حَيَاةً طَيِّبَةً بِالصِّحَّةِ وَ الْعَافِيَةِ ف۪ى دَارِ الدُّنْيَا وَ الْاٰخِرَةِ اِنَّكَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ",
+"t": "Allâhümme yâ mühyiye ehyinâ hayâten tayyibeten bi's-sihhati ve'l-'âfiyeti fî dâri'd-dünyâ ve'l-âhirati inneke alâ külli şey'in kadîr",
+"m": "Allah’ım! Ey dirilten, bizi dünya ve âhiret yurdunda sıhhat ve âfiyetle güzel bir hayat ile yaşat; şüphesiz Sen her şeye kâdirsin.",
+"n": 73,
+"e": true
+},
+{
+"a": "فَاللّٰهُ خَيْرٌ حَافِظًا وَ هُوَ اَرْحَمُ الرَّاحِم۪ينَ ۞ وَ اللّٰهُ مِنْ وَرَٓائِهِمْ مُح۪يطٌ بَلْ هُوَ قُرْاٰنٌ مَج۪يدٌ ف۪ى لَوْحٍ مَحْفُوظٍ ۞ حَافِظُوا عَلَى الصَّلَوَاتِ وَ الصَّلٰوةِ الْوُسْطٰى وَ قُومُوا لِلّٰهِ قَانِت۪ينَ",
+"t": "Fellâhü hayrun hâfizan ve hüve erhamü'r-râhimîn · ve'llâhü min verâ'ihim mühîtun bel hüve kurânün mecîdün fî levhin mehfûz · hâfizû ala's-salevâti ve's-salâti'l-vüstâ ve kûmû lillâhi kânitîn",
+"m": "Allah en hayırlı koruyucudur; O merhametlilerin en merhametlisidir. Allah onları arkalarından kuşatmıştır. Bilakis o, Levh-i Mahfuz’da (korunan levhada) bulunan şerefli bir Kur’an’dır. Namazlara ve orta namaza devam edin; Allah’ın huzurunda gönülden boyun eğerek durun.",
+"n": 74,
+"e": true
+},
+{
+"a": "اِنْ كُلُّ نَفْسٍ لَمَّا عَلَيْهَا حَافِظٌ ۞ نِعْمَ الْحَافِظُ اَللّٰهُ يَا حَافِظُ احْفَظْنَا مِنْ كُلِّ شَرٍّ وَ ضَرٍّ",
+"t": "İn küllü nefsin lemmâ aleyhâ hâfiz · ni'me'l-hâfizu Allâhü yâ hâfizu'hfeznâ min külli şerrin ve darr",
+"m": "Hiçbir nefis yoktur ki üzerinde bir koruyucu bulunmasın. Koruyucu olarak Allah ne güzeldir. Ey Hâfız! Bizi her kötülükten ve her zarardan koru.",
+"n": 75,
+"e": true
+},
+{
+"a": "ثُمَّ اَنْزَلَ عَلَيْكُمْ مِنْ بَعْدِ الْغَمِّ اَمَنَةً نُعَاسًا يَغْشٰى طَٓائِفَةً مِنْكُمْ وَ طَٓائِفَةٌ قَدْ اَهَمَّتْهُمْ اَنْفُسُهُمْ يَظُنُّونَ بِاللّٰهِ غَيْرَ الْحَقِّ ظَنَّ الْجَاهِلِيَّةِ يَقُولُونَ هَلْ لَنَا مِنَ الْاَمْرِ مِنْ شَيْءٍ قُلْ اِنَّ الْاَمْرَ كُلَّهُ لِلّٰهِ يُخْفُونَ ف۪ىٓ اَنْفُسِهِمْ مَا لَا يُبْدُونَ لَكَ يَقُولُونَ لَوْ كَانَ لَنَا مِنَ الْاَمْرِ شَيْءٌ مَا قُتِلْنَا هٰهُنَا",
+"t": "Sümme enzele aleyküm min be'di'l-ğammi emeneten nü'âsen yeğşâ tâ'ifeten minküm ve tâ'ifetün kad ehemmethüm enfüsühüm yezunnûne billâhi ğayra'l-hakki zanne'l-câhiliyyeti yekûlûne hel lenâ mine'l-emri min şey'in kul inne'l-emra küllehü lillâhi yühfûne fî enfüsihim mâ lâ yübdûne leke yekûlûne lev kâne lenâ mine'l-emri şey'ün mâ kutilnâ hâhünâ",
+"m": "Sonra o kederin ardından üzerinize bir güven, bir kısmınızı saran bir uyku indirdi. Bir kısmınız ise kendi canlarının derdine düşmüş, Allah hakkında câhiliye zannı gibi gerçek dışı zanlarda bulunuyorlardı. “Bu işten bize bir şey var mı?” diyorlardı. De ki: “Bütün iş Allah’ındır.” Sana açmadıklarını içlerinde gizliyor, “Bu işte bize bir şey olsaydı burada öldürülmezdik” diyorlardı.",
+"n": 76,
+"e": true
+},
+{
+"a": "قُلْ لَوْ كُنْتُمْ ف۪ى بُيُوتِكُمْ لَبَرَزَ الَّذ۪ينَ كُتِبَ عَلَيْهِمُ الْقَتْلُ اِلٰى مَضَاجِعِهِمْ وَ لِيَبْتَلِيَ اللّٰهُ مَا ف۪ى صُدُورِكُمْ وَ لِيُمَحِّصَ مَا ف۪ى قُلُوبِكُمْ وَ اللّٰهُ عَل۪يمٌ بِذَاتِ الصُّدُورِ",
+"t": "Kul lev küntüm fî büyûtiküm leberaze'llezîne kütibe aleyhimü'l-katlü ilâ medâci'ihim ve liyebteliye'llâhü mâ fî sudûriküm ve liyümehhisa mâ fî kulûbiküm ve'llâhü alîmün bizâti's-sudûr",
+"m": "De ki: “Evlerinizde olsaydınız bile, ölümleri yazılmış olanlar yine düşüp öleceği yerlere çıkıp gelirdi.” (Bu,) Allah’ın göğüslerinizdekini denemesi ve kalplerinizdekini arındırması içindir. Allah göğüslerin içindekini bilir.",
+"n": 77,
+"e": true
+},
+{
+"a": "اَلَّذ۪ينَ يَقُولُونَ رَبَّنَٓا اِنَّنَٓا اٰمَنَّا فَاغْفِرْ لَنَا ذُنُوبَنَا وَ قِنَا عَذَابَ النَّارِ ۞ اَلصَّابِر۪ينَ وَ الصَّادِق۪ينَ وَ الْقَانِت۪ينَ وَ الْمُنْفِق۪ينَ وَ الْمُسْتَغْفِر۪ينَ بِالْاَسْحَارِ",
+"t": "Ellezîne yekûlûne rabbenâ innenâ âmennâ fâğfir lenâ zünûbenâ ve kinâ azâbe'n-nâr · es-sâbirîne ve's-sâdikîne ve'l-kânitîne ve'l-münfikîne ve'l-müsteğfirîne bi'l-eshâr",
+"m": "Onlar ki: “Rabbimiz, biz iman ettik; günahlarımızı bağışla ve bizi ateş azabından koru” derler. Onlar sabredenler, doğru olanlar, itaat edenler, (Allah yolunda) harcayanlar ve seher vakitlerinde bağışlanma dileyenlerdir.",
+"n": 78,
+"e": true
+},
+{
+"a": "شَهِدَ اللّٰهُ اَنَّهُ لَٓا اِلٰهَ اِلَّا هُوَ وَ الْمَلٰٓئِكَةُ وَ اُولُوا الْعِلْمِ قَٓائِمًا بِالْقِسْطِ لَٓا اِلٰهَ اِلَّا هُوَ الْعَز۪يزُ الْحَك۪يمُ ۞ اِنَّ الدّ۪ينَ عِنْدَ اللّٰهِ الْاِسْلَامُ",
+"t": "Şehide'llâhü ennehü lâ ilâhe illâ hüve ve'l-melâ'iketü ve ûlu'l-'ilmi kâ'imen bi'l-kisti lâ ilâhe illâ hüve'l-'azîzü'l-hakîm · İnne'd-dîne inde'llâhi'l-islâm",
+"m": "Allah, adaleti ayakta tutarak, kendisinden başka ilâh olmadığına şahitlik etti; melekler ve ilim sahipleri de (şahitlik etti). Ondan başka ilâh yoktur; O Azîz’dir, Hakîm’dir. Şüphesiz Allah katında din İslâm’dır.",
+"n": 79,
+"e": true
+},
+{
+"a": "فَسُبْحَانَ اللّٰهِ ح۪ينَ تُمْسُونَ وَ ح۪ينَ تُصْبِحُونَ ۞ وَ لَهُ الْحَمْدُ فِي السَّمٰوَاتِ وَ الْاَرْضِ وَ عَشِيًّا وَ ح۪ينَ تُظْهِرُونَ ۞ يُخْرِجُ الْحَيَّ مِنَ الْمَيِّتِ وَ يُخْرِجُ الْمَيِّتَ مِنَ الْحَيِّ وَ يُحْيِي الْاَرْضَ بَعْدَ مَوْتِهَا وَ كَذٰلِكَ تُخْرَجُونَ",
+"t": "Fesübhâne'llâhi hîne tümsûne ve hîne tüsbihûn · ve lehü'l-hamdü fi's-semâvâti ve'l-erdi ve aşiyyen ve hîne tüzhirûn · yühricü'l-hayye mine'l-meyyiti ve yühricü'l-meyyite mine'l-hayyi ve yühyi'l-erda be'de mevtihâ ve kezâlike tühracûn",
+"m": "Akşama girdiğinizde ve sabaha erdiğinizde Allah’ı tesbih edin. Göklerde ve yerde, ikindi vaktinde ve öğleye erdiğinizde hamd Onadır. Ölüden diriyi çıkarır, diriden ölüyü çıkarır; yeri ölümünden sonra diriltir. İşte siz de böyle (kabirlerden) çıkarılacaksınız.",
+"n": 80,
+"e": true
+},
+{
+"a": "اِنّ۪ى تَوَكَّلْتُ عَلَى اللّٰهِ رَبّ۪ى وَ رَبِّكُمْ مَا مِنْ دَٓابَّةٍ اِلَّا هُوَ اٰخِذٌ بِنَاصِيَتِهَٓا اِنَّ رَبّ۪ى عَلٰى صِرَاطٍ مُسْتَق۪يمٍ ۞ وَ مَا لَنَٓا اَلَّا نَتَوَكَّلَ عَلَى اللّٰهِ وَ قَدْ هَدٰينَا سُبُلَنَا وَ لَنَصْبِرَنَّ عَلٰى مَٓا اٰذَيْتُمُونَا وَ عَلَى اللّٰهِ فَلْيَتَوَكَّلِ الْمُتَوَكِّلُونَ",
+"t": "İnnî tevekkeltü ala'llâhi rabbî ve rabbiküm mâ min dâbbetin illâ hüve âhizün binâsiyetihâ inne rabbî alâ sirâtin müstekîm · ve mâ lenâ el-lâ netevekkele ala'llâhi ve kad hedânâ sübülenâ ve lenesbiranne alâ mâ âzeytümûnâ ve ala'llâhi felyetevekkeli'l-mütevekkilûn",
+"m": "Şüphesiz ben benim de Rabbim, sizin de Rabbiniz olan Allah’a tevekkül ettim. Hiçbir canlı yoktur ki O, onun perçeminden tutmuş olmasın. Şüphesiz Rabbim dosdoğru yol üzeredir. Bize yollarımızı göstermişken neden Allah’a tevekkül etmeyelim? Bize verdiğiniz eziyetlere elbette sabredeceğiz. Tevekkül edenler yalnız Allah’a tevekkül etsin.",
+"n": 81,
+"e": true
+},
+{
+"a": "قُلْ لَنْ يُص۪يبَنَٓا اِلَّا مَا كَتَبَ اللّٰهُ لَنَا هُوَ مَوْلٰينَا وَ عَلَى اللّٰهِ فَلْيَتَوَكَّلِ الْمُؤْمِنُونَ",
+"t": "Kul len yüsîbenâ illâ mâ ketebe'llâhü lenâ hüve mevlânâ ve ala'llâhi felyetevekkeli'l-mü'minûn",
+"m": "De ki: “Allah’ın bizim için yazdığından başkası bize asla erişmez. O bizim Mevlâmızdır.” Müminler yalnız Allah’a tevekkül etsin.",
+"n": 82,
+"e": true
+},
+{
+"a": "وَ اِنْ يَمْسَسْكَ اللّٰهُ بِضُرٍّ فَلَا كَاشِفَ لَهُٓ اِلَّا هُوَ وَ اِنْ يُرِدْكَ بِخَيْرٍ فَلَا رَٓادَّ لِفَضْلِه۪ يُص۪يبُ بِه۪ مَنْ يَشَٓاءُ مِنْ عِبَادِه۪ وَ هُوَ الْغَفُورُ الرَّح۪يمُ",
+"t": "Ve in yemseske'llâhü bidurrin felâ kâşife lehü illâ hüve ve in yüridke bihayrin felâ râdde lifedlihî yüsîbü bihî men yeşâ'ü min ibâdihî ve hüve'l-ğafûru'r-rahîm",
+"m": "Allah sana bir zarar dokundursa, onu Ondan başka giderecek yoktur. Sana bir hayır dilese, Onun lütfunu geri çevirecek de yoktur. O, lütfunu kullarından dilediğine eriştirir. O Gafûr’dur, Rahîm’dir.",
+"n": 83,
+"e": true
+},
+{
+"a": "وَ مَا مِنْ دَٓابَّةٍ فِي الْاَرْضِ اِلَّا عَلَى اللّٰهِ رِزْقُهَا وَ يَعْلَمُ مُسْتَقَرَّهَا وَ مُسْتَوْدَعَهَا كُلٌّ ف۪ى كِتَابٍ مُب۪ينٍ",
+"t": "Ve mâ min dâbbetin fi'l-erdi illâ ala'llâhi rizkuhâ ve ye'lemü müstekarrahâ ve müstevde'ahâ küllün fî kitâbin mübîn",
+"m": "Yeryüzünde yürüyen her canlının rızkı yalnızca Allah’a aittir. Onun durduğu yeri de, emanet bırakıldığı yeri de bilir. Hepsi apaçık bir kitaptadır.",
+"n": 84,
+"e": true
+},
+{
+"a": "وَ كَاَيِّنْ مِنْ دَٓابَّةٍ لَا تَحْمِلُ رِزْقَهَا اَللّٰهُ يَرْزُقُهَا وَ اِيَّاكُمْ وَ هُوَ السَّم۪يعُ الْعَل۪يمُ ۞ مَا يَفْتَحِ اللّٰهُ لِلنَّاسِ مِنْ رَحْمَةٍ فَلَا مُمْسِكَ لَهَا وَ مَا يُمْسِكْ فَلَا مُرْسِلَ لَهُ مِنْ بَعْدِه۪ وَ هُوَ الْعَز۪يزُ الْحَك۪يمُ",
+"t": "Ve keeyyin min dâbbetin lâ tehmilü rizkahâ Allâhü yerzükuhâ ve iyyâküm ve hüve's-semî'u'l-'alîm · mâ yeftehi'llâhü li'n-nâsi min rahmetin felâ mümsike lehâ ve mâ yümsik felâ mürsile lehü min be'dihî ve hüve'l-'azîzü'l-hakîm",
+"m": "Nice canlı vardır ki rızkını taşıyamaz; onları da sizi de Allah rızıklandırır. O işitendir, bilendir. Allah’ın insanlara açtığı rahmeti tutacak yoktur; tuttuğunu da Ondan sonra salıverecek yoktur. O Azîz’dir, Hakîm’dir.",
+"n": 85,
+"e": true
+},
+{
+"a": "وَ لَئِنْ سَاَلْتَهُمْ مَنْ خَلَقَ السَّمٰوَاتِ وَ الْاَرْضَ لَيَقُولُنَّ اللّٰهُ قُلْ اَفَرَاَيْتُمْ مَا تَدْعُونَ مِنْ دُونِ اللّٰهِ اِنْ اَرَادَنِيَ اللّٰهُ بِضُرٍّ هَلْ هُنَّ كَاشِفَاتُ ضُرِّه۪ٓ اَوْ اَرَادَن۪ى بِرَحْمَةٍ هَلْ هُنَّ مُمْسِكَاتُ رَحْمَتِه۪ قُلْ حَسْبِيَ اللّٰهُ عَلَيْهِ يَتَوَكَّلُ الْمُتَوَكِّلُونَ",
+"t": "Ve le'in seeltehüm men haleka's-semâvâti ve'l-erda leyekûlünne'llâhü kul eferaeytüm mâ ted'ûne min dûni'llâhi in erâdeniye'llâhü bidurrin hel hünne kâşifâtü durrihî ev erâdenî birahmetin hel hünne mümsikâtü rahmetihî kul hasbiye'llâhü aleyhi yetevekkelü'l-mütevekkilûn",
+"m": "Onlara “Gökleri ve yeri kim yarattı?” diye sorsan, elbette “Allah” derler. De ki: “Allah’ı bırakıp taptıklarınıza ne dersiniz? Allah bana bir zarar dilese, onlar Onun zararını giderebilir mi? Yahut bana bir rahmet dilese, onlar Onun rahmetini engelleyebilir mi?” De ki: “Allah bana yeter. Tevekkül edenler yalnız Ona tevekkül eder.”",
+"n": 86,
+"e": true
+},
+{
+"a": "وَ مَا جَعَلَهُ اللّٰهُ اِلَّا بُشْرٰى لَكُمْ وَ لِتَطْمَئِنَّ قُلُوبُكُمْ بِه۪ وَ مَا النَّصْرُ اِلَّا مِنْ عِنْدِ اللّٰهِ الْعَز۪يزِ الْحَك۪يمِ",
+"t": "Ve mâ ce'alehü'llâhü illâ büşrâ leküm ve litetme'inne kulûbüküm bihî ve ma'n-nesru illâ min indi'llâhi'l-'azîzi'l-hakîm",
+"m": "Allah bunu ancak size bir müjde olsun ve kalpleriniz onunla huzur bulsun diye yaptı. Yardım ancak Azîz ve Hakîm olan Allah katındandır.",
+"n": 87,
+"e": true
+},
+{
+"a": "كٓهٰيٰعٓصٓ ۞ حٰمٓ عٓسٓقٓ",
+"t": "Kâf Hâ Yâ Ayn Sâd · Hâmîm Ayn Sîn Kâf",
+"m": "Kâf Hâ Yâ Ayn Sâd. Hâ Mîm, Ayn Sîn Kâf.",
+"n": 88,
+"e": true
+},
+{
+"a": "اِكْفِنَا وَ ارْحَمْنَا هُوَ اللّٰهُ الْقَادِرُ الْقَاهِرُ الظَّاهِرُ الْبَاطِنُ الْفَاطِرُ اللَّط۪يفُ الْخَب۪يرُ قَوْلُهُ الْحَقُّ وَ لَهُ الْمُلْكُ يَوْمَ يُنْفَخُ فِي الصُّورِ عَالِمُ الْغَيْبِ وَ الشَّهَادَةِ وَ هُوَ الْحَك۪يمُ الْخَب۪يرُ ۞ يَا حَنَّانُ يَا مَنَّانُ يَا بَد۪يعَ السَّمٰوَاتِ وَ الْاَرْضِ يَا حَيُّ يَا قَيُّومُ يَا ذَا الْجَلَالِ وَ الْاِكْرَامِ",
+"t": "İkfinâ ve'rhamnâ hüve'llâhü'l-kâdiru'l-kâhiru'z-zâhiru'l-bâtinü'l-fâtiru'lletîfü'l-habîru kavlühü'l-hakku ve lehü'l-mülkü yevme yünfehu fi's-sûri âlimü'l-ğaybi ve'ş-şehâdeti ve hüve'l-hakîmü'l-habîr · yâ hannânü yâ mennânü yâ bedî'a's-semâvâti ve'l-erdi yâ hayyü yâ kayyûmü yâ za'l-celâli ve'l-ikrâm",
+"m": "Bize yet ve bize merhamet et. O Kâdir, Kâhir, Zâhir, Bâtın, Fâtır, Latîf ve Habîr olan Allah’tır. Sözü haktır; sûra üfürüleceği gün mülk Onundur. Gizliyi ve açığı bilir; O Hakîm’dir, Habîr’dir. Ey Hannân, ey Mennân, ey gökleri ve yeri benzersiz yaratan, ey Hayy, ey Kayyûm, ey celâl ve ikram sahibi!",
+"n": 89,
+"e": true
+},
+{
+"a": "نَسْئَلُكَ بِعِظَمِ اللَّاهُوتِيَّةِ اَنْ تَنْقُلَ طِبَاعَنَا مِنْ طِبَاعِ الْبَشَرِيَّةِ وَ اَنْ تَرْفَعَ مُهَجَنَا مَعَ مَلٰٓئِكَتِكَ الْعُلْوِيَّةِ ۞ يَا مُحَوِّلَ الْحَوْلِ وَ الْاَحْوَالِ حَوِّلْ حَالَنَٓا اِلٰٓى اَحْسَنِ الْحَالِ",
+"t": "Nes'elüke bi'izami'l-lâhûtiyyeti en tenkule tibâ'anâ min tibâ'i'l-beşeriyyeti ve en terfe'a mühecenâ me'a melâ'iketike'l-'ulviyye · yâ mühavvile'l-havli ve'l-ehvâli havvil hâlenâ ilâ ehseni'l-hâl",
+"m": "Ulûhiyetinin azameti hürmetine Senden isteriz ki tabiatımızı beşerî tabiattan (daha yükseğe) taşıyasın ve ruhlarımızı yüce meleklerinle beraber yükseltesin. Ey hâlleri ve durumları değiştiren, hâlimizi hâllerin en güzeline çevir.",
+"n": 90,
+"e": true
+},
+{
+"a": "سُبْحَانَكَ اللّٰهُمَّ وَ بِحَمْدِكَ اَشْهَدُ اَنْ لَٓا اِلٰهَ اِلَّٓا اَنْتَ اَسْتَغْفِرُكَ وَ اَتُوبُ اِلَيْكَ",
+"t": "Sübhâneke'llâhümme ve bihamdike eşhedü en lâ ilâhe illâ ente esteğfiruke ve etûbü ileyk",
+"m": "Allah’ım! Seni hamdinle tesbih ederim. Şahitlik ederim ki Senden başka ilâh yoktur. Senden bağışlanma diler, Sana tövbe ederim.",
+"n": 91,
+"e": true
+},
+{
+"a": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ السَّابِقِ اِلَى الْاَنَامِ نُورُهُ وَ رَحْمَةٌ لِلْعَالَم۪ينَ ظُهُورُهُ عَدَدَ مَنْ مَضٰى مِنَ الْبَرِيَّةِ وَ مَنْ بَقِيَ وَ مَنْ سَعِدَ مِنْهُمْ وَ مَنْ شَقِيَ صَلَاةً تَسْتَغْرِقُ الْعَدَّ وَ تُح۪يطُ بِالْحَدِّ صَلٰوةً لَا غَايَةَ لَهَا وَ لَا انْتِهَٓاءَ وَ لَٓا اَمَدَ لَهَا وَ لَا انْقِضَٓاءَ صَلٰوتَكَ الَّت۪ى صَلَّيْتَ بِهَا عَلَيْهِ وَ عَلٰٓى اٰلِه۪ وَ صَحْبِه۪ وَ عِتْرَتِه۪ مِثْلَ ذٰلِكَ ۞ بِرَحْمَتِكَ يَٓا اَرْحَمَ الرَّاحِم۪ينَ",
+"t": "Allâhümme salli alâ seyyidinâ Muhammedin es-sâbiki ila'l-enâmi nûruhü ve rahmetün li'l-'âlemîne zuhûruhü adede men medâ mine'l-beriyyeti ve men bekiye ve men se'ide minhüm ve men şekiye salâten testeğriku'l-'adde ve tühîtu bi'l-haddi salâten lâ ğâyete lehâ ve la'ntihâ'e ve lâ emede lehâ ve la'nkidâ'e salâteke'lletî salleyte bihâ aleyhi ve alâ âlihî ve sahbihî ve itratihî misle zâlik · birahmetike yâ erhame'r-râhimîn",
+"m": "Allah’ım! Nuru bütün insanlardan önce var olan ve zuhuru âlemlere rahmet olan efendimiz Muhammed’e; yaratılmışlardan geçenler ve kalanlar, onlardan saadete erenler ve bedbaht olanlar sayısınca salât et. Öyle bir salât ki sayıyı aşsın, sınırı kuşatsın; sonu ve bitişi olmayan, müddeti ve tükenişi olmayan, Ona getirdiğin salâtın gibi bir salât. Onun âline, ashabına ve neslinden gelenlere de onun gibi salât et. Rahmetinle, ey merhametlilerin en merhametlisi!",
+"n": 92,
+"e": true
+},
+{
+"a": "سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَ ۞ وَ سَلَامٌ عَلَى الْمُرْسَل۪ينَ ۞ وَ الْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ",
+"t": "Sübhâne rabbike rabbi'l-'izzeti ammâ yesifûn · ve selâmün ala'l-mürselîn · ve'l-hamdü lillâhi rabbi'l-'âlemîn",
+"m": "İzzet sahibi Rabbin, onların nitelendirmelerinden münezzehtir. Peygamberlere selâm olsun. Hamd, âlemlerin Rabbi Allah’adır.",
+"n": 93,
+"e": true
+},
+{
+"a": "اَللّٰهُمَّ رَبَّنَا تَقَبَّلْ مِنَّٓا اِنَّكَ اَنْتَ السَّم۪يعُ الْعَل۪يمُ ۞ اَللّٰهُمَّ اَعْطِنَا كُلَّ خَيْرٍ وَ اَعِذْنَا مِنْ كُلِّ شَرٍّ",
+"t": "Allâhümme rabbenâ tekabbel minnâ inneke ente's-semî'u'l-'alîm · Allâhümme e'tinâ külle hayrin ve e'iznâ min külli şerr",
+"m": "Allah’ım! Rabbimiz, bizden kabul buyur; şüphesiz Sen işitensin, bilensin. Allah’ım! Bize her hayrı ver, bizi her şerden koru.",
+"n": 94,
+"e": true
+},
+{
+"a": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ طِبِّ الْقُلُوبِ وَ دَوَٓائِهَا وَ عَافِيَةِ الْاَبْدَانِ وَ شِفَٓائِهَا وَ نُورِ الْاَبْصَارِ وَ ضِيَٓائِهَا وَ عَلٰٓى اٰلِه۪ وَ صَحْبِه۪ وَ سَلِّمْ",
+"t": "Allâhümme salli alâ seyyidinâ Muhammedin tibbi'l-kulûbi ve devâ'ihâ ve âfiyeti'l-ebdâni ve şifâ'ihâ ve nûri'l-ebsâri ve diyâ'ihâ ve alâ âlihî ve sahbihî ve sellim",
+"m": "Allah’ım! Kalplerin ilacı ve devası, bedenlerin âfiyeti ve şifası, gözlerin nuru ve aydınlığı olan efendimiz Muhammed’e, âline ve ashabına salât ve selâm et.",
+"n": 95,
+"e": true
+},
+{
+"a": "اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ وَ الصَّلَاةُ وَ السَّلَامُ عَلٰى رَسُولِنَا مُحَمَّدٍ وَ اٰلِه۪ وَ صَحْبِه۪ٓ اَجْمَع۪ينَ",
+"t": "El-hamdü lillâhi rabbi'l-'âlemîne ve's-salâtü ve's-selâmü alâ rasûlinâ Muhammedin ve âlihî ve sahbihî ecme'în",
+"m": "Hamd, âlemlerin Rabbi Allah’adır. Salât ve selâm Peygamberimiz Muhammed’e, âline ve bütün ashabına olsun.",
+"n": 96,
+"e": true
+},
+{
+"a": "اَللّٰهُمَّ بِحَقِّ كَلَامِكَ الْقَد۪يمِ وَ رَسُولِكَ الْكَر۪يمِ ۞ وَ بِحَقِّ جَم۪يعِ الْاَنْبِيَٓاءِ وَ الْمُرْسَل۪ينَ ۞ وَ بِحُرْمَةِ الْاَوْرَادِ الْقُدْسِيَّةِ وَ مَا ف۪يهَا مِنَ الْحَقَٓائِقِ يَا قَاضِيَ الْحَاجَاتِ وَ يَا دَافِعَ الْبَلِيَّاتِ اِدْفَعْ عَنَّا الْبَلَايَا وَ ارْزُقْنَا وَ اُسْتَاذَنَا وَ وَالِدَيْنَا وَ طُلَّابَ النُّورِ بِحُسْنِ الْخَاتِمَةِ اٰم۪ينَ اٰم۪ينَ اٰم۪ينَ",
+"t": "Allâhümme bihakki kelâmike'l-kadîmi ve rasûlike'l-kerîm · ve bihakki cemî'i'l-enbiyâ'i ve'l-mürselîn · ve bihurmeti'l-evrâdi'l-kudsiyyeti ve mâ fîhâ mine'l-hakâ'iki yâ kâdiye'l-hâcâti ve yâ dâfi'a'l-beliyyâti idfe' anna'l-belâyâ ve'rzüknâ ve üstâzenâ ve vâlideynâ ve tullâbe'n-nûri bihusni'l-hâtimeti âmîne âmîne âmîn",
+"m": "Allah’ım! Kadîm kelâmın ve Kerîm Resûlün hakkı için, bütün peygamberlerin ve resullerin hakkı için, Evrâd-ı Kudsiyye’nin ve içindeki hakikatlerin hürmetine; ey ihtiyaçları gideren, ey belaları savan! Bizden belaları sav; bizi, üstadımızı, anne babamızı ve Nur talebelerini güzel bir sonla rızıklandır. Âmin, âmin, âmin.",
+"n": 97,
+"e": true
+},
+{
+"a": "وَ صَلَّى اللّٰهُ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَ اٰلِه۪ وَ صَحْبِه۪ وَ سَلِّمْ تَسْل۪يمًا كَث۪يرًا",
+"t": "Ve salla'llâhü alâ seyyidinâ Muhammedin ve âlihî ve sahbihî ve sellim teslîmen kesîran",
+"m": "Allah, efendimiz Muhammed’e, âline ve ashabına salât etsin ve çokça selâm versin.",
+"n": 98,
+"e": true
+}
+],
+"audio": {
+"reader": "İshak Danış",
+"path": "dualar/evradikudsiyye",
+"starts": [
+0.0,
+4.6,
+13.9,
+36.1,
+49.4,
+56.8,
+75.8,
+93.6,
+112.1,
+123.7,
+139.8,
+159.5,
+185.7,
+223.6,
+238.5,
+259.6,
+278.4,
+303.9,
+313.9,
+362.6,
+396.9,
+422.1,
+441.1,
+452.4,
+485.5,
+501.5,
+511.0,
+526.5,
+543.7,
+560.2,
+584.8,
+610.5,
+643.2,
+659.9,
+695.3,
+700.7,
+721.1,
+753.8,
+762.1,
+777.3,
+791.1,
+808.8,
+824.8,
+864.2,
+886.2,
+895.3,
+907.9,
+928.8,
+948.4,
+966.5,
+989.2,
+1003.6,
+1024.0,
+1043.4,
+1066.8,
+1089.6,
+1131.3,
+1152.2,
+1180.1,
+1201.4,
+1232.0,
+1244.1,
+1269.9,
+1298.0,
+1308.6,
+1318.8,
+1334.9,
+1343.6,
+1362.7,
+1386.4,
+1415.4,
+1450.8,
+1465.8,
+1491.4,
+1506.5,
+1529.8,
+1541.6,
+1576.0,
+1592.2,
+1608.6,
+1622.2,
+1649.5,
+1676.9,
+1685.2,
+1702.2,
+1714.8,
+1736.3,
+1762.7,
+1780.1,
+1782.7,
+1824.6,
+1846.6,
+1855.4,
+1897.5,
+1909.0,
+1921.9,
+1941.9,
+1954.4,
+1976.8
+],
+"duration": 1990.15,
+"sizeMb": 8
+}
+}

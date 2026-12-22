@@ -1,0 +1,1185 @@
+{
+ "_aciklama": "Konularla Risale lügatı: Risale-i Nur bağlamına göre uygulama için yazılmış kısa açıklamalar. Anahtarlar normalize edilmiş kelime kökleridir (lib/data/lugat.dart normalizeWord). Burada olan kelime Vikisözlük'ten önce gösterilir. 'esler': başka yazılışın anahtarı -> asıl anahtar (hükm -> hüküm).",
+ "kelimeler": {
+  "hadsiz": [
+   "Sınırsız, sayısız; hesaba gelmeyecek kadar çok.",
+   "Risale'de çoğunlukla Allah'ın sıfatları için: hadsiz kudret, hadsiz rahmet."
+  ],
+  "hakikat": [
+   "Gerçek; bir şeyin aslı, özü.",
+   "Risale'de çoğunlukla iman hakikatleri: Allah'ın varlığı ve birliği, nübüvvet, ahiret gibi değişmez gerçekler."
+  ],
+  "cenab": [
+   "Yüce katı olan, saygı ile anılan. \"Cenab-ı Hak\": Hak olan yüce Allah."
+  ],
+  "hikmet": [
+   "Her şeyin bir gaye ve faydaya göre yaratılması; ilahi maksat.",
+   "Derin bilgi, bilgelik. Allah'ın Hakîm ismiyle ilgilidir."
+  ],
+  "kemal": [
+   "Olgunluk, eksiksizlik, mükemmellik. Çoğulu: kemalat."
+  ],
+  "zat": [
+   "Bir şeyin kendisi, özü; kişi.",
+   "Allah için kullanıldığında O'nun kendi varlığı: \"Zat-ı Akdes\", en mukaddes Zat."
+  ],
+  "nev": [
+   "Tür, çeşit. \"Nev-i beşer\": insan türü. Çoğulu: enva."
+  ],
+  "mazhar": [
+   "Bir şeyin göründüğü, yansıdığı yer; bir ilahi isme veya nimete ayna olan varlık."
+  ],
+  "medar": [
+   "Dayanak, vesile, etrafında dönülen nokta. \"Medar-ı ibret\": ibret alınacak şey."
+  ],
+  "esma": [
+   "İsimler; özellikle Esma-i Hüsna, Allah'ın güzel isimleri (Rahman, Rahim, Hakîm, Kadîr...)."
+  ],
+  "rububiyet": [
+   "Allah'ın Rab oluşu; bütün varlıkları yaratıp besleyerek terbiye etmesi ve idare etmesi."
+  ],
+  "uluhiyet": [
+   "Allah'ın ilah oluşu; ibadete layık tek ma'bud olması."
+  ],
+  "tecelli": [
+   "Görünme, belirme; Allah'ın isim ve sıfatlarının eserlerde kendini göstermesi."
+  ],
+  "cilve": [
+   "Görüntü, belirti; bir ilahi ismin varlıklarda görünen güzel yansıması."
+  ],
+  "harfi": [
+   "\"Mana-yı harfî\": Bir şeye kendisi için değil, onu Yaratan'ı gösteren bir işaret olarak bakmak.",
+   "Karşıtı \"mana-yı ismî\": Şeye kendi namına, sebeplere ve kendine mal ederek bakmak. Risale'nin temel bakış ölçüsüdür."
+  ],
+  "ene": [
+   "\"Ben\" duygusu, benlik. Risale'de Allah'ın sıfatlarını tanımak için verilmiş bir ölçü olarak anlatılır; insan kendini malik sanarsa firavunluğa yol açar."
+  ],
+  "zerre": [
+   "En küçük parça, toz tanesi; çok küçük şey. Çoğulu: zerrat."
+  ],
+  "haşir": [
+   "Kıyametten sonra insanların diriltilip toplanması; ahirette yeniden diriliş."
+  ],
+  "nübüvvet": [
+   "Peygamberlik."
+  ],
+  "tevhid": [
+   "Allah'ı bir bilmek, birliğine iman etmek."
+  ],
+  "şirk": [
+   "Allah'a ortak koşmak; yaratmayı ve hükmü O'ndan başkasına vermek."
+  ],
+  "dalalet": [
+   "Doğru yoldan sapma, hak yoldan ayrılma. (\"Delalet\" ile karıştırılmasın.)"
+  ],
+  "delalet": [
+   "Delil olma, göstermek, işaret etmek. (\"Dalalet\" ile karıştırılmasın.)"
+  ],
+  "gaflet": [
+   "Allah'ı, ölümü ve ahireti unutarak dalgın yaşama; umursamazlık."
+  ],
+  "acz": [
+   "Güçsüzlük, kendi başına bir şey yapamama. Risale'de acz ve fakr Allah'a yönelmenin iki kanadıdır."
+  ],
+  "fakr": [
+   "Muhtaçlık, yoksulluk; insanın her şeyde Allah'a muhtaç olduğunu bilmesi."
+  ],
+  "ubudiyet": [
+   "Kulluk; Allah'a kul olduğunu bilip O'na ibadet etmek."
+  ],
+  "ihlas": [
+   "Bir işi yalnız Allah rızası için yapmak; samimiyet, halislik."
+  ],
+  "sır": [
+   "Gizli şey; bir işin iç yüzü, gizli hikmeti. \"Bu sırra binaen\": bu gizli hakikat sebebiyle."
+  ],
+  "külli": [
+   "Bütünü kapsayan, genel, umumi. Karşıtı: cüz'î."
+  ],
+  "cüz": [
+   "Parça, kısım; \"cüz'î\": kısmi, küçük, tek bir şeye ait.",
+   "Kur'an'da cüz: yirmi sayfalık bölüm."
+  ],
+  "ezeli": [
+   "Başlangıcı olmayan, öncesiz. Karşıtı: ebedî."
+  ],
+  "ebedi": [
+   "Sonu olmayan, sonsuza kadar süren."
+  ],
+  "baki": [
+   "Kalıcı, sonu olmayan. \"el-Bâkî\": Allah'ın isimlerinden. Karşıtı: fani."
+  ],
+  "fani": [
+   "Geçici, yok olup gidecek olan."
+  ],
+  "esbab": [
+   "Sebepler. Risale'de sebepler bir perdedir; asıl yaratan Allah'tır."
+  ],
+  "tabiat": [
+   "Doğa, yaratılış; huy.",
+   "Risale'de tabiatın kendi kendine yaratıcı olduğu fikri reddedilir; tabiat, Allah'ın koyduğu kanunlar ve sanatıdır (Tabiat Risalesi)."
+  ],
+  "mevcudat": [
+   "Var olan şeylerin hepsi, varlıklar."
+  ],
+  "zihayat": [
+   "Hayat sahibi, canlı."
+  ],
+  "zişuur": [
+   "Şuur sahibi, idrak eden varlık."
+  ],
+  "kainat": [
+   "Evren; var olan her şey."
+  ],
+  "sani": [
+   "Sâni: Her şeyi sanatla yaratan Allah.",
+   "Sânî: İkinci."
+  ],
+  "bürhan": [
+   "Kesin delil, açık ispat."
+  ],
+  "şehadet": [
+   "Şahitlik etmek, tanıklık.",
+   "Allah yolunda can vermek, şehitlik.",
+   "\"Âlem-i şehadet\": Görünen, duyularla bilinen âlem; gaybın karşıtı."
+  ],
+  "vacib": [
+   "Varlığı zorunlu olan. \"Vacibü'l-Vücud\": varlığı kendinden olan, yokluğu düşünülemeyen Allah.",
+   "Fıkıhta yapılması gerekli olan."
+  ],
+  "muhal": [
+   "İmkânsız; olması akla göre mümkün olmayan."
+  ],
+  "bilbedahe": [
+   "Apaçık, düşünmeye gerek kalmadan."
+  ],
+  "haşiye": [
+   "Dipnot, kenar notu."
+  ],
+  "lema": [
+   "Parıltı. \"Lem'alar\": Risale-i Nur Külliyatı'ndaki bir kitabın adı."
+  ],
+  "elhasıl": [
+   "Kısacası, sözün özü."
+  ],
+  "ehl": [
+   "Bir şeyin sahibi, ona mensup olanlar. \"Ehl-i iman\": iman edenler; \"ehl-i dalalet\": yoldan sapanlar."
+  ],
+  "iman": [
+   "Allah'ı, peygamberleri, ahireti ve vahiyle bildirilen hakikatleri kalben tasdik etmek, inanmak."
+  ],
+  "nur": [
+   "Işık, aydınlık.",
+   "Manevi aydınlık; imanın, hidayetin kalbi aydınlatması. \"Risale-i Nur\": Bediüzzaman Said Nursi'nin Kur'an tefsiri olan eserlerinin bütünü."
+  ],
+  "risale": [
+   "Mektup, küçük kitap, eser.",
+   "\"Risale-i Nur\": Bediüzzaman Said Nursi'nin eserlerinin bütünü."
+  ],
+  "alem": [
+   "Âlem: Dünya, evren; aynı türden varlıkların hepsi (hayvanlar âlemi, âlem-i İslam).",
+   "Alem: Bayrak, işaret; minare tepesindeki hilal."
+  ],
+  "hakiki": [
+   "Gerçek, asıl; görünüşte değil, hakikatte olan."
+  ],
+  "beyan": [
+   "Açıklama, anlatma, ifade etme."
+  ],
+  "hazret": [
+   "Büyüklere ve peygamberlere saygı ile söylenen söz: Hazret-i Muhammed (asm), Hazret-i Ali."
+  ],
+  "ziyade": [
+   "Fazla, çok; artık."
+  ],
+  "halbuki": [
+   "Oysa, şu hâlde ki."
+  ],
+  "suret": [
+   "Biçim, görünüş, şekil; kopya.",
+   "\"Bu surette\": bu şekilde, bu durumda."
+  ],
+  "nihayetsiz": [
+   "Sonsuz, sınırsız."
+  ],
+  "nihayet": [
+   "Son, uç; sonunda."
+  ],
+  "vesselam": [
+   "\"Ve's-selam\": Selam olsun; söz bu kadar, işte bu kadar."
+  ],
+  "zira": [
+   "Çünkü."
+  ],
+  "sual": [
+   "Soru."
+  ],
+  "umum": [
+   "Hepsi, bütün; genel."
+  ],
+  "umumi": [
+   "Genel, herkese ait."
+  ],
+  "vücud": [
+   "Varlık, var olma.",
+   "Beden, vücut."
+  ],
+  "hüküm": [
+   "Karar, yargı; emir.",
+   "Etki, geçerlilik. \"Hükmünde\": gibi, yerinde, değerinde."
+  ],
+  "zülcelal": [
+   "Celal ve azamet sahibi; Allah'ın sıfatı."
+  ],
+  "resul": [
+   "Elçi; yeni bir kitap veya şeriatla gönderilen peygamber. \"Resul-i Ekrem\": Peygamber Efendimiz (asm)."
+  ],
+  "ekrem": [
+   "En cömert, en kerim. \"Resul-i Ekrem\": Peygamberimiz (asm)."
+  ],
+  "saadet": [
+   "Mutluluk. \"Saadet-i ebediye\": ahiretteki sonsuz mutluluk."
+  ],
+  "kudret": [
+   "Güç, kuvvet; Allah'ın her şeye gücünün yetmesi sıfatı."
+  ],
+  "kısım": [
+   "Bölüm, parça."
+  ],
+  "rahmet": [
+   "Acıma, merhamet; Allah'ın bütün varlıkları kuşatan şefkati ve ihsanı.",
+   "Yağmur."
+  ],
+  "sair": [
+   "Diğer, başka. (Şair ile karıştırılmasın.)"
+  ],
+  "isbat": [
+   "İspat; delille doğruluğunu göstermek."
+  ],
+  "ispat": [
+   "Delille doğruluğunu göstermek."
+  ],
+  "hakaik": [
+   "Hakikatler; özellikle iman hakikatleri."
+  ],
+  "beşer": [
+   "İnsan, insanlık. \"Nev-i beşer\": insan türü."
+  ],
+  "beşeri": [
+   "İnsana ait, insanca."
+  ],
+  "mutlak": [
+   "Kayıtsız, şartsız, sınırsız; tam."
+  ],
+  "halık": [
+   "Hâlık: Yaratan; Allah."
+  ],
+  "muhabbet": [
+   "Sevgi.",
+   "Sohbet, dostça konuşma."
+  ],
+  "kerim": [
+   "Cömert, ikramı bol. \"el-Kerîm\": Allah'ın isimlerinden. \"Kur'an-ı Kerim\"."
+  ],
+  "nazar": [
+   "Bakış, bakma; dikkat.",
+   "Görüş, düşünce. \"Nazar-ı dikkat\": dikkat."
+  ],
+  "muhafaza": [
+   "Koruma, saklama."
+  ],
+  "kadir": [
+   "Kadîr: Her şeye gücü yeten; Allah'ın isimlerinden.",
+   "Kadir: Değer, kıymet. \"Kadir Gecesi\": Kur'an'ın indirildiği mübarek gece."
+  ],
+  "adem": [
+   "Âdem: İlk insan ve ilk peygamber.",
+   "Adem: Yokluk, olmama."
+  ],
+  "küre": [
+   "Yuvarlak cisim. \"Küre-i arz\": dünya."
+  ],
+  "icad": [
+   "Yoktan var etme, yaratma."
+  ],
+  "cemal": [
+   "Güzellik; Allah'ın isim ve sıfatlarındaki güzellik."
+  ],
+  "rahim": [
+   "Rahîm: Çok merhamet eden; Allah'ın isimlerinden.",
+   "Rahim: Ana karnı, döl yatağı."
+  ],
+  "muntazam": [
+   "Düzenli, intizamlı."
+  ],
+  "intizam": [
+   "Düzen, düzenlilik."
+  ],
+  "ilahi": [
+   "Allah'a ait, Allah'tan gelen."
+  ],
+  "cihet": [
+   "Yön, taraf; bakımdan. \"Bu cihetle\": bu bakımdan."
+  ],
+  "mana": [
+   "Anlam.",
+   "Bir şeyin iç yüzü, özü. \"Mana-yı harfî\" ve \"mana-yı ismî\" için \"harfî\" kelimesine bakınız."
+  ],
+  "ilim": [
+   "Bilgi, bilim. Çoğulu: ulûm."
+  ],
+  "hususan": [
+   "Özellikle."
+  ],
+  "lazım": [
+   "Gerekli; ayrılmaz."
+  ],
+  "şeriat": [
+   "Allah'ın Kur'an ve Sünnet ile bildirdiği din hükümleri.",
+   "\"Şeriat-ı fıtriye\": Allah'ın kâinattaki kanunları."
+  ],
+  "acib": [
+   "Acip; şaşılacak, hayret verici."
+  ],
+  "sünnet": [
+   "Peygamberimizin (asm) söz, fiil ve onayları; onun yolu."
+  ],
+  "veyahut": [
+   "Veya, yahut."
+  ],
+  "gayr": [
+   "Başka, diğer; olmayan (gayr-i meşru: meşru olmayan)."
+  ],
+  "tasdik": [
+   "Doğrulama, onaylama; kalben kabul etme."
+  ],
+  "hüsn": [
+   "Hüsün: Güzellik. \"Hüsn-ü zan\": iyi niyetle düşünme."
+  ],
+  "nükte": [
+   "İnce anlam, ince söz, derin sır."
+  ],
+  "sebeb": [
+   "Sebep, neden. Çoğulu: esbab."
+  ],
+  "kuvve": [
+   "Güç, kuvvet; insandaki bir yetenek (kuvve-i hafıza: hafıza gücü)."
+  ],
+  "muhtelif": [
+   "Çeşitli, farklı."
+  ],
+  "binaen": [
+   "Dayanarak, -den dolayı. \"Binaenaleyh\": bundan dolayı."
+  ],
+  "binaenaleyh": [
+   "Bundan dolayı, bu sebeple."
+  ],
+  "güya": [
+   "Sözde, sanki."
+  ],
+  "iktiza": [
+   "Gerekme, gerektirme."
+  ],
+  "ehemmiyet": [
+   "Önem."
+  ],
+  "makam": [
+   "Yer, mevki, derece."
+  ],
+  "manen": [
+   "Mana bakımından, manevi olarak."
+  ],
+  "kalb": [
+   "Kalp; yürek.",
+   "Manevi kalp: iman ve duyguların merkezi."
+  ],
+  "istinad": [
+   "Dayanma, dayanak."
+  ],
+  "azim": [
+   "Azîm: Büyük, yüce. \"el-Azîm\": Allah'ın isimlerinden.",
+   "Azim: Kararlılık."
+  ],
+  "mukabil": [
+   "Karşılık, karşı."
+  ],
+  "küfür": [
+   "İnkâr, imansızlık.",
+   "Sövme."
+  ],
+  "asar": [
+   "Eserler; izler, belirtiler."
+  ],
+  "aleyhisselam": [
+   "\"Ona selam olsun\": peygamberlerin adı anılınca söylenir."
+  ],
+  "ihtar": [
+   "Hatırlatma, uyarma."
+  ],
+  "biçare": [
+   "Çaresiz, zavallı."
+  ],
+  "enva": [
+   "Türler, çeşitler."
+  ],
+  "ittihad": [
+   "Birleşme, birlik."
+  ],
+  "kıyas": [
+   "Karşılaştırma, ölçme; benzetme yoluyla hüküm çıkarma."
+  ],
+  "nurani": [
+   "Nurlu, aydınlık."
+  ],
+  "mahsus": [
+   "Özel, ait."
+  ],
+  "şefkat": [
+   "Acıyarak sevme, merhametli koruma."
+  ],
+  "daimi": [
+   "Sürekli, devamlı."
+  ],
+  "vasıta": [
+   "Araç, vesile."
+  ],
+  "irade": [
+   "İsteme, dileme; Allah'ın dilemesi sıfatı. \"İrade-i cüz'iye\": insanın küçük seçme gücü."
+  ],
+  "zahir": [
+   "Görünen, dış yüz.",
+   "\"ez-Zâhir\": Allah'ın isimlerinden."
+  ],
+  "zahiri": [
+   "Görünüşteki, dış."
+  ],
+  "latif": [
+   "Hoş, ince, zarif.",
+   "\"el-Latîf\": lütfu ince ve gizli olan; Allah'ın isimlerinden."
+  ],
+  "malik": [
+   "Sahip. \"el-Mâlik\": her şeyin sahibi Allah."
+  ],
+  "kudsi": [
+   "Mukaddes, kutsal; Allah'a ait."
+  ],
+  "teşkil": [
+   "Oluşturma, meydana getirme."
+  ],
+  "hususi": [
+   "Özel."
+  ],
+  "nisbeten": [
+   "Oranla, göre."
+  ],
+  "şua": [
+   "Işın.",
+   "\"Şualar\": Risale-i Nur Külliyatı'ndaki bir kitabın adı."
+  ],
+  "ihsan": [
+   "İyilik, bağış.",
+   "Allah'ı görüyormuş gibi ibadet etmek."
+  ],
+  "ulvi": [
+   "Yüce, yüksek."
+  ],
+  "ekser": [
+   "Çoğu."
+  ],
+  "aciz": [
+   "Güçsüz, bir şeye gücü yetmeyen."
+  ],
+  "lahika": [
+   "Ek. \"Lahika Mektupları\": Bediüzzaman'ın talebelerine yazdığı mektupların toplandığı kitaplar."
+  ],
+  "inkılab": [
+   "Değişme, dönüşme; köklü değişiklik."
+  ],
+  "semavat": [
+   "Gökler."
+  ],
+  "semavi": [
+   "Göğe ait; Allah'tan gelen (semavi din, semavi kitap)."
+  ],
+  "emr": [
+   "Emir, buyruk; iş."
+  ],
+  "nefs": [
+   "Nefis: İnsanın kötülüğe ve dünyaya çeken yanı.",
+   "Kişinin kendisi."
+  ],
+  "itibar": [
+   "Saygınlık, değer.",
+   "\"İtibariyle\": bakımından."
+  ],
+  "bilhassa": [
+   "Özellikle."
+  ],
+  "üstad": [
+   "Usta, öğretici. Risale'de \"Üstad\": Bediüzzaman Said Nursi."
+  ],
+  "cami": [
+   "Câmi: Toplayan, kapsayan.",
+   "Cami: Mescit, namaz kılınan yer."
+  ],
+  "keza": [
+   "Bunun gibi, aynı şekilde."
+  ],
+  "adeta": [
+   "Neredeyse, sanki."
+  ],
+  "haşa": [
+   "Asla, katiyen; Allah için uygunsuz bir şeyi reddederken söylenir."
+  ],
+  "izah": [
+   "Açıklama."
+  ],
+  "mezkur": [
+   "Adı geçen, sözü edilen."
+  ],
+  "alim": [
+   "Âlim: Bilgin.",
+   "\"el-Alîm\": her şeyi bilen Allah."
+  ],
+  "vahdet": [
+   "Birlik, teklik."
+  ],
+  "muvakkat": [
+   "Geçici."
+  ],
+  "elcevab": [
+   "Cevap şudur. (Risale'de sorulara verilen cevabın başı.)"
+  ],
+  "adedince": [
+   "Sayısınca."
+  ],
+  "izhar": [
+   "Gösterme, ortaya koyma."
+  ],
+  "ahiret": [
+   "Öldükten sonraki ebedi hayat."
+  ],
+  "terakki": [
+   "İlerleme, yükselme."
+  ],
+  "müteaddid": [
+   "Birçok, çeşitli."
+  ],
+  "tabir": [
+   "Söyleyiş, deyim.",
+   "Rüya yorumu."
+  ],
+  "cemaat": [
+   "Topluluk; birlikte namaz kılanlar."
+  ],
+  "itaat": [
+   "Boyun eğme, emre uyma."
+  ],
+  "mukabele": [
+   "Karşılık verme.",
+   "Kur'an'ı karşılıklı okuma."
+  ],
+  "sıfat": [
+   "Nitelik, vasıf. Allah'ın sıfatları: ilim, kudret, irade, hayat gibi."
+  ],
+  "havale": [
+   "Bir işi başkasına bırakma, yükleme."
+  ],
+  "ferman": [
+   "Emir, buyruk."
+  ],
+  "hakeza": [
+   "Bunun gibi, böylece."
+  ],
+  "nimet": [
+   "Allah'ın verdiği iyilik, rızık."
+  ],
+  "tabaka": [
+   "Kat, katman; sınıf."
+  ],
+  "vesile": [
+   "Sebep, aracılık."
+  ],
+  "vücub": [
+   "Gereklilik, zorunluluk. \"Vücub-u vücud\": varlığın zorunlu olması (Allah için)."
+  ],
+  "kemalat": [
+   "Olgunluklar, mükemmellikler."
+  ],
+  "zeval": [
+   "Yok olma, sona erme.",
+   "Güneşin tepe noktasından batıya kayması."
+  ],
+  "muhalif": [
+   "Karşı, aykırı."
+  ],
+  "tevehhüm": [
+   "Vehmetme, olmayanı var sanma."
+  ],
+  "sevk": [
+   "Gönderme, yöneltme."
+  ],
+  "saltanat": [
+   "Hükümranlık, egemenlik."
+  ],
+  "vaziyet": [
+   "Durum, hâl."
+  ],
+  "düstur": [
+   "Kural, prensip."
+  ],
+  "rahman": [
+   "\"er-Rahmân\": dünyada bütün varlıklara rahmet eden Allah."
+  ],
+  "fevkalade": [
+   "Olağanüstü."
+  ],
+  "tezahür": [
+   "Görünme, ortaya çıkma."
+  ],
+  "tazammun": [
+   "İçine alma, kapsama."
+  ],
+  "hasıl": [
+   "Meydana gelen; netice. \"Hasılı\": kısacası."
+  ],
+  "mizan": [
+   "Terazi, ölçü.",
+   "Ahirette amellerin tartılması."
+  ],
+  "inayet": [
+   "Yardım, lütuf; Allah'ın koruması."
+  ],
+  "şecere": [
+   "Ağaç; soy ağacı."
+  ],
+  "istimal": [
+   "Kullanma."
+  ],
+  "kabil": [
+   "Kâbil: Mümkün, olabilir. \"Kabil-i tahammül\": dayanılabilir."
+  ],
+  "müdhiş": [
+   "Korkunç, dehşetli."
+  ],
+  "adavet": [
+   "Düşmanlık."
+  ],
+  "alakadar": [
+   "İlgili."
+  ],
+  "ayine": [
+   "Ayna."
+  ],
+  "vahid": [
+   "Bir, tek. \"el-Vâhid\": tek olan Allah."
+  ],
+  "terbiye": [
+   "Yetiştirme, eğitme."
+  ],
+  "zaif": [
+   "Zayıf, güçsüz."
+  ],
+  "mehdi": [
+   "Hidayete erdirilmiş; ahir zamanda dini ihya edeceği bildirilen zat."
+  ],
+  "dünyevi": [
+   "Dünyaya ait."
+  ],
+  "şems": [
+   "Güneş."
+  ],
+  "kelam": [
+   "Söz.",
+   "Allah'ın konuşma sıfatı.",
+   "\"İlm-i kelam\": iman esaslarını akli delillerle anlatan ilim."
+  ],
+  "ekber": [
+   "En büyük. \"Allahu Ekber\"."
+  ],
+  "efkar": [
+   "Fikirler, düşünceler. \"Efkar-ı umumiye\": kamuoyu."
+  ],
+  "muhit": [
+   "Çevre, ortam.",
+   "Muhît: kuşatan."
+  ],
+  "nizam": [
+   "Düzen."
+  ],
+  "tanzim": [
+   "Düzenleme."
+  ],
+  "galebe": [
+   "Üstün gelme."
+  ],
+  "risalet": [
+   "Peygamberlik, elçilik."
+  ],
+  "müşahede": [
+   "Görme, gözlem."
+  ],
+  "rabbani": [
+   "Rabbe ait, ilahi."
+  ],
+  "rıza": [
+   "Razı olma, hoşnutluk. \"Rıza-yı ilahi\": Allah'ın hoşnutluğu."
+  ],
+  "inkişaf": [
+   "Açılma, gelişme."
+  ],
+  "tasavvur": [
+   "Zihinde canlandırma."
+  ],
+  "rabb": [
+   "Rab: Terbiye eden, besleyip yetiştiren; Allah."
+  ],
+  "mertebe": [
+   "Derece, basamak."
+  ],
+  "telakki": [
+   "Karşılama; anlayış, kabul ediş."
+  ],
+  "halis": [
+   "Saf, katıksız, samimi."
+  ],
+  "hamiyet": [
+   "Fedakârlıkla din, vatan ve milleti koruma duygusu."
+  ],
+  "ziya": [
+   "Işık, aydınlık."
+  ],
+  "sikke": [
+   "Mühür, damga.",
+   "Risale'de varlıkların üzerindeki Yaratıcısını gösteren işaret."
+  ],
+  "tahrik": [
+   "Harekete geçirme, kışkırtma."
+  ],
+  "belagat": [
+   "Sözün yerinde, etkili ve güzel söylenmesi; Kur'an'ın mucizelerinden."
+  ],
+  "cereyan": [
+   "Akış, oluş.",
+   "Akım, fikir akımı."
+  ],
+  "mani": [
+   "Engel."
+  ],
+  "mazi": [
+   "Geçmiş zaman."
+  ],
+  "beka": [
+   "Kalıcılık, sonsuzluk. Karşıtı: fena."
+  ],
+  "heyet": [
+   "Kurul.",
+   "Şekil, görünüş. \"İlm-i heyet\": astronomi."
+  ],
+  "şekva": [
+   "Şikâyet."
+  ],
+  "sahife": [
+   "Sayfa."
+  ],
+  "evvela": [
+   "Önce, ilk olarak."
+  ],
+  "elim": [
+   "Acı veren, elemli."
+  ],
+  "camid": [
+   "Cansız."
+  ],
+  "ihata": [
+   "Kuşatma, kapsama."
+  ],
+  "kübra": [
+   "En büyük."
+  ],
+  "fıtri": [
+   "Yaratılıştan olan, doğal."
+  ],
+  "fıtrat": [
+   "Yaratılış."
+  ],
+  "vecih": [
+   "Yüz; yön, tarz. Çoğulu: vücuh."
+  ],
+  "tahayyül": [
+   "Hayal etme."
+  ],
+  "hilkat": [
+   "Yaratılış."
+  ],
+  "azamet": [
+   "Büyüklük, yücelik."
+  ],
+  "peyda": [
+   "Ortaya çıkan, görünen."
+  ],
+  "sukut": [
+   "Düşme.",
+   "Susma."
+  ],
+  "isnad": [
+   "Dayandırma; birine verme, yükleme."
+  ],
+  "amel": [
+   "İş, yapılan şey; ibadet. \"Amel-i salih\": iyi iş."
+  ],
+  "içtimai": [
+   "Toplumsal."
+  ],
+  "çendan": [
+   "Her ne kadar."
+  ],
+  "tefsir": [
+   "Kur'an'ı açıklama ve yorumlama."
+  ],
+  "marifet": [
+   "Bilgi; Allah'ı tanıma.",
+   "Ustalık."
+  ],
+  "nebatat": [
+   "Bitkiler."
+  ],
+  "taife": [
+   "Topluluk, zümre."
+  ],
+  "mağlub": [
+   "Yenilmiş."
+  ],
+  "istibdad": [
+   "Baskıcı yönetim, zorbalık."
+  ],
+  "cihazat": [
+   "Cihazlar, donanımlar; canlılara verilen organ ve duygular."
+  ],
+  "zahiren": [
+   "Görünüşte."
+  ],
+  "mütemadiyen": [
+   "Sürekli, durmadan."
+  ],
+  "enbiya": [
+   "Peygamberler."
+  ],
+  "nebi": [
+   "Peygamber."
+  ],
+  "kıymetdar": [
+   "Değerli."
+  ],
+  "kıymettar": [
+   "Değerli."
+  ],
+  "muvafık": [
+   "Uygun."
+  ],
+  "ittiba": [
+   "Uyma, izinden gitme."
+  ],
+  "menba": [
+   "Kaynak."
+  ],
+  "tarik": [
+   "Yol. \"Tarikat\": tasavvuf yolu."
+  ],
+  "melaike": [
+   "Melekler."
+  ],
+  "zerrat": [
+   "Zerreler."
+  ],
+  "avam": [
+   "Halk, sıradan insanlar. Karşıtı: havas."
+  ],
+  "havas": [
+   "Seçkinler, bilginler.",
+   "Hassalar, özellikler."
+  ],
+  "münasebet": [
+   "İlgi, bağ."
+  ],
+  "ulum": [
+   "İlimler."
+  ],
+  "müteveccih": [
+   "Yönelmiş."
+  ],
+  "velayet": [
+   "Velilik; Allah'a yakınlık."
+  ],
+  "deccal": [
+   "Ahir zamanda çıkacağı bildirilen büyük fitneci."
+  ],
+  "malum": [
+   "Bilinen."
+  ],
+  "mukaddes": [
+   "Kutsal."
+  ],
+  "izzet": [
+   "Yücelik, şeref; güç."
+  ],
+  "izale": [
+   "Giderme, yok etme."
+  ],
+  "sahih": [
+   "Doğru, sağlam; hadiste güvenilir."
+  ],
+  "rızık": [
+   "Allah'ın verdiği yiyecek ve geçim."
+  ],
+  "arş": [
+   "Allah'ın hükümranlığının en yüce makamı."
+  ],
+  "kanaat": [
+   "Elindekine razı olma.",
+   "Görüş, inanç."
+  ],
+  "mevt": [
+   "Ölüm."
+  ],
+  "ayat": [
+   "Ayetler."
+  ],
+  "hilaf": [
+   "Aykırı, karşı.",
+   "\"Hilafına\": tersine."
+  ],
+  "elem": [
+   "Acı, keder."
+  ],
+  "meşrutiyet": [
+   "Anayasal monarşi; Osmanlı'da halkın meclisle yönetime katılması."
+  ],
+  "mahlukat": [
+   "Yaratılmışlar."
+  ],
+  "misillü": [
+   "Gibi."
+  ],
+  "ahkam": [
+   "Hükümler."
+  ],
+  "uhrevi": [
+   "Ahirete ait."
+  ],
+  "kamer": [
+   "Ay."
+  ],
+  "hırs": [
+   "Aşırı istek, açgözlülük."
+  ],
+  "sema": [
+   "Gök."
+  ],
+  "mahiyet": [
+   "Bir şeyin özü, iç yüzü."
+  ],
+  "muzır": [
+   "Zararlı."
+  ],
+  "asır": [
+   "Yüzyıl; çağ.",
+   "\"Asr\" suresi."
+  ],
+  "evliya": [
+   "Veliler."
+  ],
+  "kesret": [
+   "Çokluk. Karşıtı: vahdet."
+  ],
+  "bilmüşahede": [
+   "Göz ile görerek."
+  ],
+  "menfi": [
+   "Olumsuz."
+  ],
+  "muvaffak": [
+   "Başarılı."
+  ],
+  "fevk": [
+   "Üst. \"Fevkinde\": üstünde."
+  ],
+  "firak": [
+   "Ayrılık."
+  ],
+  "kayyum": [
+   "\"el-Kayyûm\": her şeyi ayakta tutan, varlığını devam ettiren Allah."
+  ],
+  "maksad": [
+   "Amaç."
+  ],
+  "maslahat": [
+   "Fayda, iyilik; gereken iş."
+  ],
+  "manidar": [
+   "Anlamlı."
+  ],
+  "hidayet": [
+   "Doğru yola ulaşma; Allah'ın doğru yolu göstermesi."
+  ],
+  "temaşa": [
+   "Seyretme."
+  ],
+  "bedbaht": [
+   "Bahtsız, mutsuz."
+  ],
+  "safi": [
+   "Saf, katıksız."
+  ],
+  "iştirak": [
+   "Katılma, ortaklık."
+  ],
+  "umur": [
+   "İşler."
+  ],
+  "ebed": [
+   "Sonsuzluk."
+  ],
+  "iftihar": [
+   "Övünme."
+  ],
+  "had": [
+   "Sınır, derece."
+  ],
+  "şakird": [
+   "Öğrenci, talebe."
+  ],
+  "kafir": [
+   "İnkâr eden, imansız."
+  ],
+  "münasib": [
+   "Uygun."
+  ],
+  "mabud": [
+   "İbadet edilen; Allah."
+  ],
+  "hüccet": [
+   "Delil, ispat."
+  ],
+  "bahusus": [
+   "Özellikle."
+  ],
+  "meşru": [
+   "Dine ve kanuna uygun."
+  ],
+  "intac": [
+   "Netice verme."
+  ],
+  "ezcümle": [
+   "Bunlardan biri, örneğin."
+  ],
+  "münevver": [
+   "Aydınlatılmış, nurlu; aydın."
+  ],
+  "fünun": [
+   "Fenler, bilimler."
+  ],
+  "tezyin": [
+   "Süsleme."
+  ],
+  "gaybi": [
+   "Gayba ait, gizli."
+  ],
+  "gayb": [
+   "Duyularla bilinmeyen, gizli âlem."
+  ],
+  "tesbih": [
+   "Allah'ı noksanlıklardan tenzih etmek, \"Sübhanallah\" demek.",
+   "Tesbih: zikir için kullanılan boncuk dizisi."
+  ],
+  "kıyamet": [
+   "Dünyanın sonu."
+  ],
+  "istihdam": [
+   "Kullanma, çalıştırma."
+  ],
+  "teveccüh": [
+   "Yönelme; ilgi, sevgi."
+  ],
+  "vicdan": [
+   "İçteki iyiyi ve kötüyü ayıran duygu."
+  ],
+  "müracaat": [
+   "Başvurma."
+  ],
+  "müellif": [
+   "Yazar."
+  ],
+  "işarat": [
+   "İşaretler.",
+   "\"İşaratü'l-İ'caz\": Bediüzzaman'ın Arapça tefsiri."
+  ],
+  "tasarruf": [
+   "İdare etme, istediği gibi kullanma.",
+   "Tutumluluk."
+  ],
+  "ikaz": [
+   "Uyarma."
+  ],
+  "ahval": [
+   "Hâller, durumlar."
+  ],
+  "ervah": [
+   "Ruhlar."
+  ],
+  "tarafgirlik": [
+   "Taraf tutma."
+  ],
+  "zayi": [
+   "Kaybolan."
+  ],
+  "mümkin": [
+   "Mümkün; var olması da olmaması da düşünülebilen."
+  ],
+  "fena": [
+   "Yok olma; geçicilik.",
+   "Kötü."
+  ],
+  "tefekkür": [
+   "Derin düşünme; varlıklara bakıp Allah'ı tanıma."
+  ],
+  "zikir": [
+   "Allah'ı anmak."
+  ],
+  "şükür": [
+   "Nimeti Allah'tan bilip teşekkür etmek."
+  ],
+  "sabır": [
+   "Zorluklara dayanmak; nefsi günahtan alıkoyup ibadette sebat etmek."
+  ],
+  "tevekkül": [
+   "Sebeplere başvurduktan sonra Allah'a güvenip dayanmak."
+  ],
+  "bida": [
+   "Dinde sonradan çıkarılan, sünnete aykırı şey."
+  ]
+ },
+ "esler": {
+  "hükm": "hüküm",
+  "kısm": "kısım",
+  "nefis": "nefs",
+  "ilm": "ilim",
+  "emir": "emr",
+  "sabr": "sabır",
+  "şükr": "şükür",
+  "zikr": "zikir",
+  "hüsün": "hüsn",
+  "fıtr": "fıtrat",
+  "vücu": "vücud",
+  "sebep": "sebeb",
+  "kalp": "kalb",
+  "mümkün": "mümkin",
+  "asr": "asır",
+  "hadd": "had",
+  "haşr": "haşir",
+  "sırr": "sır",
+  "maksat": "maksad",
+  "vacip": "vacib",
+  "bidat": "bida"
+ }
+}

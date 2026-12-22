@@ -1,0 +1,19 @@
+{
+    "name": "Konularla Risale",
+    "short_name": "Konularla Risale",
+    "start_url": ".",
+    "scope": ".",
+    "display": "standalone",
+    "background_color": "#FBF7F0",
+    "theme_color": "#D2501A",
+    "description": "Risale-i Nur'u konulara göre okuyun; Kur'an, Cevşen ve dualar bir arada.",
+    "lang": "tr",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {"src": "icons/Icon-192.png", "sizes": "192x192", "type": "image/png"},
+        {"src": "icons/Icon-512.png", "sizes": "512x512", "type": "image/png"},
+        {"src": "icons/Icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+        {"src": "icons/Icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+    ]
+}
